@@ -1,0 +1,10 @@
+# original scripts
+requests
+aiohttp
+pymongo        # provides `bson`, imported by the original scripts
+tqdm
+semantic_version
+# pipeline + UI
+pyyaml
+pandas
+streamlit

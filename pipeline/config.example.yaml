@@ -1,0 +1,33 @@
+# Copy to pipeline/config.yaml and adjust. Relative paths are relative to this file.
+
+# packages: text file with one npm package per line ("name" = latest, or "name@x.y.z")
+# bundles:  directory with existing bundles (*.js, optional *.js.map next to each)
+input_type: packages
+input_path: ../input/packages.txt
+work_dir: ../work
+
+# Paper defaults
+k: 27
+w: 15
+modes: [compartments, no-compartments]   # both by default
+
+workers: 0                   # 0 = all CPU cores
+preprocessor_port: 55555
+preprocessor_load: 1.0
+npm_registry: https://registry.npmjs.com   # original; use https://registry.npmjs.org if .com is blocked
+webpack_version: 5.99.5      # newest release before the authors' lab evaluation (Apr 2025); 5.97.1 = alternative; "latest" = original behaviour
+webpack_cli_version: 6.0.1
+deps_prefix: ""              # set by setup/install.sh if tree-sitter is not installed system-wide
+
+max_versions_per_package: 0  # 0 = index all versions (paper)
+keep_mirror: false           # keep downloaded package sources after indexing
+keep_compartments: false     # keep extracted compartment code (comp.json)
+evaluate_every: 10           # stream mode: refresh metrics every N bundles
+
+# false = published code: the bundle/compartments are matched untranspiled (identify.mjs)
+# true  = also apply the original swc transpilation to the query, as §3.2 of the paper describes
+query_transpile: false
+
+# The published preprocessor calls an undefined wrapJson() whenever a .json file is selected (e.g. packages that
+# export "./package.json"), so those versions cannot be indexed. true = supply the missing function; false = as published
+define_wrapjson: true
