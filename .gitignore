@@ -1,0 +1,21 @@
+.claude/settings.local.json
+.venv/
+.deps/
+node_modules/
+/package.json
+/package-lock.json
+pipeline/config.yaml
+work/
+projects/
+__pycache__/
+
+# archives and large local artifacts
+*.tar.gz
+*.zip
+
+# partial downloads / temp files written by the pipeline tools
+*.part
+*.pyc
+
+# stray file created by pasting a "Resume this session" hint into the shell
+*Resume this session with*

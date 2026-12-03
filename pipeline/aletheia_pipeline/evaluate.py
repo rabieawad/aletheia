@@ -98,12 +98,15 @@ def _summarise(stats, results, printed: str) -> dict:
                    "none": stats.noError},
         # Ties count as correct in the original metric. These show how often the result was a single version.
         "correct_and_unique_pct": round(100 * sum(stats.hasNoErrorAndUnique.values()) / t, 2) if t else None,
-        "mean_tied_versions": _mean_tied(results),
+        "tied_versions": (tied := _tied_summary(results)),
+        "mean_tied_versions": tied and tied["mean"],
+        "median_tied_versions": tied and tied["median"],
         "skipped_not_indexed": printed.count("WARNING Skipping"),
     }
 
 
-def _mean_tied(results):
+def _tied_counts(results) -> list[int]:
+    """Per instance: how many versions share the top score."""
     counts = []
     for r in results:
         sims = r.get("similarities", {})
@@ -111,7 +114,21 @@ def _mean_tied(results):
             if sims.get(pkg):
                 scores = [_score(s) for s in sims[pkg].values()]
                 counts.append(scores.count(max(scores)))
-    return round(statistics.mean(counts), 2) if counts else None
+    return counts
+
+
+def _tied_summary(results) -> dict | None:
+    """Mean, median, and Q1/Q3 as the median of the lower/upper half (median itself excluded when n is odd)."""
+    xs = sorted(_tied_counts(results))
+    if not xs:
+        return None
+    n = len(xs)
+    lower, upper = (xs[: n // 2], xs[(n + 1) // 2:]) if n > 1 else (xs, xs)
+    q1, q3 = statistics.median(lower), statistics.median(upper)
+    r = lambda v: round(v, 2)  # noqa: E731
+    return {"n": n, "mean": r(statistics.mean(xs)), "median": r(statistics.median(xs)),
+            "q1_lower_half_median": r(q1), "q3_upper_half_median": r(q3), "iqr": r(q3 - q1),
+            "min": xs[0], "max": xs[-1]}
 
 
 def _instance_rows(results, mode):
@@ -145,7 +162,7 @@ def _write_csv(path, rows):
 
 def format_table(summary: dict) -> str:
     lines = ["| Mode | Instances | Correct (maj/min/patch) | Correct by pkg | Mean error | Correct & unique | "
-             "Mean tied versions |", "|---|---|---|---|---|---|---|"]
+             "Mean tied versions | Median tied versions (Q1–Q3) |", "|---|---|---|---|---|---|---|---|"]
     for mode in MODES:
         s = summary.get(mode)
         if not s:
@@ -153,5 +170,35 @@ def format_table(summary: dict) -> str:
         f = lambda xs, suf="%": "/".join("-" if x is None else f"{x}{suf}" for x in xs)  # noqa: E731
         lines.append(f"| {mode} | {s['instances']} | {f(s['correct_major_minor_patch'])} | "
                      f"{f(s['correct_by_pkg_major_minor_patch'])} | {f(s['mean_error_major_minor_patch'], '')} | "
-                     f"{s['correct_and_unique_pct']}% | {s['mean_tied_versions']} |")
+                     f"{s['correct_and_unique_pct']}% | {s['mean_tied_versions']} | {_median_iqr(s)} |")
     return "\n".join(lines)
+
+
+def _median_iqr(s: dict) -> str:
+    t = s.get("tied_versions")
+    if not t:
+        return "-"
+    return f"{t['median']} ({t['q1_lower_half_median']}–{t['q3_upper_half_median']})"
+
+
+def evaluate_random_parts(cfg: Config, parts: int = 3, seed: int = 0) -> dict:
+    """Shuffle the evaluated bundles (seeded) into `parts` equal-sized groups and evaluate each group separately.
+    The same bundle ids are used for every mode. Nothing is written to disk."""
+    import random
+
+    ns = _load_original_functions()
+    by_mode = {mode: {r["id"]: r for r in collect_results(cfg, mode)} for mode in cfg.modes}
+    ids = sorted(set.intersection(*(set(d) for d in by_mode.values()))) if by_mode else []
+    random.Random(seed).shuffle(ids)
+    groups = [sorted(ids[i::parts]) for i in range(parts)]
+    out = {"seed": seed, "parts": parts, "bundles": len(ids), "groups": []}
+    for i, group in enumerate(groups, 1):
+        g = {"part": i, "bundle_ids": group, "modes": {}}
+        for mode, results_by_id in by_mode.items():
+            results = [results_by_id[b] for b in group]
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                stats = ns["real_version_detection"](results, nocomp=(mode == "no-compartments"))
+            g["modes"][mode] = _summarise(stats, results, buf.getvalue())
+        out["groups"].append(g)
+    return out

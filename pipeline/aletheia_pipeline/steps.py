@@ -239,6 +239,7 @@ class Preprocessor:
             "PORT": str(port),
             "LOAD": str(self.cfg.preprocessor_load),
             "ALETHEIA_DEFINE_WRAPJSON": "1" if self.cfg.define_wrapjson else "0",
+            "ALETHEIA_PSEUDOBUNDLE_DIR": str(self.cfg.pseudobundles_dir) if self.cfg.save_pseudobundles else "",
             "NODE_OPTIONS": f"--import {JS_DIR / 'alias-hook.mjs'} --max-old-space-size=16000 "
                             + env.get("NODE_OPTIONS", ""),
         })

@@ -56,6 +56,8 @@ class Config:
     # --- retention ---
     keep_mirror: bool = False  # batch mode: keep downloaded package sources after indexing
     keep_compartments: bool = False  # keep extracted compartment code (comp.json)
+    save_pseudobundles: bool = True  # save every pseudo-bundle the preprocessor builds while indexing
+                                     # (work/pseudobundles/<pkg>/<version>.js.gz; pipeline/js/bun-serve-capture.mjs)
 
     # --- streaming ---
     evaluate_every: int = 10  # re-compute metrics every N bundles in stream mode (0 = only at the end)
@@ -97,6 +99,10 @@ class Config:
     @property
     def staging_dir(self) -> Path:  # NPM_DIR for indexing (package sources), emptied after use
         return self.tmp_dir / "staging"
+
+    @property
+    def pseudobundles_dir(self) -> Path:
+        return self.work / "pseudobundles"
 
     @property
     def logs_dir(self) -> Path:

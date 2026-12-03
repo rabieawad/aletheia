@@ -9,5 +9,14 @@ export async function resolve(specifier, context, nextResolve) {
     ) {
         return nextResolve("./aletheia-preprocessor.mjs", context);
     }
+    // The preprocessor's Bun.serve polyfill: wrapped so the pipeline can save each pseudo-bundle it returns
+    // (pipeline/js/bun-serve-capture.mjs; it behaves like the original unless ALETHEIA_PSEUDOBUNDLE_DIR is set).
+    if (
+        specifier === "../bun-serve.mjs" &&
+        context.parentURL &&
+        context.parentURL.endsWith("/aletheia-preprocessor.mjs")
+    ) {
+        return { url: new URL("./bun-serve-capture.mjs", import.meta.url).href, shortCircuit: true };
+    }
     return nextResolve(specifier, context);
 }
