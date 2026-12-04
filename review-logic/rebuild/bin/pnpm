@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# REBUILT — pins the webpack version while the ORIGINAL generate_bundles.py runs (put this folder first on PATH).
+#
+# The original installs the newest webpack ("pnpm install -D webpack webpack-cli"). Since webpack 5.104 (Dec 2025)
+# bundles use a syntax (`639(e){...}`) that the ORIGINAL compartment splitter rejects, so compartments would be
+# lost. The notebooks were run on 2025-04-11..14, when webpack 5.97.1-5.99.5 was current; 5.98.0-5.99.5 produce
+# byte-identical bundles. We therefore pin 5.99.5. Every other pnpm call is passed through unchanged.
+REAL_PNPM="${REAL_PNPM:?set REAL_PNPM to the real pnpm}"
+if [ "$*" = "install -D webpack webpack-cli" ]; then
+  exec "$REAL_PNPM" install -D webpack@5.99.5 webpack-cli@6.0.1
+fi
+exec "$REAL_PNPM" "$@"

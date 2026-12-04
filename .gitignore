@@ -7,6 +7,9 @@ node_modules/
 pipeline/config.yaml
 work/
 projects/
+
+# authors' replication package, datasets and paper (kept locally, not in git)
+/repication code/
 __pycache__/
 
 # archives and large local artifacts
@@ -19,3 +22,6 @@ __pycache__/
 
 # stray file created by pasting a "Resume this session" hint into the shell
 *Resume this session with*
+
+# personal notes with access tokens (never commit)
+/tokens and tasks.txt
