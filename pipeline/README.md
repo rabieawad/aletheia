@@ -64,6 +64,8 @@ Both modes use the same index; only the query differs: one compartment per packa
 ```
 bundles/<id>/      bundle.js, bundle.js.map, meta.json, fingerprints.json, result.compartments.json, result.no-compartments.json
 index/             <pkg>.index.json (dolospy format, all versions), _manifest.json
+units/             <pkg>.units.jsonl, <pkg>.summary.json (extension: embedding units, see below)
+bundle-units/      <id>.bundle.jsonl, <id>.originals.jsonl, <id>.summary.json (extension: bundle units)
 results/           metrics.json, detections.csv (one row per package instance and mode, for comparison with other tools)
 logs/              pipeline.log, preprocessor.log
 ```
@@ -81,6 +83,54 @@ logs/              pipeline.log, preprocessor.log
 | `aletheia_pipeline/detect.py` | **new (thin glue)**: implements the matching step described in §3 with dolospy's `matchExternal`/`matchTokens`, writing the notebooks' result format |
 | `aletheia_pipeline/evaluate.py` | executes the original notebook functions; adds "correct & unique" and "mean tied versions" |
 | `bin/pnpm`, `py/run_with_registry.py` | runtime shims (webpack version pin, registry host) |
+| `js/extract_units.mjs`, `js/extract_bundle_units.mjs`, `aletheia_pipeline/units.py` | **extension, not Aletheia**: embedding units per package (below). Reads the downloaded package files only; the index and results are unchanged |
+
+## Extension: embedding units per package
+
+While indexing (`extract_units: true`, default), after the original `npm_mirror.py` has downloaded every version
+of a package and before the download is deleted, `js/extract_units.mjs` writes `work/units/<pkg>.units.jsonl`:
+one line per **unique** unit of that package (exact string match after normalisation), with every place it occurs.
+
+| kind | what | id prefix |
+|---|---|---|
+| `function` | every function, inner functions included, as its own unit; inner function bodies inside it are `⟨fn⟩` | `f` |
+| `object` / `array` | top-level object / array literals (default options, selectors, tag lists) | `o` / `a` |
+| `regex` | top-level regular expressions | `r` |
+| `class` | top-level class outlines: name, fields, method names and parameters, bodies `⟨fn⟩` | `c` |
+| `exports` | export lists (`export { … }`, `module.exports = { … }`) | `e` |
+
+```json
+{"id": "f244d3302d4b214ea98df", "kind": "function", "name": "invokeResolver", "text": "…", "bytes": 210,
+ "versions": ["0.1.0", "…"], "where": [["0.1.0", "dist/axios.amd.js", 680, "/#/#~11/invokeResolver", "f56acbbe…"], …]}
+```
+- `id` = kind letter + 20 hex chars of sha256(text): key an embedding by it to trace it back.
+- `where` = every occurrence: `[version, file, line, path of enclosing functions, parent unit id]`.
+- Normalisation: comments, blank lines, trailing spaces and shared indentation removed; the package's own version
+  string literal replaced by `"⟨version⟩"` (no version signal).
+- Files: the readable code of each version: `src/`, else `lib/`, else `esm/`, else non-minified `.js` outside
+  `dist/` (`dist/` only if nothing else); tests, examples, docs, locales, coverage and build-config files skipped.
+  Only `.js` files exist in the mirror (the original `npm_mirror.py` keeps `*.js` / `*.json`).
+
+For packages indexed before this existed: `python pipeline/run.py units --config <config>` downloads them again
+(original version fetcher and npm mirror, limited to the versions in the index) into a temporary folder, a few
+packages at a time, extracts their units and deletes the download.
+
+**Bundles (query side).** While detecting, `js/extract_bundle_units.mjs` writes the same units for each bundle
+(`python pipeline/run.py bundle-units --config <config>` for bundles detected earlier):
+- `work/bundle-units/<id>.bundle.jsonl`: EVERY unit of the minified bundle, one line per occurrence, in file
+  order, no deduplication (functions, object/array literals, regexes, class outlines, export lists), same
+  normalisation as the package side (any version-like string literal becomes `"⟨version⟩"`). "Top level" = the
+  program and the bodies of every wrapper and module factory (IIFE/UMD, `define`/`ace.define` factories, webpack
+  module functions); minified `var a=…,b=…` and comma sequences are split into one part each. Export lists also
+  include the bundlers' forms (webpack `n.d(t,{…})`, esbuild `__export`, `e.exports={…}`). Each line:
+  `{id: "<bundle>#<n>", kind, index, name, text, bytes, textId (the id a package unit with this text has), line,
+  column, path, parent, source: {source, package, version, file, line}, original: {id, inPackageUnits,
+  inPackageVersion}}`, ground truth from the source map.
+- `work/bundle-units/<id>.summary.json`: counts per kind and the bundle's `groundTruth` (package@version list).
+- `work/bundle-units/<id>.originals.jsonl`: for each bundle unit, its **original** unit: the same function or
+  literal in the source file the bundler consumed (the map's `sourcesContent`), extracted exactly like the
+  package units. `original` in the occurrence is its id; `inPackageVersion` says whether that text is also in
+  the package units of that version (it is not when the bundler used e.g. `dist/` and the package side `src/`).
 
 ## Deviations and caveats (read before reporting numbers)
 

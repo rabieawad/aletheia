@@ -7,6 +7,10 @@
   python pipeline/run.py stop    --config pipeline/config.yaml     (graceful: finishes the current bundle)
   python pipeline/run.py status  --config pipeline/config.yaml
   python pipeline/run.py verify                                    (originals untouched, toolchain present)
+  python pipeline/run.py units   --config pipeline/config.yaml [--packages a,b] [--force]
+                                   (extension: embedding units for already indexed packages)
+  python pipeline/run.py bundle-units --config pipeline/config.yaml [--bundles id1,id2]
+                                   (extension: the same units for bundles, with their originals)
 """
 import argparse
 import hashlib
@@ -74,11 +78,16 @@ def cmd_verify(_args) -> int:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["batch", "stream", "evaluate", "stop", "status", "verify", "checksums"])
+    ap.add_argument("command", choices=["batch", "stream", "evaluate", "stop", "status", "verify", "checksums", "units",
+                                           "bundle-units"])
     ap.add_argument("--config", default=str(PIPELINE_DIR / "config.yaml"))
     ap.add_argument("--steps", default="bundle,deps,index,detect,evaluate")
     ap.add_argument("--retry-failed", action="store_true")
     ap.add_argument("--force-detect", action="store_true", help="batch: re-run detection for all bundles")
+    ap.add_argument("--packages", default="", help="units: comma-separated packages (default: every indexed package)")
+    ap.add_argument("--bundles", default="", help="bundle-units: comma-separated bundle ids (default: all)")
+    ap.add_argument("--force", action="store_true", help="units: re-extract packages that already have units")
+    ap.add_argument("--parallel", type=int, default=2, help="units: package batches downloaded at the same time")
     args = ap.parse_args()
 
     if args.command == "verify":
@@ -105,6 +114,15 @@ def main():
     elif args.command == "evaluate":
         from aletheia_pipeline.evaluate import evaluate, format_table
         print(format_table(evaluate(cfg)))
+    elif args.command == "units":  # extension: embedding units for already indexed packages
+        from aletheia_pipeline.units import backfill
+        pkgs = [p.strip() for p in args.packages.split(",") if p.strip()] or None
+        missing = backfill(cfg, pkgs, force=args.force, parallel=args.parallel)
+        sys.exit(1 if missing else 0)
+    elif args.command == "bundle-units":  # extension: embedding units of bundles + their originals
+        from aletheia_pipeline.units import extract_bundles
+        ids = [b.strip() for b in args.bundles.split(",") if b.strip()] or None
+        sys.exit(0 if extract_bundles(cfg, ids) else 1)
     elif args.command == "stop":
         (cfg.work / "STOP").touch()
         print("Stop requested; the run halts after the current bundle.")

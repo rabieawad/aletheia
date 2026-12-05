@@ -62,6 +62,9 @@ def _detect_bundle(cfg: Config, bid: str, cache: IndexCache, modes) -> dict:
     q = steps.queries(cfg, bid, comp)
     steps.write_fingerprints(cfg, bid, q, cache.dolospy)
     out = {m: detect(cfg, bid, m, meta, comp, cache, q) for m in modes}
+    if cfg.extract_units:  # extension: embedding units of the bundle; never affects detection
+        from .units import extract_bundles
+        extract_bundles(cfg, [bid])
     if not cfg.keep_compartments:
         steps.drop_compartments(cfg, bid)
     return out

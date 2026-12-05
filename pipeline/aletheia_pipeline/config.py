@@ -59,6 +59,11 @@ class Config:
     save_pseudobundles: bool = True  # save every pseudo-bundle the preprocessor builds while indexing
                                      # (work/pseudobundles/<pkg>/<version>.js.gz; pipeline/js/bun-serve-capture.mjs)
 
+    # --- extension: embedding units (pipeline/js/extract_units.mjs; does not change Aletheia's results) ---
+    extract_units: bool = True  # while indexing, also extract each package's unique functions and useful
+                                # outside-function code into work/units/<pkg>.units.jsonl, and while
+                                # detecting, the same units of each bundle into work/bundle-units/
+
     # --- streaming ---
     evaluate_every: int = 10  # re-compute metrics every N bundles in stream mode (0 = only at the end)
 
@@ -103,6 +108,14 @@ class Config:
     @property
     def pseudobundles_dir(self) -> Path:
         return self.work / "pseudobundles"
+
+    @property
+    def units_dir(self) -> Path:  # extension: embedding units per package
+        return self.work / "units"
+
+    @property
+    def bundle_units_dir(self) -> Path:  # extension: embedding units per bundle (+ their originals)
+        return self.work / "bundle-units"
 
     @property
     def logs_dir(self) -> Path:

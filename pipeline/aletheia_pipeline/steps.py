@@ -320,6 +320,11 @@ def ensure_index(cfg: Config, req: dict[str, set], pre: Preprocessor) -> list[st
         run([sys.executable, "npm_mirror.py", versions_gz], cwd=ORIG_SCRIPTS, env=env_m, check=False,
             name="npm_mirror")
 
+        # (extension) embedding units from the same downloaded files; never affects the index
+        if cfg.extract_units:
+            from .units import extract as extract_units
+            extract_units(cfg, cfg.staging_dir, todo)
+
         # 3) original preprocessor server + 4) dolospy preindexer
         pre.start()
         env_i = dict(env, NPM_DIR=str(cfg.staging_dir), INDEX_DIR=str(cfg.index_dir))
