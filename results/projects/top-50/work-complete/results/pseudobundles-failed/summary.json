@@ -1,0 +1,7284 @@
+[
+ {
+  "pkg": "search-insights",
+  "v": "0.0.12",
+  "aletheia": [
+   "dist/search-insights.min.js (MISSING)"
+  ],
+  "entry": null,
+  "files": [],
+  "raw": 0,
+  "min": 0,
+  "error": null
+ },
+ {
+  "pkg": "sweetalert2",
+  "v": "9.3.9",
+  "aletheia": [
+   "dist/sweetalert2.all.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "src/sweetalert2.js",
+   "unusable": [
+    "browser:dist/sweetalert2.all.js",
+    "main:dist/sweetalert2.all.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "src/sweetalert2.js",
+   "src/SweetAlert.js",
+   "src/utils/utils.js",
+   "src/utils/DismissReason.js",
+   "src/staticMethods.js",
+   "src/instanceMethods.js",
+   "src/privateProps.js",
+   "src/staticMethods/argsToParams.js",
+   "src/staticMethods/dom.js",
+   "src/staticMethods/fire.js",
+   "src/staticMethods/mixin.js",
+   "src/staticMethods/queue.js",
+   "src/staticMethods/showLoading.js",
+   "src/staticMethods/timer.js",
+   "src/utils/params.js",
+   "src/instanceMethods/hideLoading.js",
+   "src/instanceMethods/getInput.js",
+   "src/instanceMethods/close.js",
+   "src/instanceMethods/enable-disable-elements.js",
+   "src/instanceMethods/show-reset-validation-error.js",
+   "src/instanceMethods/progress-steps.js",
+   "src/instanceMethods/_main.js",
+   "src/instanceMethods/update.js",
+   "src/utils/dom/index.js",
+   "src/utils/dom/domUtils.js",
+   "src/utils/classes.js",
+   "src/globalState.js",
+   "src/utils/scrollbarFix.js",
+   "src/utils/iosFix.js",
+   "src/utils/ieFix.js",
+   "src/utils/aria.js",
+   "src/privateMethods.js",
+   "src/utils/Timer.js",
+   "src/utils/setParameters.js",
+   "src/utils/openPopup.js",
+   "src/utils/dom/inputUtils.js",
+   "src/instanceMethods/buttons-handlers.js",
+   "src/instanceMethods/keydown-handler.js",
+   "src/instanceMethods/popup-click-handler.js",
+   "src/utils/dom/init.js",
+   "src/utils/dom/getters.js",
+   "src/utils/dom/parseHtmlToContainer.js",
+   "src/utils/dom/animationEndEvent.js",
+   "src/utils/dom/measureScrollbar.js",
+   "src/utils/dom/renderers/render.js",
+   "src/constants.js",
+   "src/utils/defaultInputValidators.js",
+   "src/utils/isNodeEnv.js",
+   "src/utils/dom/renderers/renderActions.js",
+   "src/utils/dom/renderers/renderContainer.js",
+   "src/utils/dom/renderers/renderContent.js",
+   "src/utils/dom/renderers/renderFooter.js",
+   "src/utils/dom/renderers/renderHeader.js",
+   "src/utils/dom/renderers/renderPopup.js",
+   "src/utils/dom/renderers/renderInput.js",
+   "src/utils/dom/renderers/renderCloseButton.js",
+   "src/utils/dom/renderers/renderIcon.js",
+   "src/utils/dom/renderers/renderImage.js",
+   "src/utils/dom/renderers/renderProgressSteps.js",
+   "src/utils/dom/renderers/renderTitle.js"
+  ],
+  "raw": 97967,
+  "min": 48339,
+  "error": null
+ },
+ {
+  "pkg": "sweetalert2",
+  "v": "11.3.9",
+  "aletheia": [
+   "dist/sweetalert2.all.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "src/sweetalert2.js",
+   "unusable": [
+    "browser:dist/sweetalert2.all.js",
+    "main:dist/sweetalert2.all.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "src/sweetalert2.js",
+   "src/SweetAlert.js",
+   "src/utils/params.js",
+   "src/utils/dom/index.js",
+   "src/utils/utils.js",
+   "src/utils/DismissReason.js",
+   "src/utils/aria.js",
+   "src/utils/getTemplateParams.js",
+   "src/utils/setParameters.js",
+   "src/utils/Timer.js",
+   "src/utils/openPopup.js",
+   "src/utils/dom/inputUtils.js",
+   "src/buttons-handlers.js",
+   "src/popup-click-handler.js",
+   "src/keydown-handler.js",
+   "src/staticMethods.js",
+   "src/instanceMethods.js",
+   "src/privateProps.js",
+   "src/privateMethods.js",
+   "src/globalState.js",
+   "src/utils/dom/domUtils.js",
+   "src/utils/dom/init.js",
+   "src/utils/dom/getters.js",
+   "src/utils/dom/parseHtmlToContainer.js",
+   "src/utils/dom/animationEndEvent.js",
+   "src/utils/dom/measureScrollbar.js",
+   "src/utils/dom/renderers/render.js",
+   "src/utils/defaultInputValidators.js",
+   "src/utils/classes.js",
+   "src/utils/scrollbarFix.js",
+   "src/utils/iosFix.js",
+   "src/staticMethods/showLoading.js",
+   "src/staticMethods/dom.js",
+   "src/staticMethods/argsToParams.js",
+   "src/staticMethods/fire.js",
+   "src/staticMethods/mixin.js",
+   "src/staticMethods/timer.js",
+   "src/staticMethods/bindClickHandler.js",
+   "src/instanceMethods/hideLoading.js",
+   "src/instanceMethods/getInput.js",
+   "src/instanceMethods/close.js",
+   "src/instanceMethods/enable-disable-elements.js",
+   "src/instanceMethods/validation-message.js",
+   "src/instanceMethods/progress-steps.js",
+   "src/instanceMethods/update.js",
+   "src/instanceMethods/_destroy.js",
+   "src/constants.js",
+   "src/utils/isNodeEnv.js",
+   "src/utils/dom/renderers/renderActions.js",
+   "src/utils/dom/renderers/renderContainer.js",
+   "src/utils/dom/renderers/renderContent.js",
+   "src/utils/dom/renderers/renderFooter.js",
+   "src/utils/dom/renderers/renderCloseButton.js",
+   "src/utils/dom/renderers/renderIcon.js",
+   "src/utils/dom/renderers/renderImage.js",
+   "src/utils/dom/renderers/renderProgressSteps.js",
+   "src/utils/dom/renderers/renderTitle.js",
+   "src/utils/dom/renderers/renderPopup.js",
+   "src/utils/dom/renderers/renderInput.js"
+  ],
+  "raw": 119436,
+  "min": 56365,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.0.16",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/index-d1aa9293.js"
+  ],
+  "raw": 86621,
+  "min": 18272,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.1.1",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/index-d1aa9293.js"
+  ],
+  "raw": 86621,
+  "min": 18272,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.1.2",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/index-d1aa9293.js"
+  ],
+  "raw": 86752,
+  "min": 18393,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.2.0",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-dc8d7000.js"
+  ],
+  "raw": 16754,
+  "min": 16048,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.2.3",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-dc8d7000.js"
+  ],
+  "raw": 16754,
+  "min": 16048,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.2",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-956efa27.js"
+  ],
+  "raw": 17394,
+  "min": 16672,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.10",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-07bb1bed.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 18465,
+  "min": 17720,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.11",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-07bb1bed.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 18947,
+  "min": 18202,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.12",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-07bb1bed.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 18978,
+  "min": 18233,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.14",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-2244534c.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 19095,
+  "min": 18347,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.15",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-13ddaf31.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 20649,
+  "min": 20065,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.17",
+  "aletheia": [
+   "cdn.js (MISSING)"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-13ddaf31.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 20649,
+  "min": 20065,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.20",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21418,
+  "min": 20834,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.22",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21406,
+  "min": 20822,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.26",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21718,
+  "min": 21134,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.28",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21745,
+  "min": 21161,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.34",
+  "aletheia": [
+   "cdn.js (MISSING)"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21904,
+  "min": 21320,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.36",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce347974.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 21904,
+  "min": 21320,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.41",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23628,
+  "min": 23074,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.42",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23628,
+  "min": 23074,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.47",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23628,
+  "min": 23074,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.49",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23628,
+  "min": 23074,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.51",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23642,
+  "min": 23088,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.54",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23570,
+  "min": 23016,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.55",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23570,
+  "min": 23016,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.56",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23570,
+  "min": 23016,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.58",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23570,
+  "min": 23016,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.61",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23595,
+  "min": 23041,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.68",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23595,
+  "min": 23041,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.70",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23595,
+  "min": 23041,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.73",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23595,
+  "min": 23041,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.83",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23774,
+  "min": 23220,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.84",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23774,
+  "min": 23220,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.94",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23796,
+  "min": 23242,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.96",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23796,
+  "min": 23242,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.97",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23796,
+  "min": 23242,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.98",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23796,
+  "min": 23242,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.99",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 23796,
+  "min": 23242,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.101",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24535,
+  "min": 23981,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.103",
+  "aletheia": [
+   "cdn.js (MISSING)"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24535,
+  "min": 23981,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.105",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24535,
+  "min": 23981,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.108",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24591,
+  "min": 24037,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.113",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24578,
+  "min": 24024,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.117",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24608,
+  "min": 24054,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.127",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24664,
+  "min": 24110,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.132",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24685,
+  "min": 24131,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.133",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-5b7da777.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 24713,
+  "min": 24159,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.142",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-680d3694.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 25369,
+  "min": 24806,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.150",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab68ad11.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 27058,
+  "min": 26494,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.154",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab68ad11.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 27058,
+  "min": 26494,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.172",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab68ad11.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 27378,
+  "min": 26814,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.180",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab68ad11.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 27524,
+  "min": 26960,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.182",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab68ad11.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 27596,
+  "min": 27032,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.185",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-c137dc82.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 30537,
+  "min": 29973,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.198",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-c137dc82.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 30695,
+  "min": 30131,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.206",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-1640d77f.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 32323,
+  "min": 31703,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.215",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 32672,
+  "min": 32052,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.218",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 32672,
+  "min": 32052,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.219",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 34920,
+  "min": 34300,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.221",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 34920,
+  "min": 34300,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.222",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 34920,
+  "min": 34300,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.230",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-b30c2ad9.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 34976,
+  "min": 34356,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.243",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ab41bab5.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 41617,
+  "min": 40910,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.254",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce75b047.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 77440,
+  "min": 76271,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.263",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce75b047.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 77572,
+  "min": 76403,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.268",
+  "aletheia": [
+   "cdn.js (MISSING)"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce75b047.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 77599,
+  "min": 76430,
+  "error": null
+ },
+ {
+  "pkg": "@zonos/elements",
+  "v": "1.3.278",
+  "aletheia": [
+   "dist/zonos-elements/zonos-elements.esm.js"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/zonos-elements/zonos-elements.esm.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/zonos-elements/zonos-elements.esm.js",
+   "dist/zonos-elements/p-ce75b047.js",
+   "dist/zonos-elements/p-e1255160.js"
+  ],
+  "raw": 77730,
+  "min": 76561,
+  "error": null
+ },
+ {
+  "pkg": "ionicons",
+  "v": "5.5.0",
+  "aletheia": [
+   "dist/ionicons.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/ionicons.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-1880c860.js",
+   "dist/esm/utils-bc896e4b.js"
+  ],
+  "raw": 42842,
+  "min": 9870,
+  "error": null
+ },
+ {
+  "pkg": "ionicons",
+  "v": "5.5.1",
+  "aletheia": [
+   "dist/ionicons.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/ionicons.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-4f847845.js",
+   "dist/esm/index-468d974f.js"
+  ],
+  "raw": 42752,
+  "min": 9870,
+  "error": null
+ },
+ {
+  "pkg": "canvas-confetti",
+  "v": "1.5.0",
+  "aletheia": [
+   "dist/confetti.browser.js (MISSING)"
+  ],
+  "entry": {
+   "field": "main",
+   "file": "src/confetti.js",
+   "unusable": [
+    "jsdelivr:dist/confetti.browser.js",
+    "module:dist/confetti.module.mjs",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "src/confetti.js"
+  ],
+  "raw": 16701,
+  "min": 7104,
+  "error": null
+ },
+ {
+  "pkg": "vue-tel-input",
+  "v": "5.13.1",
+  "aletheia": [
+   "vue-tel-input.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "unpkg",
+   "file": "dist/vue-tel-input.umd.js",
+   "unusable": [
+    "jsdelivr:vue-tel-input.umd.js",
+    "exports:./vue-tel-input.esm.js",
+    "main:vue-tel-input.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/vue-tel-input.umd.js"
+  ],
+  "raw": 491214,
+  "min": 209721,
+  "error": null
+ },
+ {
+  "pkg": "vue-tel-input",
+  "v": "6.0.4",
+  "aletheia": [
+   "dist/vue-tel-input.cjs.js (MISSING)"
+  ],
+  "entry": null,
+  "files": [],
+  "raw": 0,
+  "min": 0,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "5.5.0",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/index-a35cc20f.js",
+   "dist/cjs/ionic-global-75ba08dd.js",
+   "dist/cjs/helpers-600d94b2.js",
+   "dist/cjs/animation-dd2e9078.js",
+   "dist/cjs/index-6476ce7f.js",
+   "dist/cjs/ios.transition-1af57484.js",
+   "dist/cjs/md.transition-2774effd.js",
+   "dist/cjs/cubic-bezier-0b2ccc35.js",
+   "dist/cjs/gesture-controller-29adda71.js",
+   "dist/cjs/index-98d43f07.js",
+   "dist/cjs/index-e1bb33c3.js",
+   "dist/cjs/hardware-back-button-87eee3af.js",
+   "dist/cjs/index-c847992a.js",
+   "dist/cjs/overlays-acd31bee.js",
+   "dist/cjs/shadow-css-476b8fcf.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/index-e806d1f6.js",
+   "dist/esm-es5/ionic-global-9d5c8ee3.js",
+   "dist/esm-es5/helpers-fde0057c.js",
+   "dist/esm-es5/animation-8c514e52.js",
+   "dist/esm-es5/index-4e81e1e8.js",
+   "dist/esm-es5/ios.transition-50904e2c.js",
+   "dist/esm-es5/md.transition-c9069a80.js",
+   "dist/esm-es5/cubic-bezier-eea9a7a9.js",
+   "dist/esm-es5/gesture-controller-31cb6bb9.js",
+   "dist/esm-es5/index-f49d994d.js",
+   "dist/esm-es5/index-9e3fe806.js",
+   "dist/esm-es5/hardware-back-button-389954a0.js",
+   "dist/esm-es5/index-1e47c645.js",
+   "dist/esm-es5/overlays-46020acc.js"
+  ],
+  "raw": 93121,
+  "min": 72013,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "5.6.0",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/helpers.js",
+   "components/animation.js",
+   "components/index4.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/index3.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/index-2a75be79.js",
+   "dist/cjs/ionic-global-e00fdf4a.js",
+   "dist/cjs/helpers-b13df8c9.js",
+   "dist/cjs/animation-969088f8.js",
+   "dist/cjs/index-b4269f8a.js",
+   "dist/cjs/ios.transition-ceb2af05.js",
+   "dist/cjs/md.transition-55d5f879.js",
+   "dist/cjs/cubic-bezier-0b2ccc35.js",
+   "dist/cjs/gesture-controller-29adda71.js",
+   "dist/cjs/index-98d43f07.js",
+   "dist/cjs/index-e1bb33c3.js",
+   "dist/cjs/hardware-back-button-148ce546.js",
+   "dist/cjs/index-6a38f16d.js",
+   "dist/cjs/overlays-2d98e1fd.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "dist/cjs/shadow-css-68294d2f.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/index-3ccd7557.js",
+   "dist/esm-es5/ionic-global-ddef3a45.js",
+   "dist/esm-es5/helpers-cf6e85ee.js",
+   "dist/esm-es5/animation-5782b3f0.js",
+   "dist/esm-es5/index-5ad3bc52.js",
+   "dist/esm-es5/ios.transition-e4969270.js",
+   "dist/esm-es5/md.transition-3c6a75be.js",
+   "dist/esm-es5/cubic-bezier-eea9a7a9.js",
+   "dist/esm-es5/gesture-controller-31cb6bb9.js",
+   "dist/esm-es5/index-f49d994d.js",
+   "dist/esm-es5/index-9e3fe806.js",
+   "dist/esm-es5/hardware-back-button-4a6b37fb.js",
+   "dist/esm-es5/index-8cd461d4.js",
+   "dist/esm-es5/overlays-d1b815d6.js"
+  ],
+  "raw": 94078,
+  "min": 72717,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "5.6.1",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "hydrate/index.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/helpers.js",
+   "components/animation.js",
+   "components/index4.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/index3.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/index-2a75be79.js",
+   "dist/cjs/ionic-global-e00fdf4a.js",
+   "dist/cjs/helpers-d381ec4d.js",
+   "dist/cjs/animation-13cbbb20.js",
+   "dist/cjs/index-c7f927fd.js",
+   "dist/cjs/ios.transition-cc09c708.js",
+   "dist/cjs/md.transition-22653eb0.js",
+   "dist/cjs/cubic-bezier-0b2ccc35.js",
+   "dist/cjs/gesture-controller-29adda71.js",
+   "dist/cjs/index-98d43f07.js",
+   "dist/cjs/index-e1bb33c3.js",
+   "dist/cjs/hardware-back-button-148ce546.js",
+   "dist/cjs/index-137fdcc8.js",
+   "dist/cjs/overlays-b9bea3ba.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "dist/cjs/shadow-css-68294d2f.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/index-3ccd7557.js",
+   "dist/esm-es5/ionic-global-ddef3a45.js",
+   "dist/esm-es5/helpers-dd7e4b7b.js",
+   "dist/esm-es5/animation-096c6391.js",
+   "dist/esm-es5/index-899f6740.js",
+   "dist/esm-es5/ios.transition-acb8ffe9.js",
+   "dist/esm-es5/md.transition-390786c3.js",
+   "dist/esm-es5/cubic-bezier-eea9a7a9.js",
+   "dist/esm-es5/gesture-controller-31cb6bb9.js",
+   "dist/esm-es5/index-f49d994d.js",
+   "dist/esm-es5/index-9e3fe806.js",
+   "dist/esm-es5/hardware-back-button-4a6b37fb.js",
+   "dist/esm-es5/index-3432b520.js",
+   "dist/esm-es5/overlays-738d7bc9.js"
+  ],
+  "raw": 94130,
+  "min": 72767,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "5.6.9",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-13cbbb20.js",
+   "dist/cjs/ios.transition-dc91d370.js",
+   "dist/cjs/md.transition-8db06046.js",
+   "dist/cjs/cubic-bezier-0b2ccc35.js",
+   "dist/cjs/index-98d43f07.js",
+   "dist/cjs/ionic-global-06f21c1a.js",
+   "dist/cjs/helpers-d381ec4d.js",
+   "dist/cjs/index-e1bb33c3.js",
+   "dist/cjs/index-920cc504.js",
+   "dist/cjs/index-ea5f8e16.js",
+   "dist/cjs/overlays-59863ad4.js",
+   "dist/cjs/gesture-controller-29adda71.js",
+   "dist/cjs/index-a0a08b2a.js",
+   "dist/cjs/hardware-back-button-148ce546.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "dist/cjs/shadow-css-c4152736.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-096c6391.js",
+   "dist/esm-es5/ios.transition-48010460.js",
+   "dist/esm-es5/md.transition-464fd4a8.js",
+   "dist/esm-es5/cubic-bezier-eea9a7a9.js",
+   "dist/esm-es5/index-f49d994d.js",
+   "dist/esm-es5/ionic-global-63a97a32.js",
+   "dist/esm-es5/helpers-dd7e4b7b.js",
+   "dist/esm-es5/index-9e3fe806.js",
+   "dist/esm-es5/index-c3ff7f2e.js",
+   "dist/esm-es5/index-0d58a5bf.js",
+   "dist/esm-es5/overlays-e9ccff30.js",
+   "dist/esm-es5/gesture-controller-31cb6bb9.js",
+   "dist/esm-es5/index-7a8b7a1c.js",
+   "dist/esm-es5/hardware-back-button-4a6b37fb.js"
+  ],
+  "raw": 94441,
+  "min": 72964,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.0.6",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-abbf2fb2.js",
+   "dist/cjs/ios.transition-dd4f9cf2.js",
+   "dist/cjs/md.transition-3b53492f.js",
+   "dist/cjs/cubic-bezier-1060abff.js",
+   "dist/cjs/index-56ab3ac3.js",
+   "dist/cjs/ionic-global-b8cea456.js",
+   "dist/cjs/helpers-376f7184.js",
+   "dist/cjs/index-365d7fb3.js",
+   "dist/cjs/index-f14ae831.js",
+   "dist/cjs/index-72c9914f.js",
+   "dist/cjs/overlays-91e95e83.js",
+   "dist/cjs/gesture-controller-3d1daf69.js",
+   "dist/cjs/index-8138ba57.js",
+   "dist/cjs/hardware-back-button-a7dedc7d.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-7e9a7324.js",
+   "dist/esm-es5/ios.transition-fd3697dd.js",
+   "dist/esm-es5/md.transition-3dcb82ac.js",
+   "dist/esm-es5/cubic-bezier-154a53a5.js",
+   "dist/esm-es5/index-41bf41f2.js",
+   "dist/esm-es5/ionic-global-a049bcbf.js",
+   "dist/esm-es5/helpers-6ff04165.js",
+   "dist/esm-es5/index-c841c933.js",
+   "dist/esm-es5/index-2497e97d.js",
+   "dist/esm-es5/index-b1478b64.js",
+   "dist/esm-es5/overlays-963ffac5.js",
+   "dist/esm-es5/gesture-controller-68c023a4.js",
+   "dist/esm-es5/index-06cd27b1.js",
+   "dist/esm-es5/hardware-back-button-ace6a71b.js"
+  ],
+  "raw": 100861,
+  "min": 77619,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.0.14",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-2832a87f.js",
+   "dist/cjs/ios.transition-bf0bd5f1.js",
+   "dist/cjs/md.transition-52f28f5b.js",
+   "dist/cjs/cubic-bezier-1060abff.js",
+   "dist/cjs/index-56ab3ac3.js",
+   "dist/cjs/ionic-global-647139c4.js",
+   "dist/cjs/helpers-b26578db.js",
+   "dist/cjs/index-365d7fb3.js",
+   "dist/cjs/index-25b54f72.js",
+   "dist/cjs/index-f77b4fa4.js",
+   "dist/cjs/overlays-841cc1df.js",
+   "dist/cjs/gesture-controller-3d1daf69.js",
+   "dist/cjs/index-e9d456ae.js",
+   "dist/cjs/hardware-back-button-a7dedc7d.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-19dbf9bf.js",
+   "dist/esm-es5/ios.transition-8b6a776a.js",
+   "dist/esm-es5/md.transition-da866119.js",
+   "dist/esm-es5/cubic-bezier-154a53a5.js",
+   "dist/esm-es5/index-41bf41f2.js",
+   "dist/esm-es5/ionic-global-0ebe321c.js",
+   "dist/esm-es5/helpers-6e1e5b65.js",
+   "dist/esm-es5/index-c841c933.js",
+   "dist/esm-es5/index-e6c2c822.js",
+   "dist/esm-es5/index-cdb1cf94.js",
+   "dist/esm-es5/overlays-36d3475d.js",
+   "dist/esm-es5/gesture-controller-68c023a4.js",
+   "dist/esm-es5/index-b3eecb14.js",
+   "dist/esm-es5/hardware-back-button-ace6a71b.js"
+  ],
+  "raw": 102113,
+  "min": 78828,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.1.2",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-519a3f58.js",
+   "dist/cjs/ios.transition-b886370a.js",
+   "dist/cjs/md.transition-508ad653.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-3477fef9.js",
+   "dist/cjs/helpers-f20dea36.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-02395e10.js",
+   "dist/cjs/index-4fc12deb.js",
+   "dist/cjs/overlays-0aef7441.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-e9d456ae.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-968c84bb.js",
+   "dist/esm-es5/ios.transition-d8ab3f5d.js",
+   "dist/esm-es5/md.transition-786d8115.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-f1ce4d2d.js",
+   "dist/esm-es5/helpers-1ec1a6dd.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-c71f6940.js",
+   "dist/esm-es5/index-80f4ba42.js",
+   "dist/esm-es5/overlays-1159a357.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-b3eecb14.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 102868,
+  "min": 79259,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.1.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-0b06daf1.js",
+   "dist/cjs/ios.transition-c158ebfe.js",
+   "dist/cjs/md.transition-54a6ab32.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-3477fef9.js",
+   "dist/cjs/helpers-cb31c69a.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-bc39a44d.js",
+   "dist/cjs/index-ffe2f9a9.js",
+   "dist/cjs/overlays-230845e4.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-e9d456ae.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-36c1d77d.js",
+   "dist/esm-es5/ios.transition-248dea7c.js",
+   "dist/esm-es5/md.transition-d04040a2.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-f1ce4d2d.js",
+   "dist/esm-es5/helpers-4d272360.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-2b53f989.js",
+   "dist/esm-es5/index-b5382161.js",
+   "dist/esm-es5/overlays-ff47fddd.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-b3eecb14.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 103856,
+  "min": 80153,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.1.11",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-0b06daf1.js",
+   "dist/cjs/ios.transition-10d5806c.js",
+   "dist/cjs/md.transition-08563584.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-0bc925ec.js",
+   "dist/cjs/helpers-cb31c69a.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-e5cc936b.js",
+   "dist/cjs/index-2e6b217a.js",
+   "dist/cjs/overlays-7825e83a.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-e8e84432.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-36c1d77d.js",
+   "dist/esm-es5/ios.transition-0e6ef329.js",
+   "dist/esm-es5/md.transition-60a7da81.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-00475c3a.js",
+   "dist/esm-es5/helpers-4d272360.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-7e1d3e32.js",
+   "dist/esm-es5/index-b3ffdd38.js",
+   "dist/esm-es5/overlays-ab6211c7.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-88bdeaae.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 103869,
+  "min": 80171,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.2.2",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "hydrate/index.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "dist/cjs/animation-0b06daf1.js",
+   "dist/cjs/ios.transition-10d5806c.js",
+   "dist/cjs/md.transition-08563584.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-0bc925ec.js",
+   "dist/cjs/helpers-cb31c69a.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-e5cc936b.js",
+   "dist/cjs/index-2e6b217a.js",
+   "dist/cjs/overlays-7825e83a.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-e8e84432.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-36c1d77d.js",
+   "dist/esm-es5/ios.transition-0e6ef329.js",
+   "dist/esm-es5/md.transition-60a7da81.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-00475c3a.js",
+   "dist/esm-es5/helpers-4d272360.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-7e1d3e32.js",
+   "dist/esm-es5/index-b3ffdd38.js",
+   "dist/esm-es5/overlays-ab6211c7.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-88bdeaae.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 103869,
+  "min": 80171,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.2.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "components/ion-accordion.js",
+   "components/ion-accordion-group.js",
+   "components/ion-action-sheet.js",
+   "components/ion-alert.js",
+   "components/ion-app.js",
+   "components/ion-avatar.js",
+   "components/ion-back-button.js",
+   "components/ion-backdrop.js",
+   "components/ion-badge.js",
+   "components/ion-breadcrumb.js",
+   "components/ion-breadcrumbs.js",
+   "components/ion-button.js",
+   "components/ion-buttons.js",
+   "components/ion-card.js",
+   "components/ion-card-content.js",
+   "components/ion-card-header.js",
+   "components/ion-card-subtitle.js",
+   "components/ion-card-title.js",
+   "components/ion-checkbox.js",
+   "components/ion-chip.js",
+   "components/ion-col.js",
+   "components/ion-content.js",
+   "components/ion-datetime.js",
+   "components/ion-datetime-button.js",
+   "components/ion-fab.js",
+   "components/ion-fab-button.js",
+   "components/ion-fab-list.js",
+   "components/ion-footer.js",
+   "components/ion-grid.js",
+   "components/ion-header.js",
+   "components/ion-icon.js",
+   "components/ion-img.js",
+   "components/ion-infinite-scroll.js",
+   "components/ion-infinite-scroll-content.js",
+   "components/ion-input.js",
+   "components/ion-item.js",
+   "components/ion-item-divider.js",
+   "components/ion-item-group.js",
+   "components/ion-item-option.js",
+   "components/ion-item-options.js",
+   "components/ion-item-sliding.js",
+   "components/ion-label.js",
+   "components/ion-list.js",
+   "components/ion-list-header.js",
+   "components/ion-loading.js",
+   "components/ion-menu.js",
+   "components/ion-menu-button.js",
+   "components/ion-menu-toggle.js",
+   "components/ion-modal.js",
+   "components/ion-nav.js",
+   "components/ion-nav-link.js",
+   "components/ion-note.js",
+   "components/ion-picker.js",
+   "components/ion-picker-column.js",
+   "components/ion-picker-column-internal.js",
+   "components/ion-picker-internal.js",
+   "components/ion-popover.js",
+   "components/ion-progress-bar.js",
+   "components/ion-radio.js",
+   "components/ion-radio-group.js",
+   "components/ion-range.js",
+   "components/ion-refresher.js",
+   "components/ion-refresher-content.js",
+   "components/ion-reorder.js",
+   "components/ion-reorder-group.js",
+   "components/ion-ripple-effect.js",
+   "components/ion-route.js",
+   "components/ion-route-redirect.js",
+   "components/ion-router.js",
+   "components/ion-router-link.js",
+   "components/ion-router-outlet.js",
+   "components/ion-row.js",
+   "components/ion-searchbar.js",
+   "components/ion-segment.js",
+   "components/ion-segment-button.js",
+   "components/ion-select.js",
+   "components/ion-select-option.js",
+   "components/ion-select-popover.js",
+   "components/ion-skeleton-text.js",
+   "components/ion-slide.js",
+   "components/ion-slides.js",
+   "components/ion-spinner.js",
+   "components/ion-split-pane.js",
+   "components/ion-tab.js",
+   "components/ion-tab-bar.js",
+   "components/ion-tab-button.js",
+   "components/ion-tabs.js",
+   "components/ion-text.js",
+   "components/ion-textarea.js",
+   "components/ion-thumbnail.js",
+   "components/ion-title.js",
+   "components/ion-toast.js",
+   "components/ion-toggle.js",
+   "components/ion-toolbar.js",
+   "components/ion-virtual-scroll.js",
+   "dist/cjs/animation-0b06daf1.js",
+   "dist/cjs/ios.transition-55007f19.js",
+   "dist/cjs/md.transition-624c228f.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-67ac32ad.js",
+   "dist/cjs/helpers-cb31c69a.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-e96d2f61.js",
+   "dist/cjs/index-948d6476.js",
+   "dist/cjs/overlays-b73f4d75.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-d5a987d3.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index6.js",
+   "components/icon.js",
+   "components/action-sheet.js",
+   "components/alert.js",
+   "components/theme.js",
+   "components/ripple-effect.js",
+   "components/backdrop.js",
+   "components/button.js",
+   "components/buttons.js",
+   "components/checkbox.js",
+   "components/dir.js",
+   "components/focus-visible.js",
+   "components/index7.js",
+   "components/parse.js",
+   "components/item.js",
+   "components/label.js",
+   "components/note.js",
+   "components/picker-column-internal.js",
+   "components/picker-internal.js",
+   "components/popover.js",
+   "components/index8.js",
+   "components/keyboard-controller.js",
+   "components/spinner.js",
+   "components/list.js",
+   "components/list-header.js",
+   "components/menu-toggle-util.js",
+   "components/framework-delegate.js",
+   "components/keyboard.js",
+   "components/index9.js",
+   "components/picker-column.js",
+   "components/radio.js",
+   "components/radio-group.js",
+   "components/haptic.js",
+   "components/select-popover.js",
+   "components/button-active.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-36c1d77d.js",
+   "dist/esm-es5/ios.transition-8b9192bb.js",
+   "dist/esm-es5/md.transition-4352cd7a.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-04e268e7.js",
+   "dist/esm-es5/helpers-4d272360.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-8191d09f.js",
+   "dist/esm-es5/index-e7c8c45c.js",
+   "dist/esm-es5/overlays-f469834d.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-1a99aeb7.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 103911,
+  "min": 80201,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.2.5",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "components/ion-accordion.js",
+   "components/ion-accordion-group.js",
+   "components/ion-action-sheet.js",
+   "components/ion-alert.js",
+   "components/ion-app.js",
+   "components/ion-avatar.js",
+   "components/ion-back-button.js",
+   "components/ion-backdrop.js",
+   "components/ion-badge.js",
+   "components/ion-breadcrumb.js",
+   "components/ion-breadcrumbs.js",
+   "components/ion-button.js",
+   "components/ion-buttons.js",
+   "components/ion-card.js",
+   "components/ion-card-content.js",
+   "components/ion-card-header.js",
+   "components/ion-card-subtitle.js",
+   "components/ion-card-title.js",
+   "components/ion-checkbox.js",
+   "components/ion-chip.js",
+   "components/ion-col.js",
+   "components/ion-content.js",
+   "components/ion-datetime.js",
+   "components/ion-datetime-button.js",
+   "components/ion-fab.js",
+   "components/ion-fab-button.js",
+   "components/ion-fab-list.js",
+   "components/ion-footer.js",
+   "components/ion-grid.js",
+   "components/ion-header.js",
+   "components/ion-icon.js",
+   "components/ion-img.js",
+   "components/ion-infinite-scroll.js",
+   "components/ion-infinite-scroll-content.js",
+   "components/ion-input.js",
+   "components/ion-item.js",
+   "components/ion-item-divider.js",
+   "components/ion-item-group.js",
+   "components/ion-item-option.js",
+   "components/ion-item-options.js",
+   "components/ion-item-sliding.js",
+   "components/ion-label.js",
+   "components/ion-list.js",
+   "components/ion-list-header.js",
+   "components/ion-loading.js",
+   "components/ion-menu.js",
+   "components/ion-menu-button.js",
+   "components/ion-menu-toggle.js",
+   "components/ion-modal.js",
+   "components/ion-nav.js",
+   "components/ion-nav-link.js",
+   "components/ion-note.js",
+   "components/ion-picker.js",
+   "components/ion-picker-column.js",
+   "components/ion-picker-column-internal.js",
+   "components/ion-picker-internal.js",
+   "components/ion-popover.js",
+   "components/ion-progress-bar.js",
+   "components/ion-radio.js",
+   "components/ion-radio-group.js",
+   "components/ion-range.js",
+   "components/ion-refresher.js",
+   "components/ion-refresher-content.js",
+   "components/ion-reorder.js",
+   "components/ion-reorder-group.js",
+   "components/ion-ripple-effect.js",
+   "components/ion-route.js",
+   "components/ion-route-redirect.js",
+   "components/ion-router.js",
+   "components/ion-router-link.js",
+   "components/ion-router-outlet.js",
+   "components/ion-row.js",
+   "components/ion-searchbar.js",
+   "components/ion-segment.js",
+   "components/ion-segment-button.js",
+   "components/ion-select.js",
+   "components/ion-select-option.js",
+   "components/ion-select-popover.js",
+   "components/ion-skeleton-text.js",
+   "components/ion-slide.js",
+   "components/ion-slides.js",
+   "components/ion-spinner.js",
+   "components/ion-split-pane.js",
+   "components/ion-tab.js",
+   "components/ion-tab-bar.js",
+   "components/ion-tab-button.js",
+   "components/ion-tabs.js",
+   "components/ion-text.js",
+   "components/ion-textarea.js",
+   "components/ion-thumbnail.js",
+   "components/ion-title.js",
+   "components/ion-toast.js",
+   "components/ion-toggle.js",
+   "components/ion-toolbar.js",
+   "components/ion-virtual-scroll.js",
+   "dist/cjs/animation-0b06daf1.js",
+   "dist/cjs/ios.transition-55007f19.js",
+   "dist/cjs/md.transition-624c228f.js",
+   "dist/cjs/cubic-bezier-16d7da31.js",
+   "dist/cjs/index-93e6ac74.js",
+   "dist/cjs/ionic-global-67ac32ad.js",
+   "dist/cjs/helpers-cb31c69a.js",
+   "dist/cjs/index-94145b59.js",
+   "dist/cjs/index-e96d2f61.js",
+   "dist/cjs/index-948d6476.js",
+   "dist/cjs/overlays-b73f4d75.js",
+   "dist/cjs/gesture-controller-e000c3cf.js",
+   "dist/cjs/index-d5a987d3.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index6.js",
+   "components/icon.js",
+   "components/action-sheet.js",
+   "components/alert.js",
+   "components/theme.js",
+   "components/ripple-effect.js",
+   "components/backdrop.js",
+   "components/button.js",
+   "components/buttons.js",
+   "components/checkbox.js",
+   "components/dir.js",
+   "components/focus-visible.js",
+   "components/index7.js",
+   "components/parse.js",
+   "components/item.js",
+   "components/label.js",
+   "components/note.js",
+   "components/picker-column-internal.js",
+   "components/picker-internal.js",
+   "components/popover.js",
+   "components/index8.js",
+   "components/keyboard-controller.js",
+   "components/spinner.js",
+   "components/list.js",
+   "components/list-header.js",
+   "components/menu-toggle-util.js",
+   "components/framework-delegate.js",
+   "components/keyboard.js",
+   "components/index9.js",
+   "components/picker-column.js",
+   "components/radio.js",
+   "components/radio-group.js",
+   "components/haptic.js",
+   "components/select-popover.js",
+   "components/button-active.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-36c1d77d.js",
+   "dist/esm-es5/ios.transition-8b9192bb.js",
+   "dist/esm-es5/md.transition-4352cd7a.js",
+   "dist/esm-es5/cubic-bezier-c313947a.js",
+   "dist/esm-es5/index-3f1a7d95.js",
+   "dist/esm-es5/ionic-global-04e268e7.js",
+   "dist/esm-es5/helpers-4d272360.js",
+   "dist/esm-es5/index-dff497fb.js",
+   "dist/esm-es5/index-8191d09f.js",
+   "dist/esm-es5/index-e7c8c45c.js",
+   "dist/esm-es5/overlays-f469834d.js",
+   "dist/esm-es5/gesture-controller-17e82006.js",
+   "dist/esm-es5/index-1a99aeb7.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 103911,
+  "min": 80201,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.5.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "components/ion-accordion.js",
+   "components/ion-accordion-group.js",
+   "components/ion-action-sheet.js",
+   "components/ion-alert.js",
+   "components/ion-app.js",
+   "components/ion-avatar.js",
+   "components/ion-back-button.js",
+   "components/ion-backdrop.js",
+   "components/ion-badge.js",
+   "components/ion-breadcrumb.js",
+   "components/ion-breadcrumbs.js",
+   "components/ion-button.js",
+   "components/ion-buttons.js",
+   "components/ion-card.js",
+   "components/ion-card-content.js",
+   "components/ion-card-header.js",
+   "components/ion-card-subtitle.js",
+   "components/ion-card-title.js",
+   "components/ion-checkbox.js",
+   "components/ion-chip.js",
+   "components/ion-col.js",
+   "components/ion-content.js",
+   "components/ion-datetime.js",
+   "components/ion-datetime-button.js",
+   "components/ion-fab.js",
+   "components/ion-fab-button.js",
+   "components/ion-fab-list.js",
+   "components/ion-footer.js",
+   "components/ion-grid.js",
+   "components/ion-header.js",
+   "components/ion-icon.js",
+   "components/ion-img.js",
+   "components/ion-infinite-scroll.js",
+   "components/ion-infinite-scroll-content.js",
+   "components/ion-input.js",
+   "components/ion-item.js",
+   "components/ion-item-divider.js",
+   "components/ion-item-group.js",
+   "components/ion-item-option.js",
+   "components/ion-item-options.js",
+   "components/ion-item-sliding.js",
+   "components/ion-label.js",
+   "components/ion-list.js",
+   "components/ion-list-header.js",
+   "components/ion-loading.js",
+   "components/ion-menu.js",
+   "components/ion-menu-button.js",
+   "components/ion-menu-toggle.js",
+   "components/ion-modal.js",
+   "components/ion-nav.js",
+   "components/ion-nav-link.js",
+   "components/ion-note.js",
+   "components/ion-picker.js",
+   "components/ion-picker-column.js",
+   "components/ion-picker-column-internal.js",
+   "components/ion-picker-internal.js",
+   "components/ion-popover.js",
+   "components/ion-progress-bar.js",
+   "components/ion-radio.js",
+   "components/ion-radio-group.js",
+   "components/ion-range.js",
+   "components/ion-refresher.js",
+   "components/ion-refresher-content.js",
+   "components/ion-reorder.js",
+   "components/ion-reorder-group.js",
+   "components/ion-ripple-effect.js",
+   "components/ion-route.js",
+   "components/ion-route-redirect.js",
+   "components/ion-router.js",
+   "components/ion-router-link.js",
+   "components/ion-router-outlet.js",
+   "components/ion-row.js",
+   "components/ion-searchbar.js",
+   "components/ion-segment.js",
+   "components/ion-segment-button.js",
+   "components/ion-select.js",
+   "components/ion-select-option.js",
+   "components/ion-select-popover.js",
+   "components/ion-skeleton-text.js",
+   "components/ion-slide.js",
+   "components/ion-slides.js",
+   "components/ion-spinner.js",
+   "components/ion-split-pane.js",
+   "components/ion-tab.js",
+   "components/ion-tab-bar.js",
+   "components/ion-tab-button.js",
+   "components/ion-tabs.js",
+   "components/ion-text.js",
+   "components/ion-textarea.js",
+   "components/ion-thumbnail.js",
+   "components/ion-title.js",
+   "components/ion-toast.js",
+   "components/ion-toggle.js",
+   "components/ion-toolbar.js",
+   "components/ion-virtual-scroll.js",
+   "dist/cjs/animation-766087ba.js",
+   "dist/cjs/ios.transition-58f8106a.js",
+   "dist/cjs/md.transition-eb963040.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-b4ea2adc.js",
+   "dist/cjs/helpers-ebc49e0f.js",
+   "dist/cjs/index-fecc057e.js",
+   "dist/cjs/index-9f105a7f.js",
+   "dist/cjs/index-d56ebe04.js",
+   "dist/cjs/overlays-f41e9ec1.js",
+   "dist/cjs/index-823295fd.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-cbf0b508.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/index6.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index7.js",
+   "components/icon.js",
+   "components/action-sheet.js",
+   "components/alert.js",
+   "components/theme.js",
+   "components/ripple-effect.js",
+   "components/backdrop.js",
+   "components/button.js",
+   "components/buttons.js",
+   "components/checkbox.js",
+   "components/dir.js",
+   "components/focus-visible.js",
+   "components/index8.js",
+   "components/data.js",
+   "components/item.js",
+   "components/label.js",
+   "components/note.js",
+   "components/picker-column-internal.js",
+   "components/picker-internal.js",
+   "components/popover.js",
+   "components/index9.js",
+   "components/keyboard-controller.js",
+   "components/spinner.js",
+   "components/list.js",
+   "components/list-header.js",
+   "components/menu-toggle-util.js",
+   "components/framework-delegate.js",
+   "components/keyboard.js",
+   "components/picker-column.js",
+   "components/radio.js",
+   "components/radio-group.js",
+   "components/haptic.js",
+   "components/select-popover.js",
+   "components/button-active.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-4ff3f603.js",
+   "dist/esm-es5/ios.transition-4a0deed6.js",
+   "dist/esm-es5/md.transition-0d261204.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-c74e4951.js",
+   "dist/esm-es5/helpers-3b390e48.js",
+   "dist/esm-es5/index-eda38007.js",
+   "dist/esm-es5/index-27c7e5c4.js",
+   "dist/esm-es5/index-2b839939.js",
+   "dist/esm-es5/overlays-5fc09c9a.js",
+   "dist/esm-es5/index-33ffec25.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-8e692445.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 104825,
+  "min": 80875,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.5.6",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "hydrate/index.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "components/ion-accordion.js",
+   "components/ion-accordion-group.js",
+   "components/ion-action-sheet.js",
+   "components/ion-alert.js",
+   "components/ion-app.js",
+   "components/ion-avatar.js",
+   "components/ion-back-button.js",
+   "components/ion-backdrop.js",
+   "components/ion-badge.js",
+   "components/ion-breadcrumb.js",
+   "components/ion-breadcrumbs.js",
+   "components/ion-button.js",
+   "components/ion-buttons.js",
+   "components/ion-card.js",
+   "components/ion-card-content.js",
+   "components/ion-card-header.js",
+   "components/ion-card-subtitle.js",
+   "components/ion-card-title.js",
+   "components/ion-checkbox.js",
+   "components/ion-chip.js",
+   "components/ion-col.js",
+   "components/ion-content.js",
+   "components/ion-datetime.js",
+   "components/ion-datetime-button.js",
+   "components/ion-fab.js",
+   "components/ion-fab-button.js",
+   "components/ion-fab-list.js",
+   "components/ion-footer.js",
+   "components/ion-grid.js",
+   "components/ion-header.js",
+   "components/ion-icon.js",
+   "components/ion-img.js",
+   "components/ion-infinite-scroll.js",
+   "components/ion-infinite-scroll-content.js",
+   "components/ion-input.js",
+   "components/ion-item.js",
+   "components/ion-item-divider.js",
+   "components/ion-item-group.js",
+   "components/ion-item-option.js",
+   "components/ion-item-options.js",
+   "components/ion-item-sliding.js",
+   "components/ion-label.js",
+   "components/ion-list.js",
+   "components/ion-list-header.js",
+   "components/ion-loading.js",
+   "components/ion-menu.js",
+   "components/ion-menu-button.js",
+   "components/ion-menu-toggle.js",
+   "components/ion-modal.js",
+   "components/ion-nav.js",
+   "components/ion-nav-link.js",
+   "components/ion-note.js",
+   "components/ion-picker.js",
+   "components/ion-picker-column.js",
+   "components/ion-picker-column-internal.js",
+   "components/ion-picker-internal.js",
+   "components/ion-popover.js",
+   "components/ion-progress-bar.js",
+   "components/ion-radio.js",
+   "components/ion-radio-group.js",
+   "components/ion-range.js",
+   "components/ion-refresher.js",
+   "components/ion-refresher-content.js",
+   "components/ion-reorder.js",
+   "components/ion-reorder-group.js",
+   "components/ion-ripple-effect.js",
+   "components/ion-route.js",
+   "components/ion-route-redirect.js",
+   "components/ion-router.js",
+   "components/ion-router-link.js",
+   "components/ion-router-outlet.js",
+   "components/ion-row.js",
+   "components/ion-searchbar.js",
+   "components/ion-segment.js",
+   "components/ion-segment-button.js",
+   "components/ion-select.js",
+   "components/ion-select-option.js",
+   "components/ion-select-popover.js",
+   "components/ion-skeleton-text.js",
+   "components/ion-slide.js",
+   "components/ion-slides.js",
+   "components/ion-spinner.js",
+   "components/ion-split-pane.js",
+   "components/ion-tab.js",
+   "components/ion-tab-bar.js",
+   "components/ion-tab-button.js",
+   "components/ion-tabs.js",
+   "components/ion-text.js",
+   "components/ion-textarea.js",
+   "components/ion-thumbnail.js",
+   "components/ion-title.js",
+   "components/ion-toast.js",
+   "components/ion-toggle.js",
+   "components/ion-toolbar.js",
+   "components/ion-virtual-scroll.js",
+   "dist/cjs/animation-766087ba.js",
+   "dist/cjs/ios.transition-58f8106a.js",
+   "dist/cjs/md.transition-eb963040.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-b4ea2adc.js",
+   "dist/cjs/helpers-ebc49e0f.js",
+   "dist/cjs/index-a2159ff5.js",
+   "dist/cjs/index-9f105a7f.js",
+   "dist/cjs/index-d56ebe04.js",
+   "dist/cjs/overlays-f41e9ec1.js",
+   "dist/cjs/index-823295fd.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-cbf0b508.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/index6.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index7.js",
+   "components/icon.js",
+   "components/action-sheet.js",
+   "components/alert.js",
+   "components/theme.js",
+   "components/ripple-effect.js",
+   "components/backdrop.js",
+   "components/button.js",
+   "components/buttons.js",
+   "components/checkbox.js",
+   "components/dir.js",
+   "components/focus-visible.js",
+   "components/index8.js",
+   "components/data.js",
+   "components/item.js",
+   "components/label.js",
+   "components/note.js",
+   "components/picker-column-internal.js",
+   "components/picker-internal.js",
+   "components/popover.js",
+   "components/index9.js",
+   "components/keyboard-controller.js",
+   "components/spinner.js",
+   "components/list.js",
+   "components/list-header.js",
+   "components/menu-toggle-util.js",
+   "components/framework-delegate.js",
+   "components/keyboard.js",
+   "components/picker-column.js",
+   "components/radio.js",
+   "components/radio-group.js",
+   "components/haptic.js",
+   "components/select-popover.js",
+   "components/button-active.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-4ff3f603.js",
+   "dist/esm-es5/ios.transition-4a0deed6.js",
+   "dist/esm-es5/md.transition-0d261204.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-c74e4951.js",
+   "dist/esm-es5/helpers-3b390e48.js",
+   "dist/esm-es5/index-6661fe90.js",
+   "dist/esm-es5/index-27c7e5c4.js",
+   "dist/esm-es5/index-2b839939.js",
+   "dist/esm-es5/overlays-5fc09c9a.js",
+   "dist/esm-es5/index-33ffec25.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-8e692445.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 105018,
+  "min": 81059,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "6.6.1",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "hydrate/index.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/index5.js",
+   "components/overlays.js",
+   "components/ion-accordion.js",
+   "components/ion-accordion-group.js",
+   "components/ion-action-sheet.js",
+   "components/ion-alert.js",
+   "components/ion-app.js",
+   "components/ion-avatar.js",
+   "components/ion-back-button.js",
+   "components/ion-backdrop.js",
+   "components/ion-badge.js",
+   "components/ion-breadcrumb.js",
+   "components/ion-breadcrumbs.js",
+   "components/ion-button.js",
+   "components/ion-buttons.js",
+   "components/ion-card.js",
+   "components/ion-card-content.js",
+   "components/ion-card-header.js",
+   "components/ion-card-subtitle.js",
+   "components/ion-card-title.js",
+   "components/ion-checkbox.js",
+   "components/ion-chip.js",
+   "components/ion-col.js",
+   "components/ion-content.js",
+   "components/ion-datetime.js",
+   "components/ion-datetime-button.js",
+   "components/ion-fab.js",
+   "components/ion-fab-button.js",
+   "components/ion-fab-list.js",
+   "components/ion-footer.js",
+   "components/ion-grid.js",
+   "components/ion-header.js",
+   "components/ion-icon.js",
+   "components/ion-img.js",
+   "components/ion-infinite-scroll.js",
+   "components/ion-infinite-scroll-content.js",
+   "components/ion-input.js",
+   "components/ion-item.js",
+   "components/ion-item-divider.js",
+   "components/ion-item-group.js",
+   "components/ion-item-option.js",
+   "components/ion-item-options.js",
+   "components/ion-item-sliding.js",
+   "components/ion-label.js",
+   "components/ion-list.js",
+   "components/ion-list-header.js",
+   "components/ion-loading.js",
+   "components/ion-menu.js",
+   "components/ion-menu-button.js",
+   "components/ion-menu-toggle.js",
+   "components/ion-modal.js",
+   "components/ion-nav.js",
+   "components/ion-nav-link.js",
+   "components/ion-note.js",
+   "components/ion-picker.js",
+   "components/ion-picker-column.js",
+   "components/ion-picker-column-internal.js",
+   "components/ion-picker-internal.js",
+   "components/ion-popover.js",
+   "components/ion-progress-bar.js",
+   "components/ion-radio.js",
+   "components/ion-radio-group.js",
+   "components/ion-range.js",
+   "components/ion-refresher.js",
+   "components/ion-refresher-content.js",
+   "components/ion-reorder.js",
+   "components/ion-reorder-group.js",
+   "components/ion-ripple-effect.js",
+   "components/ion-route.js",
+   "components/ion-route-redirect.js",
+   "components/ion-router.js",
+   "components/ion-router-link.js",
+   "components/ion-router-outlet.js",
+   "components/ion-row.js",
+   "components/ion-searchbar.js",
+   "components/ion-segment.js",
+   "components/ion-segment-button.js",
+   "components/ion-select.js",
+   "components/ion-select-option.js",
+   "components/ion-select-popover.js",
+   "components/ion-skeleton-text.js",
+   "components/ion-slide.js",
+   "components/ion-slides.js",
+   "components/ion-spinner.js",
+   "components/ion-split-pane.js",
+   "components/ion-tab.js",
+   "components/ion-tab-bar.js",
+   "components/ion-tab-button.js",
+   "components/ion-tabs.js",
+   "components/ion-text.js",
+   "components/ion-textarea.js",
+   "components/ion-thumbnail.js",
+   "components/ion-title.js",
+   "components/ion-toast.js",
+   "components/ion-toggle.js",
+   "components/ion-toolbar.js",
+   "components/ion-virtual-scroll.js",
+   "dist/cjs/animation-766087ba.js",
+   "dist/cjs/ios.transition-58f8106a.js",
+   "dist/cjs/md.transition-eb963040.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-b4ea2adc.js",
+   "dist/cjs/helpers-ebc49e0f.js",
+   "dist/cjs/index-a2159ff5.js",
+   "dist/cjs/index-9f105a7f.js",
+   "dist/cjs/index-d56ebe04.js",
+   "dist/cjs/overlays-279bc1a4.js",
+   "dist/cjs/index-823295fd.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-cbf0b508.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "components/index6.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index7.js",
+   "components/icon.js",
+   "components/action-sheet.js",
+   "components/alert.js",
+   "components/theme.js",
+   "components/ripple-effect.js",
+   "components/backdrop.js",
+   "components/button.js",
+   "components/buttons.js",
+   "components/checkbox.js",
+   "components/dir.js",
+   "components/focus-visible.js",
+   "components/index8.js",
+   "components/data.js",
+   "components/item.js",
+   "components/label.js",
+   "components/note.js",
+   "components/picker-column-internal.js",
+   "components/picker-internal.js",
+   "components/popover.js",
+   "components/index9.js",
+   "components/keyboard-controller.js",
+   "components/spinner.js",
+   "components/list.js",
+   "components/list-header.js",
+   "components/menu-toggle-util.js",
+   "components/framework-delegate.js",
+   "components/keyboard.js",
+   "components/picker-column.js",
+   "components/radio.js",
+   "components/radio-group.js",
+   "components/haptic.js",
+   "components/select-popover.js",
+   "components/button-active.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-4ff3f603.js",
+   "dist/esm-es5/ios.transition-4a0deed6.js",
+   "dist/esm-es5/md.transition-0d261204.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-c74e4951.js",
+   "dist/esm-es5/helpers-3b390e48.js",
+   "dist/esm-es5/index-6661fe90.js",
+   "dist/esm-es5/index-27c7e5c4.js",
+   "dist/esm-es5/index-2b839939.js",
+   "dist/esm-es5/overlays-58fa8e4d.js",
+   "dist/esm-es5/index-33ffec25.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-8e692445.js",
+   "dist/esm-es5/hardware-back-button-490df115.js"
+  ],
+  "raw": 105074,
+  "min": 81108,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.0.2",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-365ee012.js",
+   "dist/cjs/ios.transition-e1027d15.js",
+   "dist/cjs/md.transition-73c705dd.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-5098f395.js",
+   "dist/cjs/helpers-77560954.js",
+   "dist/cjs/config-172736e4.js",
+   "dist/cjs/index-d3b5b57c.js",
+   "dist/cjs/index-1714ce29.js",
+   "dist/cjs/overlays-b7b7aee5.js",
+   "dist/cjs/index-823295fd.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-57d8ff5e.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "dist/cjs/framework-delegate-d2bbe945.js",
+   "dist/cjs/index-79605113.js",
+   "dist/cjs/app-globals-67aeff1e.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js",
+   "components/index6.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-9a890cad.js",
+   "dist/esm-es5/ios.transition-7432ace3.js",
+   "dist/esm-es5/md.transition-9a4b19f4.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-3b28a225.js",
+   "dist/esm-es5/helpers-5eb6364d.js",
+   "dist/esm-es5/config-80c044f2.js",
+   "dist/esm-es5/index-93867f4c.js",
+   "dist/esm-es5/index-34890215.js",
+   "dist/esm-es5/overlays-166b34ae.js",
+   "dist/esm-es5/index-33ffec25.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-be218d70.js",
+   "dist/esm-es5/hardware-back-button-490df115.js",
+   "dist/esm-es5/framework-delegate-28f7ea29.js",
+   "dist/esm-es5/index-e86f0117.js"
+  ],
+  "raw": 108608,
+  "min": 83814,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.0.6",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "loader/index.cjs.js",
+   "dist/cjs/index.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/loader.cjs.js",
+   "dist/cjs/animation-365ee012.js",
+   "dist/cjs/ios.transition-9d0e8d91.js",
+   "dist/cjs/md.transition-121bac55.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-52e74ea6.js",
+   "dist/cjs/helpers-77560954.js",
+   "dist/cjs/config-172736e4.js",
+   "dist/cjs/index-7d21e9c2.js",
+   "dist/cjs/index-387baef4.js",
+   "dist/cjs/overlays-574d9bc3.js",
+   "dist/cjs/index-823295fd.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-5307fcb0.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "dist/cjs/framework-delegate-d2bbe945.js",
+   "dist/cjs/index-79605113.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js",
+   "components/index6.js",
+   "dist/cjs/app-globals-3f04f546.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-80d2c7ea.js",
+   "dist/esm-es5/ios.transition-4162c7ea.js",
+   "dist/esm-es5/md.transition-3bd05eee.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-84a10cad.js",
+   "dist/esm-es5/helpers-c8b0fe32.js",
+   "dist/esm-es5/config-80c044f2.js",
+   "dist/esm-es5/index-793cf8da.js",
+   "dist/esm-es5/index-45069594.js",
+   "dist/esm-es5/overlays-5fba287a.js",
+   "dist/esm-es5/index-33ffec25.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-428032e5.js",
+   "dist/esm-es5/hardware-back-button-490df115.js",
+   "dist/esm-es5/framework-delegate-ebba246f.js",
+   "dist/esm-es5/index-e86f0117.js"
+  ],
+  "raw": 108946,
+  "min": 83992,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.0.13",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index2.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/index3.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-c68ec4cb.js",
+   "dist/cjs/ios.transition-c8c632fd.js",
+   "dist/cjs/md.transition-d3b25e65.js",
+   "dist/cjs/cubic-bezier-0e51923d.js",
+   "dist/cjs/index-def9efb5.js",
+   "dist/cjs/ionic-global-95eb86df.js",
+   "dist/cjs/helpers-77560954.js",
+   "dist/cjs/config-172736e4.js",
+   "dist/cjs/index-892bd61a.js",
+   "dist/cjs/index-890d28b2.js",
+   "dist/cjs/overlays-1ca18b01.js",
+   "dist/cjs/index-f0d7c9cc.js",
+   "dist/cjs/gesture-controller-e2865472.js",
+   "dist/cjs/index-2652e807.js",
+   "dist/cjs/hardware-back-button-bae6e13a.js",
+   "dist/cjs/framework-delegate-d2bbe945.js",
+   "dist/cjs/index-79605113.js",
+   "dist/cjs/app-globals-3a5041f1.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js",
+   "components/index6.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-258fd22b.js",
+   "dist/esm-es5/ios.transition-e2cdac62.js",
+   "dist/esm-es5/md.transition-91a3f73f.js",
+   "dist/esm-es5/cubic-bezier-e78d1307.js",
+   "dist/esm-es5/index-422b6e83.js",
+   "dist/esm-es5/ionic-global-4b5f8863.js",
+   "dist/esm-es5/helpers-f586db1c.js",
+   "dist/esm-es5/config-80c044f2.js",
+   "dist/esm-es5/index-4a563604.js",
+   "dist/esm-es5/index-66f974f5.js",
+   "dist/esm-es5/overlays-5d63156d.js",
+   "dist/esm-es5/index-b32cad98.js",
+   "dist/esm-es5/gesture-controller-17060b7c.js",
+   "dist/esm-es5/index-cb3f261d.js",
+   "dist/esm-es5/hardware-back-button-490df115.js",
+   "dist/esm-es5/framework-delegate-6a45ed30.js",
+   "dist/esm-es5/index-e86f0117.js"
+  ],
+  "raw": 109058,
+  "min": 84063,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.4.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-c8bdd3c7.js",
+   "dist/cjs/index-d3568232.js",
+   "dist/cjs/ios.transition-7d688757.js",
+   "dist/cjs/md.transition-d77d3c2e.js",
+   "dist/cjs/cubic-bezier-6b9222ad.js",
+   "dist/cjs/index-0ee995e4.js",
+   "dist/cjs/ionic-global-fb752503.js",
+   "dist/cjs/helpers-ea4ccbcb.js",
+   "dist/cjs/config-d5882735.js",
+   "dist/cjs/index-f94cbab1.js",
+   "dist/cjs/overlays-7e1a08fa.js",
+   "dist/cjs/index-306a7476.js",
+   "dist/cjs/index-305a23dc.js",
+   "dist/cjs/gesture-controller-b46721be.js",
+   "dist/cjs/hardware-back-button-b67c8e75.js",
+   "dist/cjs/framework-delegate-c0873a6f.js",
+   "dist/cjs/index-cc7dfb7c.js",
+   "dist/cjs/app-globals-fe1ad535.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js",
+   "components/index6.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-92066c62.js",
+   "dist/esm-es5/index-641aeeed.js",
+   "dist/esm-es5/ios.transition-04c9a97a.js",
+   "dist/esm-es5/md.transition-67a8aabd.js",
+   "dist/esm-es5/cubic-bezier-66542bc5.js",
+   "dist/esm-es5/index-ff313b19.js",
+   "dist/esm-es5/ionic-global-246ca78f.js",
+   "dist/esm-es5/helpers-3379ba19.js",
+   "dist/esm-es5/config-96c9ace3.js",
+   "dist/esm-es5/index-d78b533e.js",
+   "dist/esm-es5/overlays-2fa52617.js",
+   "dist/esm-es5/index-7a14ecec.js",
+   "dist/esm-es5/index-b49b173c.js",
+   "dist/esm-es5/gesture-controller-0fa396c4.js",
+   "dist/esm-es5/hardware-back-button-39299f84.js",
+   "dist/esm-es5/framework-delegate-aa433dea.js",
+   "dist/esm-es5/index-595d62c9.js"
+  ],
+  "raw": 110965,
+  "min": 85440,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.5.1",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/theme.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-c8bdd3c7.js",
+   "dist/cjs/index-eccba000.js",
+   "dist/cjs/ios.transition-5af5991e.js",
+   "dist/cjs/md.transition-1e740a6a.js",
+   "dist/cjs/cubic-bezier-6b9222ad.js",
+   "dist/cjs/index-0ee995e4.js",
+   "dist/cjs/ionic-global-fb752503.js",
+   "dist/cjs/helpers-ea4ccbcb.js",
+   "dist/cjs/config-d5882735.js",
+   "dist/cjs/theme-fbc56b3b.js",
+   "dist/cjs/index-5e7529f6.js",
+   "dist/cjs/overlays-1a734051.js",
+   "dist/cjs/index-306a7476.js",
+   "dist/cjs/index-305a23dc.js",
+   "dist/cjs/gesture-controller-b46721be.js",
+   "dist/cjs/index-cc7dfb7c.js",
+   "dist/cjs/hardware-back-button-b67c8e75.js",
+   "dist/cjs/framework-delegate-c0873a6f.js",
+   "dist/cjs/app-globals-fe1ad535.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/index6.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-92066c62.js",
+   "dist/esm-es5/index-a09eac70.js",
+   "dist/esm-es5/ios.transition-4d1322d6.js",
+   "dist/esm-es5/md.transition-66b425d0.js",
+   "dist/esm-es5/cubic-bezier-66542bc5.js",
+   "dist/esm-es5/index-ff313b19.js",
+   "dist/esm-es5/ionic-global-246ca78f.js",
+   "dist/esm-es5/helpers-3379ba19.js",
+   "dist/esm-es5/config-96c9ace3.js",
+   "dist/esm-es5/theme-17531cdf.js",
+   "dist/esm-es5/index-df55802d.js",
+   "dist/esm-es5/overlays-cec6bac8.js",
+   "dist/esm-es5/index-7a14ecec.js",
+   "dist/esm-es5/index-b49b173c.js",
+   "dist/esm-es5/gesture-controller-0fa396c4.js",
+   "dist/esm-es5/index-595d62c9.js",
+   "dist/esm-es5/hardware-back-button-39299f84.js",
+   "dist/esm-es5/framework-delegate-aa433dea.js"
+  ],
+  "raw": 111279,
+  "min": 84995,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.7.1",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/theme.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-fdab9de5.js",
+   "dist/cjs/index-84351d21.js",
+   "dist/cjs/ios.transition-8e40c54e.js",
+   "dist/cjs/md.transition-597a2479.js",
+   "dist/cjs/cubic-bezier-f2dccc53.js",
+   "dist/cjs/index-d1b59ffa.js",
+   "dist/cjs/ionic-global-7358c23e.js",
+   "dist/cjs/helpers-2e1028fa.js",
+   "dist/cjs/config-4f60b98a.js",
+   "dist/cjs/theme-d1c573d2.js",
+   "dist/cjs/index-8c679cbf.js",
+   "dist/cjs/overlays-330df245.js",
+   "dist/cjs/index-c8d52405.js",
+   "dist/cjs/index-5a471146.js",
+   "dist/cjs/gesture-controller-c40c045a.js",
+   "dist/cjs/hardware-back-button-d23873bb.js",
+   "dist/cjs/index-5915f9b3.js",
+   "dist/cjs/framework-delegate-a3e6d060.js",
+   "dist/cjs/app-globals-5a17c5e1.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index6.js",
+   "components/framework-delegate.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-60dbdd13.js",
+   "dist/esm-es5/index-4b98143d.js",
+   "dist/esm-es5/ios.transition-7ff7381d.js",
+   "dist/esm-es5/md.transition-28a9a26b.js",
+   "dist/esm-es5/cubic-bezier-fe2083dc.js",
+   "dist/esm-es5/index-2cf77112.js",
+   "dist/esm-es5/ionic-global-778b7863.js",
+   "dist/esm-es5/helpers-c0b9ca37.js",
+   "dist/esm-es5/config-49c88215.js",
+   "dist/esm-es5/theme-01f3f29c.js",
+   "dist/esm-es5/index-48209844.js",
+   "dist/esm-es5/overlays-33ae3ea0.js",
+   "dist/esm-es5/index-a5d50daf.js",
+   "dist/esm-es5/index-73881b51.js",
+   "dist/esm-es5/gesture-controller-1bf57181.js",
+   "dist/esm-es5/hardware-back-button-f42b9c80.js",
+   "dist/esm-es5/index-9b0d46f4.js",
+   "dist/esm-es5/framework-delegate-fed7fe7c.js"
+  ],
+  "raw": 114691,
+  "min": 86252,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "7.8.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/theme.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-c2840aea.js",
+   "dist/cjs/index-9d02ee85.js",
+   "dist/cjs/ios.transition-259214c9.js",
+   "dist/cjs/md.transition-6eb6de75.js",
+   "dist/cjs/cubic-bezier-f2dccc53.js",
+   "dist/cjs/index-d1b59ffa.js",
+   "dist/cjs/ionic-global-a54cbba1.js",
+   "dist/cjs/helpers-da4c0ed1.js",
+   "dist/cjs/config-4f60b98a.js",
+   "dist/cjs/theme-d1c573d2.js",
+   "dist/cjs/index-e39d723a.js",
+   "dist/cjs/overlays-d2e50d5e.js",
+   "dist/cjs/index-c8d52405.js",
+   "dist/cjs/index-ea0555d6.js",
+   "dist/cjs/gesture-controller-c40c045a.js",
+   "dist/cjs/hardware-back-button-d76ddd64.js",
+   "dist/cjs/index-5915f9b3.js",
+   "dist/cjs/framework-delegate-e0e13baa.js",
+   "dist/cjs/app-globals-91158c0d.js",
+   "components/index5.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/index6.js",
+   "components/framework-delegate.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-6a0c5338.js",
+   "dist/esm-es5/index-4feaf001.js",
+   "dist/esm-es5/ios.transition-1e29344b.js",
+   "dist/esm-es5/md.transition-b2a9590f.js",
+   "dist/esm-es5/cubic-bezier-fe2083dc.js",
+   "dist/esm-es5/index-2cf77112.js",
+   "dist/esm-es5/ionic-global-d89a6ff6.js",
+   "dist/esm-es5/helpers-be245865.js",
+   "dist/esm-es5/config-49c88215.js",
+   "dist/esm-es5/theme-01f3f29c.js",
+   "dist/esm-es5/index-7ab328b6.js",
+   "dist/esm-es5/overlays-ad4b0449.js",
+   "dist/esm-es5/index-a5d50daf.js",
+   "dist/esm-es5/index-73fa3fe8.js",
+   "dist/esm-es5/gesture-controller-1bf57181.js",
+   "dist/esm-es5/hardware-back-button-65a9e284.js",
+   "dist/esm-es5/index-9b0d46f4.js",
+   "dist/esm-es5/framework-delegate-ed4ba327.js"
+  ],
+  "raw": 116210,
+  "min": 87240,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "8.3.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "loader/index.cjs.js",
+   "hydrate/index.mjs",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/theme.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-b4fdf128.js",
+   "dist/cjs/index-f05acd21.js",
+   "dist/cjs/ios.transition-cf40433b.js",
+   "dist/cjs/md.transition-ededf99f.js",
+   "dist/cjs/cubic-bezier-f2dccc53.js",
+   "dist/cjs/index-ee07ed59.js",
+   "dist/cjs/ionic-global-d9a8bb5b.js",
+   "dist/cjs/helpers-afaa9001.js",
+   "dist/cjs/config-4f60b98a.js",
+   "dist/cjs/theme-d1c573d2.js",
+   "dist/cjs/index-9cd00dc3.js",
+   "dist/cjs/overlays-ba0f6986.js",
+   "dist/cjs/index-c8d52405.js",
+   "dist/cjs/index-73f75efb.js",
+   "dist/cjs/index-5915f9b3.js",
+   "dist/cjs/gesture-controller-9436f482.js",
+   "dist/cjs/hardware-back-button-9e8a2c4f.js",
+   "dist/cjs/framework-delegate-55f5683a.js",
+   "dist/cjs/app-globals-21afee77.js",
+   "components/index5.js",
+   "components/index6.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-eab5a4ca.js",
+   "dist/esm-es5/index-3ad7f18b.js",
+   "dist/esm-es5/ios.transition-4ee1a3af.js",
+   "dist/esm-es5/md.transition-5106a0d2.js",
+   "dist/esm-es5/cubic-bezier-fe2083dc.js",
+   "dist/esm-es5/index-39782642.js",
+   "dist/esm-es5/ionic-global-c81d82ab.js",
+   "dist/esm-es5/helpers-da915de8.js",
+   "dist/esm-es5/config-49c88215.js",
+   "dist/esm-es5/theme-01f3f29c.js",
+   "dist/esm-es5/index-fe1782b1.js",
+   "dist/esm-es5/overlays-ae10d43d.js",
+   "dist/esm-es5/index-a5d50daf.js",
+   "dist/esm-es5/index-28849c61.js",
+   "dist/esm-es5/index-9b0d46f4.js",
+   "dist/esm-es5/gesture-controller-314a54f6.js",
+   "dist/esm-es5/hardware-back-button-06ef3c3e.js",
+   "dist/esm-es5/framework-delegate-63d1a679.js"
+  ],
+  "raw": 122761,
+  "min": 92773,
+  "error": null
+ },
+ {
+  "pkg": "@ionic/core",
+  "v": "8.4.4",
+  "aletheia": [
+   "dist/index.cjs.js",
+   "hydrate/index.mjs",
+   "loader/index.cjs.js",
+   "components/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "components/animation.js",
+   "components/index2.js",
+   "components/ios.transition.js",
+   "components/md.transition.js",
+   "components/cubic-bezier.js",
+   "components/index3.js",
+   "components/ionic-global.js",
+   "components/helpers.js",
+   "components/config.js",
+   "components/theme.js",
+   "components/index4.js",
+   "components/overlays.js",
+   "dist/cjs/animation-b4fdf128.js",
+   "dist/cjs/index-55a184f7.js",
+   "dist/cjs/ios.transition-abac30e4.js",
+   "dist/cjs/md.transition-e328f70d.js",
+   "dist/cjs/cubic-bezier-f2dccc53.js",
+   "dist/cjs/index-ee07ed59.js",
+   "dist/cjs/ionic-global-acb665ad.js",
+   "dist/cjs/helpers-d0dfbb50.js",
+   "dist/cjs/config-4f60b98a.js",
+   "dist/cjs/theme-d1c573d2.js",
+   "dist/cjs/index-864d95f4.js",
+   "dist/cjs/overlays-2f264f05.js",
+   "dist/cjs/index-c8d52405.js",
+   "dist/cjs/index-2e236a04.js",
+   "dist/cjs/index-5915f9b3.js",
+   "dist/cjs/gesture-controller-9436f482.js",
+   "dist/cjs/hardware-back-button-5a99001f.js",
+   "dist/cjs/framework-delegate-11b0ba2f.js",
+   "dist/cjs/app-globals-dd592863.js",
+   "components/index5.js",
+   "components/index6.js",
+   "components/gesture-controller.js",
+   "components/hardware-back-button.js",
+   "components/framework-delegate.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm-es5/index.js",
+   "dist/esm-es5/animation-eab5a4ca.js",
+   "dist/esm-es5/index-c4a831fd.js",
+   "dist/esm-es5/ios.transition-a81c9c6b.js",
+   "dist/esm-es5/md.transition-dbb51edc.js",
+   "dist/esm-es5/cubic-bezier-fe2083dc.js",
+   "dist/esm-es5/index-39782642.js",
+   "dist/esm-es5/ionic-global-ca86cf32.js",
+   "dist/esm-es5/helpers-e48b0397.js",
+   "dist/esm-es5/config-49c88215.js",
+   "dist/esm-es5/theme-01f3f29c.js",
+   "dist/esm-es5/index-df741ec6.js",
+   "dist/esm-es5/overlays-4ff1fca8.js",
+   "dist/esm-es5/index-a5d50daf.js",
+   "dist/esm-es5/index-527b9e34.js",
+   "dist/esm-es5/index-9b0d46f4.js",
+   "dist/esm-es5/gesture-controller-314a54f6.js",
+   "dist/esm-es5/hardware-back-button-864101a3.js",
+   "dist/esm-es5/framework-delegate-c7d92b77.js"
+  ],
+  "raw": 122712,
+  "min": 92779,
+  "error": null
+ },
+ {
+  "pkg": "fun-hooks",
+  "v": "0.7.0",
+  "aletheia": [
+   "dist/fun-hooks.min.js (MISSING)"
+  ],
+  "entry": null,
+  "files": [],
+  "raw": 0,
+  "min": 0,
+  "error": null
+ },
+ {
+  "pkg": "klona",
+  "v": "0.0.0",
+  "aletheia": [
+   "dist/klona.min.js (MISSING)"
+  ],
+  "entry": null,
+  "files": [],
+  "raw": 0,
+  "min": 0,
+  "error": null
+ },
+ {
+  "pkg": "htm",
+  "v": "2.1.1",
+  "aletheia": [
+   "dist/htm.js",
+   "preact/index.js",
+   "react/index.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/htm.mjs",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/htm.mjs"
+  ],
+  "raw": 1148,
+  "min": 1134,
+  "error": null
+ },
+ {
+  "pkg": "htm",
+  "v": "3.0.1",
+  "aletheia": [
+   "index.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/htm.module.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/htm.module.js"
+  ],
+  "raw": 1246,
+  "min": 1232,
+  "error": null
+ },
+ {
+  "pkg": "htm",
+  "v": "3.0.4",
+  "aletheia": [
+   "dist/htm.js",
+   "react/index.js",
+   "preact/index.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/htm.module.js",
+   "unusable": [
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/htm.module.js"
+  ],
+  "raw": 1246,
+  "min": 1232,
+  "error": null
+ },
+ {
+  "pkg": "debug",
+  "v": "3.2.7",
+  "aletheia": [
+   "dist/debug.js (MISSING)"
+  ],
+  "entry": {
+   "field": "browser",
+   "file": "src/browser.js",
+   "unusable": [
+    "unpkg:./dist/debug.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "src/browser.js",
+   "src/common.js"
+  ],
+  "raw": 12270,
+  "min": 4551,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.0.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 63938,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.0.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 63938,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.0.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 63938,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.0.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 63938,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 63938,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.4",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.5",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.1.6",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.2.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.2.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.2.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.2.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.3.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64498,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.3.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64475,
+  "min": 15224,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.4.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 64523,
+  "min": 15245,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.5.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69248,
+  "min": 16307,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.6.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69248,
+  "min": 16307,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.7.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69248,
+  "min": 16307,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.8.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69248,
+  "min": 16307,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.9.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69248,
+  "min": 16307,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.10.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.10.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.11.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.12.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.12.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.13.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.13.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.14.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.15.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.16.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.17.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69250,
+  "min": 16308,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.18.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.19.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.20.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.21.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.22.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.22.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.23.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.23.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.4",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 69310,
+  "min": 16342,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.5",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 70438,
+  "min": 16623,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "3.24.6",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 70438,
+  "min": 16623,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.0.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95681,
+  "min": 24530,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.0.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95681,
+  "min": 24530,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.0.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95737,
+  "min": 24554,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.0.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95737,
+  "min": 24554,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.0.4",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95737,
+  "min": 24554,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.1.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 95737,
+  "min": 24554,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.2.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96193,
+  "min": 24735,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.3.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96193,
+  "min": 24735,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.3.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96193,
+  "min": 24735,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.4.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96193,
+  "min": 24735,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.5.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96193,
+  "min": 24735,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.4",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.5",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.6",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.7",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.8",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.6.9",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.7.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.8.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.8.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.8.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.8.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.8.4",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.9.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96492,
+  "min": 24773,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.10.0",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96494,
+  "min": 24774,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.10.1",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96494,
+  "min": 24774,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.10.2",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96494,
+  "min": 24774,
+  "error": null
+ },
+ {
+  "pkg": "@snowplow/tracker-core",
+  "v": "4.10.3",
+  "aletheia": [
+   "dist/index.umd.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.module.js",
+   "unusable": [
+    "unpkg:./dist/index.umd.js",
+    "jsdelivr:./dist/index.umd.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.module.js"
+  ],
+  "raw": 96494,
+  "min": 24774,
+  "error": null
+ },
+ {
+  "pkg": "timezones-ical-library",
+  "v": "1.3.0",
+  "aletheia": [
+   "dist/tzlib.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "exports",
+   "file": "npm_dist/mjs/index.js",
+   "unusable": [
+    "jsdelivr:./dist/tzlib.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "npm_dist/mjs/index.js"
+  ],
+  "raw": 61506,
+  "min": 50025,
+  "error": null
+ },
+ {
+  "pkg": "timezones-ical-library",
+  "v": "1.3.2",
+  "aletheia": [
+   "dist/tzlib.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "exports",
+   "file": "npm_dist/mjs/index.js",
+   "unusable": [
+    "jsdelivr:./dist/tzlib.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "npm_dist/mjs/index.js"
+  ],
+  "raw": 61506,
+  "min": 50025,
+  "error": null
+ },
+ {
+  "pkg": "timezones-ical-library",
+  "v": "1.4.1",
+  "aletheia": [
+   "dist/tzlib.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "exports",
+   "file": "npm_dist/mjs/index.js",
+   "unusable": [
+    "jsdelivr:./dist/tzlib.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "npm_dist/mjs/index.js"
+  ],
+  "raw": 37787,
+  "min": 32136,
+  "error": null
+ },
+ {
+  "pkg": "timezones-ical-library",
+  "v": "1.4.2",
+  "aletheia": [
+   "dist/tzlib.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "exports",
+   "file": "npm_dist/mjs/index.js",
+   "unusable": [
+    "jsdelivr:./dist/tzlib.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "npm_dist/mjs/index.js"
+  ],
+  "raw": 37787,
+  "min": 32136,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.1",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7189,
+  "min": 7017,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.2",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7189,
+  "min": 7017,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.3",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7290,
+  "min": 7122,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.4",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7345,
+  "min": 7175,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.5",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7416,
+  "min": 7217,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.6",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7423,
+  "min": 7225,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.7",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7428,
+  "min": 7234,
+  "error": null
+ },
+ {
+  "pkg": "@analytics-debugger/ga4mp",
+  "v": "0.0.8",
+  "aletheia": [
+   "dist/ga4mp.min.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/ga4mp.esm.min.js",
+   "unusable": [
+    "browser:dist/ga4mp.min.js",
+    "main:dist/ga4mp.min.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/ga4mp.esm.min.js"
+  ],
+  "raw": 7428,
+  "min": 7234,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "2.0.2",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-a0ad61d0.js",
+   "dist/esm/index-8effeb27.js"
+  ],
+  "raw": 78168,
+  "min": 11971,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "2.1.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-a0ad61d0.js",
+   "dist/esm/index-8effeb27.js"
+  ],
+  "raw": 78168,
+  "min": 11971,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "3.2.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-a0ad61d0.js",
+   "dist/esm/index-8effeb27.js"
+  ],
+  "raw": 78168,
+  "min": 11971,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "3.3.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-15462a67.js",
+   "dist/esm/index-d1a605fc.js"
+  ],
+  "raw": 81688,
+  "min": 12410,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "3.5.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-c7e6be67.js",
+   "dist/esm/index-d1a605fc.js"
+  ],
+  "raw": 81760,
+  "min": 12439,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "3.9.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "4.0.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "4.1.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "4.2.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "5.0.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "6.0.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-bff5219d.js"
+  ],
+  "raw": 4869,
+  "min": 1573,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.0.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": null,
+  "files": [],
+  "raw": 0,
+  "min": 0,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.1.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-6c036ebc.js",
+   "dist/esm/index-f28202cc.js"
+  ],
+  "raw": 44654,
+  "min": 14698,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.3.0",
+  "aletheia": [
+   "icons/index.js",
+   "dist/index.cjs.js",
+   "dist/loader/index.cjs.js",
+   "components/index.cjs.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "dist/cjs/utils-958540ce.js",
+   "dist/cjs/index-f0b59854.js",
+   "dist/cjs/app-globals-3a1e7e63.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-6c036ebc.js",
+   "dist/esm/index-f28202cc.js"
+  ],
+  "raw": 44654,
+  "min": 14698,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.4.1",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-cae6cf8b.js",
+   "dist/esm/index-c769669c.js"
+  ],
+  "raw": 44755,
+  "min": 14741,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.4.3",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.5.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "7.6.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.0.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.3.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.4.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.6.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.8.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.9.0",
+  "aletheia": [
+   "icons/index.js",
+   "components/index.cjs.js",
+   "dist/loader/index.cjs.js",
+   "dist/index.cjs.js",
+   "dist/cjs/loader.cjs.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/index-4513af51.js",
+   "dist/cjs/app-globals-3a1e7e63.js",
+   "dist/cjs/utils-4a964891.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.10.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-40080bc9.js",
+   "dist/esm/index-6000a95d.js"
+  ],
+  "raw": 46578,
+  "min": 15275,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.11.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-812c5f6b.js",
+   "dist/esm/index-e65f4069.js"
+  ],
+  "raw": 47647,
+  "min": 15683,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.13.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-812c5f6b.js",
+   "dist/esm/index-e65f4069.js"
+  ],
+  "raw": 47647,
+  "min": 15683,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.14.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-a600f0ec.js",
+   "dist/esm/index-e65f4069.js"
+  ],
+  "raw": 47639,
+  "min": 15675,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.16.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/utils-a600f0ec.js",
+   "dist/esm/index-e65f4069.js"
+  ],
+  "raw": 47639,
+  "min": 15675,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "8.20.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DFHkNdqL.js",
+   "dist/esm/index-DQ7l5XCP.js"
+  ],
+  "raw": 50989,
+  "min": 17958,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.1.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DFHkNdqL.js",
+   "dist/esm/index-DQ7l5XCP.js"
+  ],
+  "raw": 50989,
+  "min": 17958,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.4.1",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.4.2",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.4.4",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.5.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.6.0",
+  "aletheia": [
+   "components/index.cjs.js",
+   "dist/index.cjs.js",
+   "icons/index.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/index-vqovWm2E.js",
+   "dist/cjs/index-Rab0J0J-.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.7.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.8.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-DageRZ16.js",
+   "dist/esm/index-BtVkVfWm.js"
+  ],
+  "raw": 53223,
+  "min": 18941,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.13.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-Bbt-SSYo.js",
+   "dist/esm/index-BnTKVLFw.js"
+  ],
+  "raw": 57673,
+  "min": 20404,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.16.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-Bbt-SSYo.js",
+   "dist/esm/index-BnTKVLFw.js"
+  ],
+  "raw": 57673,
+  "min": 20404,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.18.0",
+  "aletheia": [
+   "icons/index.js",
+   "dist/index.cjs.js",
+   "components/index.cjs.js",
+   "dist/cjs/index.cjs.js",
+   "dist/cjs/index-1SOIMLKQ.js",
+   "dist/cjs/index-C2yOCYcM.js"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-Bbt-SSYo.js",
+   "dist/esm/index-BnTKVLFw.js"
+  ],
+  "raw": 57673,
+  "min": 20404,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "9.21.0",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-Bbt-SSYo.js",
+   "dist/esm/index-BnTKVLFw.js"
+  ],
+  "raw": 57673,
+  "min": 20404,
+  "error": null
+ },
+ {
+  "pkg": "@pine-ds/icons",
+  "v": "10.4.3",
+  "aletheia": [
+   "dist/pds-icons/icons.esm.js (MISSING)"
+  ],
+  "entry": {
+   "field": "module",
+   "file": "dist/index.js",
+   "unusable": [
+    "unpkg:dist/pds-icons/icons.esm.js",
+    "index.js:index.js"
+   ]
+  },
+  "files": [
+   "dist/index.js",
+   "dist/esm/index.js",
+   "dist/esm/index-Bbt-SSYo.js",
+   "dist/esm/index-BnTKVLFw.js"
+  ],
+  "raw": 57673,
+  "min": 20404,
+  "error": null
+ }
+]

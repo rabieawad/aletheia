@@ -1,0 +1,887 @@
+bundle,mode,package,true_version,detected_versions,score,status
+@accessible360+accessible-slick@1.0.1,compartments,@accessible360/accessible-slick,1.0.1,1.0.0 1.0.1,0.2868,correct
+@accessible360+accessible-slick@1.0.1,compartments,jquery,4.1.0,1.11.0 1.11.1 1.11.2 1.11.3 1.12.0 1.12.1 1.12.2 1.12.3 1.12.4 1.5.1 1.6.2 1.6.3 1.7.2 1.7.3 1.8.2 1.8.3 1.9.1 2.1.0 2.1.1 2.1.2 2.1.3 2.1.4 2.2.0 2.2.1 2.2.2 2.2.3 2.2.4 3.0.0 3.1.0 3.1.1 3.2.0 3.2.1 3.3.0 3.3.1 3.4.0 3.4.1 3.5.0 3.5.1 3.6.0 3.6.1 3.6.2 3.6.3 3.6.4 3.7.0 3.7.1 3.8.0 4.0.0 4.1.0,0.2,correct
+@adrop+ads-web-sdk@1.4.0,compartments,@adrop/ads-web-sdk,1.4.0,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/autocomplete-core,1.19.13,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/autocomplete-js,1.19.13,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/autocomplete-plugin-algolia-insights,1.19.13,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/autocomplete-preset-algolia,1.19.13,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/autocomplete-shared,1.19.13,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,@algolia/client-search,5.67.0,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,algoliasearch,5.67.0,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,htm,3.1.1,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,preact,10.29.8,,,no_compartments
+@algolia+autocomplete-js@1.19.13,compartments,search-insights,2.17.3,,,no_compartments
+@alma+widgets@4.7.1,compartments,@alma/widgets,4.7.1,,,no_compartments
+@alma+widgets@4.7.1,compartments,react,18.3.1,,,no_compartments
+@alma+widgets@4.7.1,compartments,react-dom,19.3.1,,,no_compartments
+@analytics-debugger+ga4mp@0.0.8,compartments,@analytics-debugger/ga4mp,0.0.8,,,no_compartments
+@analytics-debugger+ga4mp@0.0.8,compartments,picomatch,4.0.7,,,no_compartments
+@blotoutio+edgetag-sdk-browser@1.78.0,compartments,@blotoutio/edgetag-sdk-browser,1.78.0,1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.155,correct
+@blotoutio+providers-blotout-wallet-sdk@1.78.0,compartments,@blotoutio/providers-blotout-wallet-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-consentiq-sdk@1.78.0,compartments,@blotoutio/providers-consentiq-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-facebook-sdk@1.78.0,compartments,@blotoutio/providers-facebook-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-google-ads-clicks-sdk@1.78.0,compartments,@blotoutio/providers-google-ads-clicks-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-google-analytics-4-sdk@1.78.0,compartments,@blotoutio/providers-google-analytics-4-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-klaviyo-sdk@1.78.0,compartments,@blotoutio/providers-klaviyo-sdk,1.78.0,,,no_compartments
+@blotoutio+providers-tiktok-sdk@1.78.0,compartments,@blotoutio/providers-tiktok-sdk,1.78.0,,,no_compartments
+@clappr+player@0.14.11,compartments,@clappr/player,0.14.11,,,not_indexed_or_not_found
+@clerk+clerk-js@6.49.0,compartments,@clerk/clerk-js,6.49.0,4.0.0 4.0.1 4.0.2 4.1.0 4.1.1 4.10.1 4.11.0 4.12.1 4.13.0 4.14.0 4.14.1 4.15.0 4.15.1 4.15.2 4.16.0 4.16.1 4.16.2 4.17.0 4.18.0 4.19.0 4.2.0 4.2.1 4.2.2 4.20.0 4.21.0 4.21.1 4.21.2 4.21.4 4.21.5 4.21.6 4.21.7 4.22.0 4.22.1 4.22.2 4.23.0 4.23.1 4.23.2 4.23.3 4.23.5 4.23.6 4.24.0 4.25.0 4.26.0 4.26.1 4.27.0 4.27.1 4.27.2 4.28.0 4.28.1 4.29.0 4.29.1 4.3.0 4.3.1 4.3.2 4.3.3 4.3.4 4.3.5 4.3.6 4.30.0 4.30.1 4.31.0 4.32.0 4.32.1 4.32.3 4.32.4 4.32.5 4.32.6 4.32.7 4.4.0 4.4.1 4.48.0 4.48.1 4.49.0 4.5.0 4.50.0 4.50.1 4.51.0 4.52.0 4.52.1 4.53.0 4.54.0 4.54.1 4.54.2 4.55.0 4.56.0 4.56.1 4.56.2 4.56.3 4.57.0 4.6.1 4.62.0 4.62.1 4.63.0 4.64.0 4.64.1 4.64.2 4.65.0 4.65.1 4.65.2 4.65.3 4.65.4 4.65.5 4.65.6 4.65.7 4.66.0 4.67.0 4.68.0 4.68.1 4.68.2 4.68.3 4.68.4 4.68.5 4.68.6 4.69.0 4.69.1 4.7.0 4.70.0 4.70.1 4.70.2 4.70.3 4.70.4 4.70.5 4.70.6 4.71.0 4.71.2 4.71.3 4.71.4 4.72.0 4.72.1 4.72.2 4.72.3 4.72.4 4.73.0 4.73.1 4.73.10 4.73.11 4.73.12 4.73.13 4.73.14 4.73.2 4.73.3 4.73.4 4.73.5 4.73.6 4.73.7 4.73.8 4.73.9 4.8.0 4.8.1 4.9.0 5.0.0 5.1.0 5.1.1 5.10.0 5.10.1 5.10.2 5.11.0 5.12.0 5.13.0 5.13.1 5.13.2 5.14.0 5.14.1 5.15.0 5.15.1 5.16.0 5.16.1 5.17.0 5.18.0 5.19.0 5.2.0 5.2.1 5.2.2 5.2.3 5.2.4 5.20.0 5.21.0 5.21.1 5.21.2 5.22.0 5.22.1 5.22.2 5.22.3 5.22.4 5.23.0 5.24.0 5.24.1 5.26.0 5.26.1 5.26.2 5.26.3 5.26.4 5.26.5 5.27.0 5.28.0 5.29.0 5.29.1 5.3.0 5.3.1 5.3.2 5.30.0 5.4.0 5.5.0 5.5.1 5.5.2 5.5.3 5.6.0 5.7.0 5.7.1 5.7.2 5.8.0 5.8.1 5.9.0,0.0465,wrong
+@clerk+ui@1.47.0,compartments,@babel/runtime,7.29.19,7.0.0 7.1.1 7.1.2 7.1.5 7.10.0 7.10.1 7.10.2 7.10.3 7.10.4 7.10.5 7.11.0 7.11.1 7.11.2 7.12.0 7.12.1 7.12.13 7.12.17 7.12.18 7.12.5 7.13.0 7.13.1 7.13.10 7.13.16 7.13.17 7.13.2 7.13.4 7.13.6 7.13.7 7.13.8 7.13.9 7.14.0 7.14.5 7.14.6 7.14.8 7.15.3 7.15.4 7.16.0 7.16.3 7.16.5 7.16.7 7.17.0 7.17.2 7.17.7 7.17.8 7.17.9 7.18.0 7.18.2 7.18.3 7.18.6 7.18.9 7.19.0 7.19.4 7.2.0 7.20.0 7.20.1 7.20.13 7.20.5 7.20.6 7.20.7 7.21.0 7.21.5 7.22.0 7.22.10 7.22.11 7.22.15 7.22.3 7.22.5 7.22.6 7.23.0 7.23.1 7.23.2 7.23.4 7.23.5 7.23.6 7.23.7 7.23.8 7.23.9 7.24.0 7.24.1 7.24.4 7.24.5 7.24.6 7.24.7 7.24.8 7.25.0 7.25.4 7.25.6 7.25.7 7.25.9 7.26.0 7.26.10 7.26.7 7.26.9 7.27.0 7.27.1 7.27.3 7.27.4 7.27.6 7.28.2 7.28.3 7.28.4 7.28.6 7.29.10 7.29.13 7.29.14 7.29.15 7.29.16 7.29.17 7.29.2 7.29.7 7.3.0 7.3.1 7.3.4 7.4.0 7.4.2 7.4.3 7.4.4 7.4.5 7.5.0 7.5.1 7.5.2 7.5.3 7.5.4 7.5.5 7.6.0 7.6.2 7.6.3 7.7.0 7.7.1 7.7.2 7.7.4 7.7.5 7.7.6 7.7.7 7.8.0 7.8.3 7.8.4 7.8.7 7.9.0 7.9.2 7.9.6 8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0,true_version_not_indexed
+@clerk+ui@1.47.0,compartments,@clerk/localizations,4.29.5,3.37.0 3.37.1 3.37.10 3.37.11 3.37.2 3.37.3 3.37.4 3.37.5 3.37.6 3.37.7 3.37.8 3.37.9,0.6149,true_version_not_indexed
+@clerk+ui@1.47.0,compartments,@clerk/shared,4.53.3,4.34.0 4.35.0 4.36.0 4.37.0 4.37.1 4.38.0 4.39.0 4.39.1 4.40.0 4.41.0 4.41.1 4.42.0 4.43.0 4.43.1 4.44.0 4.44.1 4.45.0 4.45.1 4.46.0 4.47.0 4.48.0 4.48.1 4.48.2 4.48.3 4.49.0 4.50.0 4.51.0 4.52.0 4.53.0,0.1114,true_version_not_indexed
+@clerk+ui@1.47.0,compartments,@clerk/ui,1.47.0,1.45.0 1.46.0 1.47.0 1.47.1 1.47.2,0.0137,correct
+@clerk+ui@1.47.0,compartments,@emotion/cache,11.11.0,11.10.0 11.10.1 11.10.2 11.10.3 11.10.5 11.10.7 11.10.8 11.11.0 11.12.0 11.4.0 11.5.0 11.6.0 11.7.1 11.9.3,0.0374,correct
+@clerk+ui@1.47.0,compartments,@emotion/hash,0.9.2,0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 0.8.0 0.9.0 0.9.1 0.9.2,0,correct
+@clerk+ui@1.47.0,compartments,@emotion/memoize,0.8.1,0.6.0 0.6.1 0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 0.7.5 0.8.0 0.8.1 0.9.0,0,correct
+@clerk+ui@1.47.0,compartments,@emotion/memoize,0.9.0,0.6.0 0.6.1 0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 0.7.5 0.8.0 0.8.1 0.9.0,0,correct
+@clerk+ui@1.47.0,compartments,@emotion/react,11.11.1,11.10.0 11.10.4 11.10.5 11.10.6 11.10.8 11.11.0 11.11.1 11.11.3 11.11.4 11.8.0 11.8.1 11.8.2 11.9.0 11.9.3,0.0337,correct
+@clerk+ui@1.47.0,compartments,@emotion/serialize,1.3.3,0.0.4 0.0.5 0.10.0 0.10.1 0.10.2 0.10.3 0.10.4 0.10.5 0.10.6 0.11.0 0.11.1 0.11.10 0.11.11 0.11.12 0.11.13 0.11.14 0.11.15 0.11.16 0.11.2 0.11.3 0.11.4 0.11.5 0.11.6 0.11.7 0.11.8 0.11.9 0.2.0 0.2.1 0.4.1 0.5.0 0.6.2 0.7.0 0.8.0 0.8.1 0.8.2 0.8.3 0.8.4 0.8.5 0.8.6 0.9.0 0.9.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.2.0 1.3.0 1.3.1 1.3.2 1.3.3,0.0526,correct
+@clerk+ui@1.47.0,compartments,@emotion/sheet,1.4.0,1.3.0 1.4.0,0.2941,correct
+@clerk+ui@1.47.0,compartments,@emotion/unitless,0.10.0,0.10.0,0.3,correct
+@clerk+ui@1.47.0,compartments,@emotion/use-insertion-effect-with-fallbacks,1.2.0,1.0.0 1.0.1 1.1.0 1.2.0,0.25,correct
+@clerk+ui@1.47.0,compartments,@emotion/utils,1.4.2,0.0.4 0.0.5 0.1.0 0.10.0 0.10.1 0.11.0 0.11.1 0.11.2 0.11.3 0.2.0 0.4.0 0.4.1 0.5.0 0.6.0 0.6.1 0.7.0 0.7.1 0.7.2 0.7.3 0.8.0 0.8.1 0.8.2 0.9.0 1.0.0 1.1.0 1.2.0 1.2.1 1.3.0 1.4.0 1.4.1 1.4.2,0.0588,correct
+@clerk+ui@1.47.0,compartments,@emotion/weak-memoize,0.3.1,0.1.1 0.1.2 0.1.3 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.3.0 0.3.1 0.4.0,0.1667,correct
+@clerk+ui@1.47.0,compartments,@floating-ui/core,1.8.0,0.0.1 0.1.0 0.1.1 0.1.2 0.1.3 0.1.4 0.1.5 0.2.0 0.2.1 0.2.2 0.3.0 0.3.1 0.4.0 0.5.0 0.5.1 0.6.0 0.6.1 0.6.2 0.7.0 0.7.1 0.7.2 0.7.3 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 1.2.5 1.2.6 1.3.0 1.3.1 1.4.0 1.4.1 1.4.2 1.5.0 1.5.1 1.5.2 1.5.3 1.6.0 1.6.1 1.6.2 1.6.3 1.6.4 1.6.5 1.6.6 1.6.7 1.6.8 1.6.9 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.7.5 1.8.0,0.0061,correct
+@clerk+ui@1.47.0,compartments,@floating-ui/dom,1.8.0,0.0.1 0.1.0 0.1.1 0.1.10 0.1.2 0.1.3 0.1.4 0.1.5 0.1.6 0.1.7 0.1.8 0.1.9 0.2.0 0.3.0 0.3.1 0.4.0 0.4.1 0.4.2 0.4.3 0.4.4 0.4.5 0.5.0 0.5.1 0.5.2 0.5.3 0.5.4 1.0.0 1.0.1 1.0.10 1.0.11 1.0.12 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 1.2.5 1.2.6 1.2.7 1.2.8 1.2.9 1.3.0 1.4.0 1.4.1 1.4.2 1.4.3 1.4.4 1.4.5 1.5.0 1.5.1 1.5.2 1.5.3 1.5.4 1.6.0 1.6.1 1.6.10 1.6.11 1.6.12 1.6.13 1.6.2 1.6.3 1.6.4 1.6.5 1.6.6 1.6.7 1.6.8 1.6.9 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.7.5 1.7.6 1.8.0,0.0588,correct
+@clerk+ui@1.47.0,compartments,@floating-ui/react,0.27.20,0.26.11 0.26.12 0.26.14 0.26.15 0.26.18 0.26.19 0.26.20 0.26.21 0.26.22 0.26.24 0.26.26 0.26.28 0.26.3 0.26.7 0.26.8 0.27.0 0.27.10 0.27.12 0.27.14 0.27.18 0.27.19 0.27.2 0.27.4 0.27.6,0.0116,wrong
+@clerk+ui@1.47.0,compartments,@floating-ui/react-dom,2.1.9,0.1.0 0.1.1 0.1.2 0.1.3 0.2.0 0.2.1 0.3.0 0.3.1 0.3.2 0.3.3 0.3.4 0.4.0 0.4.1 0.4.2 0.4.3 0.5.0 0.6.0 0.6.1 0.6.2 0.6.3 0.7.0 0.7.1 0.7.2 1.0.0 1.0.1 1.1.0 1.1.1 1.1.2 1.2.0 1.2.1 1.2.2 1.3.0 2.0.0 2.0.1 2.0.2 2.0.3 2.0.4 2.0.5 2.0.6 2.0.7 2.0.8 2.0.9 2.1.0 2.1.1 2.1.2 2.1.3 2.1.4 2.1.5 2.1.6 2.1.7 2.1.8 2.1.9,0.0625,correct
+@clerk+ui@1.47.0,compartments,@floating-ui/utils,0.2.12,0.1.0 0.1.1 0.1.2 0.1.3 0.1.4 0.1.5 0.1.6 0.2.0 0.2.1 0.2.10 0.2.11 0.2.12 0.2.2 0.2.3 0.2.4 0.2.5 0.2.6 0.2.7 0.2.8 0.2.9,0.0556,correct
+@clerk+ui@1.47.0,compartments,@formkit/auto-animate,0.8.4,0.10.0 0.10.1 0.10.2 0.10.3 0.11.0 0.7.0 0.8.0 0.8.1 0.8.2 0.8.3 0.8.4 0.9.0,0.0435,correct
+@clerk+ui@1.47.0,compartments,@tanstack/query-core,5.108.7,4.0.0 4.0.10 4.0.2 4.0.3 4.0.5 4.0.8 4.1.0 4.1.2 4.1.3 4.10.0 4.10.1 4.10.3 4.12.0 4.13.0 4.13.4 4.14.0 4.14.1 4.14.3 4.14.5 4.15.0 4.15.1 4.18.0 4.19.0 4.19.1 4.2.0 4.2.1 4.2.2 4.2.3 4.20.2 4.20.4 4.20.9 4.21.0 4.22.0 4.22.4 4.24.10 4.24.2 4.24.3 4.24.4 4.24.6 4.24.9 4.25.0 4.26.0 4.26.1 4.27.0 4.29.1 4.29.10 4.29.11 4.29.14 4.29.15 4.29.17 4.29.19 4.29.22 4.29.23 4.29.25 4.29.5 4.29.7 4.3.0 4.3.1 4.3.2 4.3.3 4.3.4 4.3.6 4.3.7 4.3.8 4.30.0 4.32.0 4.32.1 4.32.5 4.32.6 4.33.0 4.35.0 4.35.2 4.35.3 4.35.7 4.36.1 4.39.0 4.39.1 4.39.2 4.4.0 4.40.0 4.41.0 4.41.1 4.43.0 4.44.0 4.5.0 4.6.0 4.6.1 4.7.1 4.7.2 4.8.0 4.9.0 5.0.0 5.0.5 5.10.0 5.100.0 5.100.1 5.100.10 5.100.11 5.100.12 5.100.13 5.100.14 5.100.2 5.100.3 5.100.4 5.100.5 5.100.6 5.100.7 5.100.8 5.100.9 5.101.0 5.101.1 5.101.2 5.101.3 5.101.4 5.102.0 5.102.1 5.102.2 5.102.3 5.102.4 5.102.5 5.102.6 5.102.7 5.102.8 5.103.0 5.103.1 5.103.2 5.103.3 5.104.0 5.104.1 5.104.2 5.104.3 5.104.4 5.104.5 5.105.0 5.105.1 5.105.2 5.105.3 5.106.0 5.106.1 5.107.0 5.107.1 5.107.2 5.108.0 5.108.1 5.108.2 5.108.3 5.108.4 5.108.5 5.108.6 5.12.0 5.12.1 5.13.4 5.14.0 5.14.1 5.14.2 5.15.4 5.15.5 5.17.0 5.17.1 5.17.10 5.17.14 5.17.15 5.17.19 5.17.3 5.17.4 5.17.7 5.17.8 5.17.9 5.18.0 5.18.1 5.20.1 5.20.2 5.20.4 5.20.5 5.21.2 5.21.4 5.21.7 5.22.2 5.24.1 5.24.2 5.24.5 5.24.6 5.24.7 5.24.8 5.25.0 5.26.3 5.27.1 5.27.2 5.27.3 5.27.4 5.27.5 5.28.0 5.28.12 5.28.13 5.28.2 5.28.4 5.28.6 5.28.8 5.28.9 5.29.0 5.31.0 5.32.0 5.32.1 5.34.1 5.34.2 5.35.1 5.35.4 5.35.5 5.36.0 5.36.1 5.38.0 5.4.3 5.40.0 5.44.0 5.45.0 5.47.0 5.48.0 5.49.0 5.49.1 5.50.1 5.51.1 5.51.14 5.51.15 5.51.16 5.51.17 5.51.21 5.51.24 5.51.3 5.51.4 5.51.5 5.51.8 5.51.9 5.52.0 5.52.2 5.52.3 5.53.1 5.53.2 5.53.3 5.54.1 5.55.2 5.55.3 5.55.4 5.56.0 5.56.1 5.56.2 5.59.0 5.59.10 5.59.12 5.59.13 5.59.16 5.59.17 5.59.20 5.59.4 5.59.6 5.59.9 5.60.5 5.60.6 5.61.4 5.61.5 5.62.0 5.62.1 5.62.12 5.62.15 5.62.16 5.62.2 5.62.3 5.62.7 5.62.8 5.62.9 5.64.0 5.64.1 5.64.2 5.65.0 5.66.0 5.66.11 5.66.2 5.66.3 5.66.4 5.67.0 5.67.1 5.67.2 5.67.3 5.68.0 5.69.0 5.69.2 5.7.2 5.70.0 5.71.0 5.71.1 5.71.10 5.71.3 5.71.5 5.72.0 5.72.1 5.72.2 5.73.3 5.74.0 5.74.2 5.74.3 5.74.4 5.74.7 5.74.9 5.75.0 5.75.4 5.75.5 5.75.6 5.75.7 5.76.0 5.76.2 5.77.0 5.77.1 5.77.2 5.79.0 5.79.1 5.79.2 5.8.1 5.8.2 5.8.3 5.8.6 5.8.7 5.80.0 5.80.1 5.80.10 5.80.11 5.80.12 5.80.2 5.80.5 5.80.6 5.80.7 5.81.0 5.81.1 5.81.2 5.81.4 5.81.5 5.82.0 5.83.0 5.83.1 5.85.1 5.85.2 5.85.3 5.85.4 5.85.5 5.85.6 5.85.7 5.85.9 5.86.0 5.87.0 5.87.1 5.87.4 5.89.0 5.90.1 5.90.10 5.90.11 5.90.12 5.90.13 5.90.14 5.90.15 5.90.16 5.90.17 5.90.18 5.90.19 5.90.2 5.90.20 5.90.3 5.90.4 5.90.5 5.90.6 5.90.7 5.90.8 5.90.9 5.91.0 5.91.2 5.94.4 5.94.5 5.95.0 5.95.1 5.95.2 5.96.0 5.96.1 5.96.2 5.97.0 5.98.0 5.99.0 5.99.1 5.99.2,0.0011,true_version_not_indexed
+@clerk+ui@1.47.0,compartments,@wallet-standard/app,1.1.1,1.0.0 1.0.1 1.1.0 1.1.1,0.0161,correct
+@clerk+ui@1.47.0,compartments,@wallet-standard/base,1.1.1,,,not_indexed_or_not_found
+@clerk+ui@1.47.0,compartments,@wallet-standard/core,1.1.1,,,not_indexed_or_not_found
+@clerk+ui@1.47.0,compartments,@wallet-standard/errors,0.1.2,0.0.0 0.1.0 0.1.1 0.1.2,0.2,correct
+@clerk+ui@1.47.0,compartments,@wallet-standard/features,1.1.1,1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1,0.2,correct
+@clerk+ui@1.47.0,compartments,@wallet-standard/wallet,1.1.1,1.0.0 1.0.1 1.1.0 1.1.1,0.1429,correct
+@clerk+ui@1.47.0,compartments,copy-to-clipboard,3.3.3,3.3.0 3.3.1,0.1905,wrong
+@clerk+ui@1.47.0,compartments,dequal,2.0.3,0.0.0 1.0.0 1.0.1 2.0.0 2.0.1 2.0.2 2.0.3,0,correct
+@clerk+ui@1.47.0,compartments,glob-to-regexp,0.4.1,0.0.1 0.0.2 0.1.0 0.2.0 0.3.0 0.4.0 0.4.1,0.2,correct
+@clerk+ui@1.47.0,compartments,hoist-non-react-statics,3.3.2,3.3.0 3.3.1 3.3.2,0.2895,correct
+@clerk+ui@1.47.0,compartments,input-otp,1.4.2,1.2.4 1.2.5 1.3.0 1.4.0 1.4.1 1.4.2 1.5.0,0.0456,correct
+@clerk+ui@1.47.0,compartments,qrcode.react,4.2.0,3.0.0 3.0.1,0.0204,wrong
+@clerk+ui@1.47.0,compartments,react,19.3.1,19.3.0 19.3.1,0.0839,correct
+@clerk+ui@1.47.0,compartments,react-dom,19.3.1,19.3.0 19.3.1,0.3041,correct
+@clerk+ui@1.47.0,compartments,react-is,16.13.1,16.13.0 16.13.1,0.2051,correct
+@clerk+ui@1.47.0,compartments,scheduler,0.28.0,0.26.0 0.27.0 0.28.0,0.2357,correct
+@clerk+ui@1.47.0,compartments,stylis,4.2.0,0.1.0 0.1.1 0.1.2 0.1.3 0.1.4 0.1.5 0.1.6 0.10.0 0.11.0 0.11.1 0.12.0 0.2.0 0.3.0 0.4.0 0.6.0 0.6.1 0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.6.7 0.6.8 0.7.0 0.7.1 0.8.0 0.8.1 0.8.2 0.8.3 0.9.0 0.9.1 0.9.2 1.0.0 1.0.1 1.0.10 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.0 1.1.1 1.1.10 1.1.11 1.1.12 1.1.13 1.1.2 1.1.3 1.1.4 1.1.5 1.1.6 1.1.7 1.1.8 1.1.9 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 1.2.5 1.2.6 1.2.7 1.2.8 2.0.0 2.0.1 2.0.10 2.0.11 2.0.12 2.0.2 2.0.3 2.0.4 2.0.5 2.0.6 2.0.7 2.0.8 2.0.9 3.0.0 3.0.1 3.0.10 3.0.11 3.0.12 3.0.13 3.0.14 3.0.15 3.0.16 3.0.17 3.0.18 3.0.19 3.0.2 3.0.3 3.0.4 3.0.5 3.0.6 3.0.7 3.0.8 3.0.9 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.1.7 3.1.8 3.1.9 3.2.0 3.2.1 3.2.10 3.2.11 3.2.12 3.2.13 3.2.14 3.2.15 3.2.16 3.2.17 3.2.18 3.2.19 3.2.2 3.2.20 3.2.3 3.2.4 3.2.5 3.2.6 3.2.7 3.2.8 3.2.9 3.3.0 3.3.1 3.3.2 3.4.0 3.4.1 3.4.10 3.4.2 3.4.3 3.4.4 3.4.5 3.4.6 3.4.7 3.4.8 3.4.9 3.5.0 3.5.1 3.5.2 3.5.3 3.5.4 4.0.0 4.0.1 4.0.10 4.0.11 4.0.12 4.0.13 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.0.7 4.0.8 4.0.9 4.1.0 4.1.1 4.1.2 4.1.3 4.1.4 4.2.0 4.3.0 4.3.1 4.3.2 4.3.3 4.3.4 4.3.5 4.3.6 4.4.0,0.0476,correct
+@clerk+ui@1.47.0,compartments,tabbable,6.5.3,6.1.0 6.1.1 6.1.2 6.2.0 6.3.0 6.4.0 6.5.0 6.5.1 6.5.2 6.5.3,0.0788,correct
+@clerk+ui@1.47.0,compartments,toggle-selection,1.0.6,1.0.4,0.2667,wrong
+@covet-pics+covet-pics-widget@0.180.0,compartments,@covet-pics/covet-pics-widget,0.180.0,,,no_compartments
+@fancyapps+ui@6.1.15,compartments,@fancyapps/ui,6.1.15,,,no_compartments
+@fawazahmed0+currency-api@2026.12.2,compartments,@fawazahmed0/currency-api,2026.12.2,,,not_indexed_or_not_found
+@fingerprintjs+fingerprintjs@5.3.0,compartments,@fingerprintjs/fingerprintjs,5.3.0,,,no_compartments
+@floating-ui+dom@1.8.0,compartments,@floating-ui/core,1.8.0,,,no_compartments
+@floating-ui+dom@1.8.0,compartments,@floating-ui/dom,1.8.0,,,no_compartments
+@floating-ui+dom@1.8.0,compartments,@floating-ui/utils,0.2.12,,,no_compartments
+@floating-ui+utils@0.2.12,compartments,@floating-ui/utils,0.2.12,,,no_compartments
+@fortawesome+fontawesome-free@7.3.1,compartments,@fortawesome/fontawesome-free,7.3.1,7.3.0 7.3.1,0.2717,correct
+@glidejs+glide@3.7.1,compartments,@glidejs/glide,3.7.1,,,no_compartments
+@growthbook+growthbook@2.2.0,compartments,@growthbook/growthbook,2.2.0,,,no_compartments
+@growthbook+growthbook@2.2.0,compartments,dom-mutator,0.6.0,,,no_compartments
+@id5io+id5-api.js@1.0.104,compartments,@id5io/diagnostics,1.0.18,,,no_compartments
+@id5io+id5-api.js@1.0.104,compartments,@id5io/id5-api.js,1.0.104,,,no_compartments
+@id5io+id5-api.js@1.0.104,compartments,@id5io/multiplexing,1.0.50,,,no_compartments
+@ionic+core@9.0.15,compartments,@ionic/core,9.0.15,,,no_compartments
+@lit+reactive-element@2.1.2,compartments,@lit/reactive-element,2.1.2,,,no_compartments
+@lottiefiles+dotlottie-web@0.83.2,compartments,@lottiefiles/dotlottie-web,0.83.2,,,no_compartments
+@mediapipe+tasks-vision@1.2.3,compartments,@mediapipe/tasks-vision,1.2.3,,,no_compartments
+@nosto+web-components@11.7.0,compartments,@nosto/web-components,11.7.0,,,no_compartments
+@permutive-engineering+realtime-api-client@0.3.0,compartments,@permutive-engineering/realtime-api-client,0.3.0,,,no_compartments
+@pine-ds+icons@10.8.1,compartments,@pine-ds/icons,10.8.1,,,no_compartments
+@popperjs+core@2.11.8,compartments,@popperjs/core,2.11.8,,,no_compartments
+@scandit+web-datacapture-barcode@8.7.3,compartments,@scandit/web-datacapture-barcode,8.7.3,,,no_compartments
+@scandit+web-datacapture-barcode@8.7.3,compartments,@scandit/web-datacapture-core,8.7.3,,,no_compartments
+@scandit+web-datacapture-core@8.7.3,compartments,@scandit/web-datacapture-core,8.7.3,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@ctrl/tinycolor,4.3.2,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@floating-ui/core,1.8.0,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@floating-ui/dom,1.8.0,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@floating-ui/utils,0.2.12,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@lit/reactive-element,2.1.2,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@shoelace-style/animations,1.2.0,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@shoelace-style/localize,3.2.3,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@shoelace-style/shoelace,2.20.1,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,@types/react,19.3.3,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,composed-offset-position,0.0.6,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,lit-element,4.2.2,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,lit-html,3.3.3,,,no_compartments
+@shoelace-style+shoelace@2.20.1,compartments,qr-creator,1.0.0,,,no_compartments
+@snowplow+browser-plugin-focalmeter@4.10.3,compartments,@snowplow/browser-plugin-focalmeter,4.10.3,,,no_compartments
+@snowplow+browser-plugin-focalmeter@4.10.3,compartments,@snowplow/browser-tracker,4.10.3,,,no_compartments
+@snowplow+browser-plugin-focalmeter@4.10.3,compartments,@snowplow/browser-tracker-core,4.10.3,,,no_compartments
+@snowplow+javascript-tracker@4.10.3,compartments,@snowplow/javascript-tracker,4.10.3,,,not_indexed_or_not_found
+@splidejs+splide@4.1.4,compartments,@splidejs/splide,4.1.4,,,no_compartments
+@splinetool+runtime@2.0.229,compartments,@splinetool/runtime,2.0.229,,,no_compartments
+@statsig+js-client@3.33.8,compartments,@statsig/client-core,3.33.8,3.33.3 3.33.4 3.33.5 3.33.7 3.33.8,0.0282,correct
+@statsig+js-client@3.33.8,compartments,@statsig/js-client,3.33.8,3.31.0 3.31.1 3.31.2 3.32.0 3.32.1 3.32.2 3.32.3 3.32.4 3.32.5 3.32.6 3.33.0 3.33.1 3.33.2 3.33.3 3.33.4 3.33.5 3.33.7 3.33.8,0.0395,correct
+@supabase+supabase-js@2.120.0,compartments,@supabase/auth-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/functions-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/phoenix,0.4.5,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/postgrest-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/realtime-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/storage-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,@supabase/supabase-js,2.120.0,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,iceberg-js,0.8.1,,,no_compartments
+@supabase+supabase-js@2.120.0,compartments,tslib,2.8.1,,,no_compartments
+@tailwindcss+browser@4.3.5,compartments,@tailwindcss/browser,4.3.5,4.3.5,0.1278,correct
+@thumbmarkjs+thumbmarkjs@1.13.0,compartments,@thumbmarkjs/thumbmarkjs,1.13.0,,,no_compartments
+@trendyol+baklava-icons@1.4.0,compartments,@trendyol/baklava-icons,1.4.0,,,no_compartments
+@trendyol+baklava@3.6.0,compartments,@trendyol/baklava,3.6.0,,,no_compartments
+@trendyol+baklava@3.6.0,compartments,@types/react,19.3.3,,,no_compartments
+@videojs+html@10.7.1,compartments,@lit/context,1.1.6,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/core,10.7.1,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/element,10.7.1,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/html,10.7.1,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/media,10.7.1,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/store,10.7.1,,,no_compartments
+@videojs+html@10.7.1,compartments,@videojs/utils,10.7.1,,,no_compartments
+@volcengine+tls-js-sdk@0.0.3,compartments,@volcengine/tls-js-sdk,0.0.3,,,no_compartments
+@zonos+elements@1.5.5,compartments,@zonos/elements,1.5.5,,,no_compartments
+@zonos+elements@1.5.5,compartments,graphql,16.15.0,,,no_compartments
+ace-builds@1.45.2,compartments,ace-builds,1.45.2,1.45.1 1.45.2,0.5083,correct
+add-to-calendar-button@3.7.0,compartments,@lit/reactive-element,2.1.2,,,no_compartments
+add-to-calendar-button@3.7.0,compartments,add-to-calendar-button,3.7.0,,,no_compartments
+add-to-calendar-button@3.7.0,compartments,lit-element,4.2.2,,,no_compartments
+add-to-calendar-button@3.7.0,compartments,lit-html,3.3.3,,,no_compartments
+add-to-calendar-button@3.7.0,compartments,timezones-ical-library,3.2.0,,,no_compartments
+alertifyjs@1.14.0,compartments,alertifyjs,1.14.0,1.14.0,0.2638,correct
+algoliasearch@5.65.1,compartments,@algolia/abtesting,1.31.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-abtesting,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-analytics,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-common,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-insights,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-personalization,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-query-suggestions,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/client-search,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/ingestion,1.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/monitoring,1.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/recommend,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,@algolia/requester-browser-xhr,5.65.1,,,no_compartments
+algoliasearch@5.65.1,compartments,algoliasearch,5.65.1,,,no_compartments
+alpinejs@3.17.6,compartments,alpinejs,3.17.6,,,no_compartments
+altcha@3.8.0,compartments,altcha,3.8.0,,,no_compartments
+aos@2.3.4,compartments,aos,2.3.4,2.3.4,0.0952,correct
+axios@1.22.0,compartments,axios,1.22.0,,,no_compartments
+bitmovin-player-ui@4.24.1,compartments,bitmovin-player-ui,4.24.1,4.24.1,0.3429,correct
+bitmovin-player@8.287.0,compartments,bitmovin-player,8.287.0,8.287.0,0.514,correct
+bootstrap-select@1.13.18,compartments,@popperjs/core,2.11.8,,,not_indexed_or_not_found
+bootstrap-select@1.13.18,compartments,bootstrap,5.3.9,,,not_indexed_or_not_found
+bootstrap-select@1.13.18,compartments,bootstrap-select,1.13.18,1.13.18,0.4175,correct
+bootstrap-select@1.13.18,compartments,jquery,3.8.0,3.8.0,0.3655,correct
+bootstrap@5.3.9,compartments,@popperjs/core,2.11.8,,,no_compartments
+bootstrap@5.3.9,compartments,bootstrap,5.3.9,,,no_compartments
+canvas-confetti@1.9.4,compartments,canvas-confetti,1.9.4,,,no_compartments
+chart.js@4.6.2,compartments,@kurkle/color,0.6.6,,,no_compartments
+chart.js@4.6.2,compartments,chart.js,4.6.2,,,no_compartments
+chartist@2.4.0,compartments,chartist,2.4.0,,,no_compartments
+chartjs-plugin-datalabels@2.2.0,compartments,@kurkle/color,0.6.6,,,no_compartments
+chartjs-plugin-datalabels@2.2.0,compartments,chart.js,4.6.3,,,no_compartments
+chartjs-plugin-datalabels@2.2.0,compartments,chartjs-plugin-datalabels,2.2.0,,,no_compartments
+choices.js@11.2.4,compartments,choices.js,11.2.4,,,no_compartments
+clipboard@2.0.11,compartments,clipboard,2.0.11,2.0.11,0.1802,correct
+cookieconsent@3.1.1,compartments,cookieconsent,3.1.1,3.1.1,0.5593,correct
+country-flag-emoji-json@3.0.0,compartments,country-flag-emoji-json,3.0.0,,,no_compartments
+crypto-js@4.2.0,compartments,crypto-js,4.2.0,4.2.0,0.4147,correct
+daterangepicker@4.0.2,compartments,daterangepicker,4.0.2,4.0.1 4.0.2,0.3846,correct
+dayjs@1.11.23,compartments,dayjs,1.11.23,1.11.10 1.11.11 1.11.12 1.11.13 1.11.14 1.11.15 1.11.16 1.11.17 1.11.18 1.11.19 1.11.20 1.11.21 1.11.22 1.11.23,0.4103,correct
+disable-devtool@0.3.9,compartments,disable-devtool,0.3.9,0.3.9,0.382,correct
+dompurify@3.5.1,compartments,dompurify,3.5.1,,,no_compartments
+driver.js@1.14.0,compartments,driver.js,1.14.0,,,no_compartments
+echarts@6.1.0,compartments,echarts,6.1.0,,,no_compartments
+echarts@6.1.0,compartments,tslib,2.3.0,,,no_compartments
+echarts@6.1.0,compartments,zrender,6.1.0,,,no_compartments
+emoji-datasource-apple@16.0.0,compartments,emoji-datasource-apple,16.0.0,,,no_compartments
+emoji-picker-element@1.30.0,compartments,emoji-picker-element,1.30.0,,,no_compartments
+entreprise7pro-bootstrap@3.4.10,compartments,entreprise7pro-bootstrap,3.4.10,3.4.4,0.4803,wrong
+es6-promise@4.2.8,compartments,es6-promise,4.2.8,4.2.7 4.2.8,0.1509,correct
+flatpickr@4.6.13,compartments,flatpickr,4.6.13,,,no_compartments
+froala-editor@5.6.0,compartments,froala-editor,5.6.0,5.6.0,0.5992,correct
+fullcalendar@7.1.5,compartments,@full-ui/headless-calendar,7.1.5,,,no_compartments
+fullcalendar@7.1.5,compartments,fullcalendar,7.1.5,,,no_compartments
+fullcalendar@7.1.5,compartments,preact,10.29.8,,,no_compartments
+fullcalendar@7.1.5,compartments,temporal-polyfill,1.0.9,,,no_compartments
+fullcalendar@7.1.5,compartments,temporal-utils,1.0.5,,,no_compartments
+glightbox@3.3.1,compartments,glightbox,3.3.1,3.3.1,0.4465,correct
+gsap@3.15.1,compartments,gsap,3.15.1,,,no_compartments
+hls.js@1.7.4,compartments,hls.js,1.7.4,,,no_compartments
+instantsearch.js@4.123.1,compartments,@algolia/events,4.0.1,4.0.0 4.0.1,0.2348,correct
+instantsearch.js@4.123.1,compartments,@swc/helpers,0.5.18,0.2.0 0.2.1 0.2.10 0.2.11 0.2.12 0.2.13 0.2.14 0.2.2 0.2.3 0.2.4 0.2.5 0.2.6 0.2.7 0.2.8 0.2.9 0.3.0 0.3.1 0.3.10 0.3.11 0.3.12 0.3.13 0.3.14 0.3.15 0.3.16 0.3.17 0.3.2 0.3.3 0.3.4 0.3.5 0.3.6 0.3.7 0.3.8 0.3.9 0.4.0 0.4.1 0.4.10 0.4.11 0.4.12 0.4.13 0.4.14 0.4.15 0.4.16 0.4.17 0.4.18 0.4.19 0.4.2 0.4.29 0.4.3 0.4.30 0.4.32 0.4.33 0.4.34 0.4.35 0.4.36 0.4.37 0.4.4 0.4.6 0.4.7 0.4.8 0.4.9 0.5.0 0.5.1 0.5.10 0.5.11 0.5.12 0.5.13 0.5.15 0.5.17 0.5.18 0.5.19 0.5.2 0.5.20 0.5.21 0.5.22 0.5.23 0.5.24 0.5.3 0.5.5 0.5.6 0.5.7 0.5.8 0.5.9,0,correct
+instantsearch.js@4.123.1,compartments,algoliasearch,5.67.0,,,not_indexed_or_not_found
+instantsearch.js@4.123.1,compartments,algoliasearch-helper,3.30.3,3.30.2 3.30.3,0.258,correct
+instantsearch.js@4.123.1,compartments,call-bind-apply-helpers,1.0.2,1.0.0 1.0.1 1.0.2,0.0556,correct
+instantsearch.js@4.123.1,compartments,call-bound,1.0.4,1.0.1 1.0.2 1.0.3 1.0.4,0.1429,correct
+instantsearch.js@4.123.1,compartments,dunder-proto,1.0.1,1.0.0 1.0.1,0.0667,correct
+instantsearch.js@4.123.1,compartments,es-define-property,1.0.1,1.0.1,0.2857,correct
+instantsearch.js@4.123.1,compartments,es-errors,1.3.0,1.0.0 1.1.0 1.2.0 1.2.1 1.3.0,0.1,correct
+instantsearch.js@4.123.1,compartments,es-object-atoms,1.1.2,1.0.0 1.0.1 1.1.0 1.1.1 1.1.2,0,correct
+instantsearch.js@4.123.1,compartments,function-bind,1.1.2,1.1.2,0.2308,correct
+instantsearch.js@4.123.1,compartments,get-intrinsic,1.3.0,1.2.5 1.2.6 1.2.7 1.3.0,0.3704,correct
+instantsearch.js@4.123.1,compartments,get-proto,1.0.1,1.0.0 1.0.1,0.0556,correct
+instantsearch.js@4.123.1,compartments,gopd,1.2.0,1.0.1 1.1.0 1.2.0,0.1667,correct
+instantsearch.js@4.123.1,compartments,has-symbols,1.1.0,1.0.0 1.0.1 1.0.2 1.0.3 1.1.0,0.0294,correct
+instantsearch.js@4.123.1,compartments,hasown,2.0.4,1.0.1 2.0.0 2.0.1 2.0.2 2.0.3 2.0.4,0.2,correct
+instantsearch.js@4.123.1,compartments,instantsearch.js,4.123.1,4.120.0 4.121.0 4.123.0 4.123.1,0.2394,correct
+instantsearch.js@4.123.1,compartments,math-intrinsics,1.1.0,1.0.0 1.1.0,0.0556,correct
+instantsearch.js@4.123.1,compartments,object-inspect,1.14.0,1.14.0,0.0968,correct
+instantsearch.js@4.123.1,compartments,qs,6.17.2,6.17.1,0.0954,true_version_not_indexed
+instantsearch.js@4.123.1,compartments,side-channel,1.1.1,1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.1.0 1.1.1,0.0588,correct
+instantsearch.js@4.123.1,compartments,side-channel-list,1.0.1,1.0.1,0.4,correct
+instantsearch.js@4.123.1,compartments,side-channel-map,1.0.1,1.0.0 1.0.1,0.3704,correct
+instantsearch.js@4.123.1,compartments,side-channel-weakmap,1.0.2,1.0.0 1.0.1 1.0.2,0.2188,correct
+intersection-observer@0.12.2,compartments,intersection-observer,0.12.2,0.12.0 0.12.1 0.12.2,0.3593,correct
+intl-tel-input@29.5.12,compartments,intl-tel-input,29.5.12,,,no_compartments
+ionicons@8.1.1,compartments,ionicons,8.1.1,,,no_compartments
+jquery-ui@1.14.2,compartments,jquery-ui,1.14.2,1.14.1 1.14.2,0.3733,correct
+jquery-validation@1.22.1,compartments,jquery,4.1.0,1.11.0 1.11.1 1.11.2 1.11.3 1.12.0 1.12.1 1.12.2 1.12.3 1.12.4 1.5.1 1.6.2 1.6.3 1.7.2 1.7.3 1.8.2 1.8.3 1.9.1 2.1.0 2.1.1 2.1.2 2.1.3 2.1.4 2.2.0 2.2.1 2.2.2 2.2.3 2.2.4 3.0.0 3.1.0 3.1.1 3.2.0 3.2.1 3.3.0 3.3.1 3.4.0 3.4.1 3.5.0 3.5.1 3.6.0 3.6.1 3.6.2 3.6.3 3.6.4 3.7.0 3.7.1 3.8.0 4.0.0 4.1.0,0.2,correct
+jquery-validation@1.22.1,compartments,jquery-validation,1.22.1,1.22.1,0.4556,correct
+jquery@4.1.0,compartments,jquery,4.1.0,,,no_compartments
+js-cookie@3.0.8,compartments,js-cookie,3.0.8,,,no_compartments
+js-md5@0.11.0,compartments,js-md5,0.11.0,,,no_compartments
+katex@0.19.1,compartments,katex,0.19.1,,,no_compartments
+ky@2.2.0,compartments,ky,2.2.0,,,no_compartments
+leaflet@1.9.4,compartments,leaflet,1.9.4,1.9.0 1.9.1,0.5292,wrong
+lightgallery@3.0.0,compartments,lightgallery,3.0.0,,,no_compartments
+lit-html@3.3.3,compartments,lit-html,3.3.3,,,no_compartments
+lit@3.3.3,compartments,@lit/reactive-element,2.1.2,,,no_compartments
+lit@3.3.3,compartments,lit,3.3.3,,,no_compartments
+lit@3.3.3,compartments,lit-element,4.2.2,,,no_compartments
+lit@3.3.3,compartments,lit-html,3.3.3,,,no_compartments
+livcounter@1.0.0,compartments,livcounter,1.0.0,1.0.0,0.125,correct
+lodash-es@4.18.1,compartments,lodash-es,4.18.1,,,no_compartments
+lodash@4.18.1,compartments,lodash,4.18.1,4.18.0 4.18.1,0.2534,correct
+lottie-web@5.13.0,compartments,lottie-web,5.13.0,5.13.0,0.4012,correct
+lozad@1.16.0,compartments,lozad,1.16.0,1.16.0,0.46,correct
+lucide-static@1.86.0,compartments,lucide-static,1.86.0,,,no_compartments
+marked@18.4.0,compartments,marked,18.4.0,,,no_compartments
+masonry-layout@4.2.2,compartments,desandro-matches-selector,2.0.2,1.0.2 1.0.3 2.0.0 2.0.1 2.0.2,0.0556,correct
+masonry-layout@4.2.2,compartments,ev-emitter,1.1.1,0.1.0 1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1 2.0.0 2.1.0 2.1.1 2.1.2,0.027,correct
+masonry-layout@4.2.2,compartments,fizzy-ui-utils,2.0.7,2.0.7,0.2078,correct
+masonry-layout@4.2.2,compartments,get-size,2.0.3,2.0.1 2.0.2 2.0.3,0.2,correct
+masonry-layout@4.2.2,compartments,masonry-layout,4.2.2,4.2.0 4.2.1 4.2.2,0.4175,correct
+masonry-layout@4.2.2,compartments,outlayer,2.1.1,2.1.1,0.3261,correct
+media-chrome@4.19.5,compartments,media-chrome,4.19.5,,,no_compartments
+media-chrome@4.19.5,compartments,react,19.3.1,,,no_compartments
+mermaid@12.4.1,compartments,@braintree/sanitize-url,7.1.2,7.1.0 7.1.1 7.1.2,0.0926,correct
+mermaid@12.4.1,compartments,@chevrotain/cst-dts-gen,13.2.0,10.0.0 10.1.1 10.1.2 10.2.0 10.3.0 10.4.0 10.4.1 10.4.2 10.5.0 11.0.0 11.0.1 11.0.2 11.0.3 11.1.0 11.1.1 11.1.2 11.2.0 12.0.0 13.0.0 13.1.0 13.2.0 9.0.2 9.1.0,0.1667,correct
+mermaid@12.4.1,compartments,@chevrotain/gast,13.2.0,10.0.0 10.1.1 10.1.2 10.2.0 10.3.0 10.4.0 10.4.1 10.4.2 10.5.0 11.0.0 11.0.1 11.0.2 11.0.3 11.1.0 11.1.1 11.1.2 11.2.0 12.0.0 13.0.0 13.1.0 13.2.0,0.0139,correct
+mermaid@12.4.1,compartments,@chevrotain/regexp-to-ast,13.2.0,11.0.0 11.0.1 11.0.2 11.0.3 11.1.0 11.1.1 11.1.2 11.2.0 12.0.0 13.0.0 13.1.0 13.2.0,0.0026,correct
+mermaid@12.4.1,compartments,@chevrotain/utils,13.2.0,10.0.0 10.1.0 10.1.1 10.1.2 10.2.0 10.3.0 10.4.0 10.4.1 10.4.2 10.5.0 11.0.0 11.0.1 11.0.2 11.0.3 11.1.0 11.1.1 11.1.2 11.2.0 12.0.0 13.0.0 13.1.0 13.2.0 9.0.0 9.0.2 9.1.0,0.2,correct
+mermaid@12.4.1,compartments,@iconify/utils,3.1.8,1.0.0 1.0.1 1.0.10 1.0.11 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16 1.0.17 1.0.18 1.0.19 1.0.2 1.0.20 1.0.21 1.0.22 1.0.23 1.0.24 1.0.25 1.0.26 1.0.27 1.0.28 1.0.29 1.0.3 1.0.30 1.0.31 1.0.32 1.0.33 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 2.0.0 2.0.1 2.0.10 2.0.11 2.0.12 2.0.2 2.0.3 2.0.4 2.0.5 2.0.6 2.0.7 2.0.8 2.0.9 2.1.0 2.1.1 2.1.10 2.1.11 2.1.12 2.1.13 2.1.14 2.1.15 2.1.16 2.1.17 2.1.18 2.1.19 2.1.2 2.1.20 2.1.21 2.1.22 2.1.23 2.1.24 2.1.25 2.1.26 2.1.28 2.1.29 2.1.3 2.1.30 2.1.31 2.1.32 2.1.33 2.1.4 2.1.5 2.1.6 2.1.7 2.1.8 2.1.9 2.2.0 2.2.1 2.3.0 3.0.0 3.0.1 3.0.2 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.1.7 3.1.8,0.0208,correct
+mermaid@12.4.1,compartments,@mermaid-js/parser,2.0.1,1.1.1 1.2.0 1.2.1 2.0.0,0.0734,wrong
+mermaid@12.4.1,compartments,@upsetjs/venn.js,2.0.0,1.0.0 1.1.0 1.2.0 1.2.1 1.3.0 1.4.0 1.4.1 1.4.2 2.0.0,0,correct
+mermaid@12.4.1,compartments,chevrotain,13.2.0,6.4.0 6.5.0,0.0214,wrong
+mermaid@12.4.1,compartments,cose-base,1.0.3,2.2.0,0.4913,wrong
+mermaid@12.4.1,compartments,cose-base,2.2.0,2.2.0,0.4913,correct
+mermaid@12.4.1,compartments,cytoscape,3.35.1,3.35.0,0.2535,true_version_not_indexed
+mermaid@12.4.1,compartments,cytoscape-cose-bilkent,4.1.0,4.1.0,0.3125,correct
+mermaid@12.4.1,compartments,cytoscape-fcose,2.2.0,2.2.0,0.3527,correct
+mermaid@12.4.1,compartments,d3,7.9.2,1.29.5 2.1.3 2.10.0 2.10.1 2.10.3 2.2.1 2.3.0 2.3.2 2.3.3 2.3.4 2.4.0 2.4.1 2.4.2 2.5.1 2.5.2 2.6.0 2.7.0 2.7.2 2.7.3 2.7.4 2.7.5 2.8.0 2.8.1 2.9.0 2.9.1 2.9.2 2.9.3 2.9.4 2.9.6 2.9.7 3.0.0 3.0.1 3.0.2 3.0.3 3.0.4 3.0.5 3.0.6 3.0.7 3.0.8 3.1.0 3.1.1 3.1.10 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.1.7 3.1.8 3.1.9 3.2.0 3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 3.2.7 3.2.8 3.3.0 3.3.1 3.3.10 3.3.11 3.3.12 3.3.13 3.3.2 3.3.3 3.3.4 3.3.5 3.3.6 3.3.7 3.3.8 3.3.9 3.4.0 3.4.1 3.4.10 3.4.11 3.4.12 3.4.13 3.4.2 3.4.3 3.4.4 3.4.5 3.4.6 3.4.7 3.4.8 3.4.9 3.5.0 3.5.1 3.5.10 3.5.11 3.5.12 3.5.13 3.5.14 3.5.15 3.5.16 3.5.17 3.5.2 3.5.3 3.5.4 3.5.5 3.5.6 3.5.7 3.5.8 3.5.9 4.0.0 4.1.0 4.1.1 4.10.0 4.10.1 4.10.2 4.11.0 4.12.0 4.12.1 4.12.2 4.13.0 4.2.0 4.2.1 4.2.2 4.2.3 4.2.4 4.2.5 4.2.6 4.2.7 4.2.8 4.3.0 4.4.0 4.4.1 4.4.2 4.4.3 4.4.4 4.5.0 4.5.1 4.6.0 4.7.0 4.7.1 4.7.2 4.7.3 4.7.4 4.8.0 4.9.0 4.9.1 5.0.0 5.0.1 5.0.2 5.1.0 5.10.0 5.10.1 5.11.0 5.12.0 5.13.0 5.13.1 5.14.0 5.14.1 5.14.2 5.15.0 5.15.1 5.16.0 5.2.0 5.3.0 5.4.0 5.5.0 5.6.0 5.7.0 5.8.0 5.8.1 5.8.2 5.9.0 5.9.1 5.9.2 5.9.3 5.9.4 5.9.5 5.9.6 5.9.7 6.0.0 6.1.0 6.1.1 6.2.0 6.3.0 6.3.1 6.4.0 6.5.0 6.6.0 6.6.1 6.6.2 6.7.0 7.0.0 7.0.1 7.0.2 7.0.3 7.0.4 7.1.0 7.1.1 7.2.0 7.2.1 7.3.0 7.4.0 7.4.1 7.4.2 7.4.3 7.4.4 7.4.5 7.5.0 7.6.0 7.6.1 7.7.0 7.8.0 7.8.1 7.8.2 7.8.3 7.8.4 7.8.5 7.9.0 7.9.1 7.9.2,0.0526,correct
+mermaid@12.4.1,compartments,d3-array,2.12.1,0.5.0 0.5.1 0.5.2 0.6.0 0.6.1 0.6.2 0.7.0 0.7.1 0.8.0 0.8.1 1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 2.0.0 2.0.1 2.0.2 2.0.3 2.1.0 2.10.0 2.11.0 2.12.0 2.12.1 2.2.0 2.3.0 2.3.1 2.3.2 2.3.3 2.4.0 2.5.0 2.5.1 2.6.0 2.7.0 2.7.1 2.8.0 2.9.0 2.9.1 3.0.0 3.0.1 3.0.2 3.0.3 3.0.4 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.2.0 3.2.1 3.2.2 3.2.3 3.2.4 3.2.5,0.02,correct
+mermaid@12.4.1,compartments,d3-array,3.2.5,0.5.0 0.5.1 0.5.2 0.6.0 0.6.1 0.6.2 0.7.0 0.7.1 0.8.0 0.8.1 1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 2.0.0 2.0.1 2.0.2 2.0.3 2.1.0 2.10.0 2.11.0 2.12.0 2.12.1 2.2.0 2.3.0 2.3.1 2.3.2 2.3.3 2.4.0 2.5.0 2.5.1 2.6.0 2.7.0 2.7.1 2.8.0 2.9.0 2.9.1 3.0.0 3.0.1 3.0.2 3.0.3 3.0.4 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.2.0 3.2.1 3.2.2 3.2.3 3.2.4 3.2.5,0.02,correct
+mermaid@12.4.1,compartments,d3-axis,3.0.1,0.0.1 0.1.0 0.2.0 0.2.1 0.2.2 0.2.3 0.3.0 0.3.1 0.3.2 0.4.0 0.4.1 1.0.0 1.0.1 1.0.10 1.0.11 1.0.12 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 2.0.0 2.1.0 3.0.0 3.0.1,1.0,correct
+mermaid@12.4.1,compartments,d3-brush,3.0.1,1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5 1.1.6 2.0.0 2.0.1 2.1.0 3.0.0 3.0.1,0.2353,correct
+mermaid@12.4.1,compartments,d3-chord,3.0.2,0.0.1 0.0.2 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 2.0.0 3.0.0 3.0.1 3.0.2,0.3333,correct
+mermaid@12.4.1,compartments,d3-color,3.1.1,1.0.4 1.1.0 1.2.0 1.2.1,0.1074,wrong
+mermaid@12.4.1,compartments,d3-contour,4.0.3,0.0.1 1.0.0 1.1.0 1.1.1 1.1.2 1.2.0 1.3.0 1.3.1 1.3.2 2.0.0 3.0.0 3.0.1 3.0.2 3.1.0 4.0.0 4.0.1 4.0.2 4.0.3,0,correct
+mermaid@12.4.1,compartments,d3-delaunay,6.0.6,2.0.0 2.0.1 3.0.0 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.1.7 4.0.0 4.0.1 4.0.2 4.1.0 4.1.1 4.1.2 4.1.3 4.1.4 4.1.5 5.0.0 5.0.1 5.0.2 5.1.0 5.1.1 5.1.2 5.1.3 5.1.4 5.1.5 5.1.6 5.2.0 5.2.1 5.3.0 6.0.0 6.0.1 6.0.2 6.0.3 6.0.4 6.0.5 6.0.6,0.0164,correct
+mermaid@12.4.1,compartments,d3-dispatch,3.0.2,0.4.4 0.5.0 1.0.0 1.0.1 1.0.2 1.0.3,0.2105,wrong
+mermaid@12.4.1,compartments,d3-drag,3.0.1,0.0.1 0.1.0 0.1.1 0.1.2 0.1.3 0.1.4 0.1.5 0.2.0 0.2.1 0.2.2 0.3.0 0.3.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 1.2.5 2.0.0 3.0.0 3.0.1,0.2,correct
+mermaid@12.4.1,compartments,d3-dsv,3.0.2,0.1.0 0.1.1 0.1.10 0.1.11 0.1.12 0.1.13 0.1.14 0.1.2 0.1.3 0.1.5 0.1.6 0.1.7 0.1.8 0.1.9 0.2.0 0.3.0 0.3.1 0.3.2 0.4.0 1.0.0 1.0.1 1.0.10 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.0 1.1.1 1.1.2 1.2.0 2.0.0 3.0.0 3.0.1 3.0.2,0.0909,correct
+mermaid@12.4.1,compartments,d3-ease,3.0.2,1.0.7 2.0.0 3.0.0 3.0.1 3.0.2,0.1375,correct
+mermaid@12.4.1,compartments,d3-fetch,3.0.2,0.0.1 0.0.2 0.1.0 1.0.0 1.0.1 1.1.0 1.1.1 1.1.2 1.2.0 2.0.0 3.0.0 3.0.1 3.0.2,0.1429,correct
+mermaid@12.4.1,compartments,d3-force,3.0.1,0.0.1 0.0.2 0.0.3 0.0.4 0.1.0 0.2.0 0.2.1 0.2.2 0.3.0 0.4.0 0.4.1 0.5.0 0.6.0 0.6.1 0.6.2 0.6.3 0.7.0 0.7.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.1.0 1.1.1 1.1.2 1.2.0 1.2.1 2.0.0 2.0.1 2.1.0 2.1.1 3.0.0 3.0.1,0.3333,correct
+mermaid@12.4.1,compartments,d3-format,3.1.3,0.0.0 0.2.1 0.2.2 0.2.3 0.3.0 0.3.1 0.3.2 0.3.3 0.3.4 0.3.5 0.3.6 0.4.0 0.4.1 0.4.2 0.5.0 0.5.1 0.6.0 1.0.0 1.0.1 1.0.2 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.3.0 1.3.1 1.3.2 1.4.0 1.4.1 1.4.2 1.4.3 1.4.4 1.4.5 2.0.0 3.0.0 3.0.1 3.1.0 3.1.1 3.1.2 3.1.3,0.0323,correct
+mermaid@12.4.1,compartments,d3-geo,3.1.2,1.10.0 1.7.0 1.7.1 1.8.1 1.9.0 1.9.1,0.1364,wrong
+mermaid@12.4.1,compartments,d3-hierarchy,3.1.3,2.0.0 3.0.0 3.0.1 3.1.0 3.1.1 3.1.2 3.1.3,0.1613,correct
+mermaid@12.4.1,compartments,d3-interpolate,3.0.2,3.0.2,0.0656,correct
+mermaid@12.4.1,compartments,d3-path,1.0.9,1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 2.0.0 3.0.0 3.0.1,0.2707,correct
+mermaid@12.4.1,compartments,d3-path,3.1.1,1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 2.0.0 3.0.0 3.0.1,0.2707,wrong
+mermaid@12.4.1,compartments,d3-polygon,3.0.2,0.0.1 0.0.2 0.0.3 0.0.4 0.0.5 0.1.0 0.2.0 0.2.1 0.3.0 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 2.0.0 3.0.0 3.0.1 3.0.2,0,correct
+mermaid@12.4.1,compartments,d3-quadtree,3.0.2,0.0.1 0.0.2 0.0.3 0.1.0 0.1.1 0.2.0 0.2.1 0.3.0 0.4.0 0.5.0 0.6.0 0.7.0 0.7.1 0.7.2 0.7.3 0.8.0 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 2.0.0 3.0.0 3.0.1 3.0.2,0.0476,correct
+mermaid@12.4.1,compartments,d3-random,3.0.2,2.1.0 2.2.0 2.2.1 2.2.2 3.0.0 3.0.1 3.0.2,0.1369,correct
+mermaid@12.4.1,compartments,d3-sankey,0.12.3,0.1.0 0.1.1 0.1.2 0.1.3 0.10.0 0.10.1 0.10.2 0.10.3 0.10.4 0.11.0 0.12.0 0.12.1 0.12.2 0.12.3 0.2.0 0.2.1 0.3.0 0.3.1 0.3.2 0.3.3 0.3.4 0.4.0 0.4.1 0.4.2 0.5.0 0.6.0 0.6.1 0.7.0 0.7.1 0.8.0 0.8.1 0.9.0 0.9.1,0.1111,correct
+mermaid@12.4.1,compartments,d3-scale,4.0.3,0.0.0 0.0.1 0.0.2 0.1.0 0.1.1 0.1.2 0.1.3 0.1.4 0.1.5 0.2.0 0.3.0 0.4.0 0.4.1 0.5.0 0.5.1 0.5.2 0.5.3 0.6.0 0.6.1 0.6.2 0.6.3 0.6.4 0.7.0 0.7.1 0.7.2 0.8.0 0.9.0 0.9.1 0.9.2 0.9.3 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 2.0.0 2.1.0 2.1.1 2.1.2 2.2.0 2.2.1 2.2.2 3.0.0 3.0.1 3.1.0 3.2.0 3.2.1 3.2.2 3.2.3 3.2.4 3.3.0 4.0.0 4.0.1 4.0.2 4.0.3,0.1429,correct
+mermaid@12.4.1,compartments,d3-scale-chromatic,3.1.1,0.0.1 0.1.0 0.2.0 0.3.0 1.0.0 1.0.1 1.0.2 1.1.0 1.1.1 1.2.0 1.3.0 1.3.1 1.3.2 1.3.3 1.4.0 1.5.0 2.0.0 3.0.0 3.1.0 3.1.1,0.0094,correct
+mermaid@12.4.1,compartments,d3-selection,3.0.1,0.6.10 0.6.11 0.6.2 0.6.3 0.6.7 0.6.8 0.6.9 1.0.3 1.0.4 1.0.5 1.0.6 1.1.0 1.2.0,0.2381,wrong
+mermaid@12.4.1,compartments,d3-shape,1.3.7,0.7.0 0.7.1 1.0.0 1.0.1 1.0.2 1.0.3,0.1688,wrong
+mermaid@12.4.1,compartments,d3-shape,3.2.1,0.7.0 0.7.1 1.0.0 1.0.1 1.0.2 1.0.3,0.1688,wrong
+mermaid@12.4.1,compartments,d3-time,3.1.1,0.0.0 0.0.2 0.0.3 0.0.4 0.0.5 0.0.6 0.0.7 0.1.0 0.1.1 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.2.6 0.3.0 0.3.1 0.3.2 1.0.0 1.0.1 1.0.10 1.0.11 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.0 2.0.0 2.1.0 2.1.1 3.0.0 3.1.0 3.1.1,0.007,correct
+mermaid@12.4.1,compartments,d3-time-format,4.1.1,0.0.1 0.0.2 0.2.0 0.2.1 0.3.0 0.3.1 0.3.2 0.4.0 1.0.0 2.0.1 2.0.2 2.0.3 2.0.4 2.0.5 2.1.0 2.1.1 2.1.2 2.1.3 2.2.0 2.2.1 2.2.2 2.2.3 2.3.0 3.0.0 4.0.0 4.1.0 4.1.1,0.2857,correct
+mermaid@12.4.1,compartments,d3-timer,3.0.2,0.0.1 0.0.2 0.0.3 0.0.4 0.0.5 0.0.6 0.1.0 0.1.1 0.1.2 0.2.0 0.3.0 0.3.1 0.3.2 0.4.0 0.4.1 0.4.2 0.4.3 0.4.4 0.5.0 0.5.1 1.0.0 1.0.1 1.0.10 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 2.0.0 3.0.0 3.0.1 3.0.2,0.0588,correct
+mermaid@12.4.1,compartments,d3-transition,3.0.2,0.0.2 0.0.3 0.0.4 0.0.5 0.0.6 0.0.7 0.0.8 0.0.9 0.1.0 0.1.1 0.1.2 0.1.3 0.2.0 0.2.1 0.2.10 0.2.2 0.2.3 0.2.4 0.2.5 0.2.6 0.2.7 0.2.8 0.2.9 0.3.0 0.3.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.1.1 1.1.2 1.1.3 1.2.0 1.2.1 1.3.0 1.3.1 1.3.2 2.0.0 3.0.0 3.0.1 3.0.2,0.04,correct
+mermaid@12.4.1,compartments,d3-zoom,3.0.1,0.1.0 0.2.0 0.2.1 0.2.2 0.3.0 0.3.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.2.0 1.3.0 1.3.1 1.4.0 1.5.0 1.6.0 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.8.0 1.8.1 1.8.2 1.8.3,0.7647,wrong
+mermaid@12.4.1,compartments,dagre-d3-es,7.0.14,5.0.0 5.0.1 5.0.2 7.0.0 7.0.1 7.0.10 7.0.11 7.0.12 7.0.13 7.0.14 7.0.2 7.0.4 7.0.5 7.0.6 7.0.8 7.0.9 7.1.0,0.0033,correct
+mermaid@12.4.1,compartments,dayjs,1.11.23,1.11.10 1.11.11 1.11.12 1.11.13 1.11.14 1.11.15 1.11.16 1.11.17 1.11.18 1.11.19 1.11.20 1.11.21 1.11.22 1.11.23,0.1664,correct
+mermaid@12.4.1,compartments,dompurify,3.5.1,3.4.16 3.4.17 3.4.18 3.5.0 3.5.1,0.2012,correct
+mermaid@12.4.1,compartments,elkjs,0.12.2,0.12.2,0.2722,correct
+mermaid@12.4.1,compartments,es-toolkit,1.54.0,0.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.10.0 1.10.1 1.11.0 1.12.0 1.13.0 1.13.1 1.14.0 1.15.0 1.15.1 1.16.0 1.17.0 1.18.0 1.19.0 1.2.0 1.2.1 1.2.2 1.20.0 1.21.0 1.22.0 1.23.0 1.24.0 1.25.0 1.25.1 1.25.2 1.26.0 1.26.1 1.27.0 1.28.0 1.29.0 1.3.0 1.3.1 1.30.0 1.30.1 1.31.0 1.32.0 1.33.0 1.34.0 1.34.1 1.35.0 1.36.0 1.37.0 1.37.1 1.37.2 1.38.0 1.39.0 1.39.1 1.39.10 1.39.2 1.39.3 1.39.4 1.39.5 1.39.6 1.39.7 1.39.8 1.39.9 1.4.0 1.40.0 1.41.0 1.42.0 1.43.0 1.44.0 1.45.0 1.45.1 1.46.0 1.46.1 1.47.0 1.47.1 1.48.0 1.48.1 1.49.0 1.5.0 1.50.0 1.51.0 1.52.0 1.53.0 1.53.1 1.53.2 1.6.0 1.6.1 1.7.0 1.7.1 1.8.0 1.9.0,0.0147,true_version_not_indexed
+mermaid@12.4.1,compartments,katex,0.18.10,0.18.2 0.18.3,0.2253,wrong
+mermaid@12.4.1,compartments,khroma,2.1.0,1.0.0,0.103,wrong
+mermaid@12.4.1,compartments,layout-base,1.0.2,2.0.1,0.4596,wrong
+mermaid@12.4.1,compartments,layout-base,2.0.1,2.0.1,0.4596,correct
+mermaid@12.4.1,compartments,lodash-es,4.18.1,4.17.10 4.17.11 4.17.12 4.17.13 4.17.14 4.17.15 4.17.20 4.17.21 4.17.22 4.17.23 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9 4.18.0 4.18.1,0.0122,correct
+mermaid@12.4.1,compartments,marked,16.4.2,17.0.2 17.0.3 17.0.4 17.0.5 17.0.6 18.0.4 18.0.5,0.0494,wrong
+mermaid@12.4.1,compartments,mermaid,12.4.1,9.1.4 9.1.5 9.1.6,0.1261,wrong
+mermaid@12.4.1,compartments,roughjs,4.6.6,4.6.4 4.6.5 4.6.6,0.0726,correct
+mermaid@12.4.1,compartments,stylis,4.4.0,,,not_indexed_or_not_found
+mermaid@12.4.1,compartments,ts-dedent,2.3.0,1.0.0 1.1.0 1.1.1 1.2.0 2.0.0 2.1.0 2.1.1 2.2.0 2.3.0,0,correct
+meta-capi-param-builder-clientjs@1.3.3,compartments,meta-capi-param-builder-clientjs,1.3.3,1.3.2 1.3.3,0.3255,correct
+moment@2.31.0,compartments,moment,2.31.0,2.31.0,0.2038,correct
+onnxruntime-web@1.31.1,compartments,onnxruntime-web,1.31.1,,,no_compartments
+opencc-js@1.4.2,compartments,opencc-js,1.4.2,,,no_compartments
+p2p-media-loader-core@4.0.0,compartments,debug,4.4.3,3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 4.0.0 4.0.1 4.1.0 4.1.1,0.0566,wrong
+p2p-media-loader-core@4.0.0,compartments,ms,2.1.3,2.1.0 2.1.1 2.1.2 2.1.3,0.1458,correct
+p2p-media-loader-core@4.0.0,compartments,p2p-media-loader-core,4.0.0,0.1.0 0.2.0 0.2.1 0.3.0 0.4.0 0.5.0 0.6.0 0.6.1 0.6.2 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 2.0.0 2.0.1 2.1.0 2.1.1 2.1.2 2.2.0 2.2.1 2.2.2 2.3.0 2.3.1 2.3.2 3.0.0 3.0.1 4.0.0,0.0156,correct
+p2p-media-loader-hlsjs@4.0.0,compartments,debug,4.4.3,3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 4.0.0 4.0.1 4.1.0 4.1.1,0.0566,wrong
+p2p-media-loader-hlsjs@4.0.0,compartments,ms,2.1.3,2.1.0 2.1.1 2.1.2 2.1.3,0.1458,correct
+p2p-media-loader-hlsjs@4.0.0,compartments,p2p-media-loader-core,4.0.0,0.1.0 0.2.0 0.2.1 0.3.0 0.4.0 0.5.0 0.6.0 0.6.1 0.6.2 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 2.0.0 2.0.1 2.1.0 2.1.1 2.1.2 2.2.0 2.2.1 2.2.2 2.3.0 2.3.1 2.3.2 3.0.0 3.0.1 4.0.0,0.0156,correct
+p2p-media-loader-hlsjs@4.0.0,compartments,p2p-media-loader-hlsjs,4.0.0,,,not_indexed_or_not_found
+player-venom@0.3.8,compartments,player-venom,0.3.8,0.3.8,0.6188,correct
+plyr@3.8.5,compartments,plyr,3.8.5,,,no_compartments
+popper.js@1.16.1,compartments,popper.js,1.16.1,,,no_compartments
+prebid-universal-creative@1.17.2,compartments,prebid-universal-creative,1.17.2,1.17.2,0.4233,correct
+prebid.js@11.55.0,compartments,dlv,1.1.3,,,not_indexed_or_not_found
+prebid.js@11.55.0,compartments,dset,3.1.4,,,not_indexed_or_not_found
+prebid.js@11.55.0,compartments,fun-hooks,1.1.0,1.0.4 1.1.0,0.15,correct
+prebid.js@11.55.0,compartments,klona,2.0.6,,,not_indexed_or_not_found
+prebid.js@11.55.0,compartments,prebid.js,11.55.0,7.42.0 7.43.0 7.44.0 7.45.0 7.46.0 7.47.0 7.48.0 7.49.0 7.50.0 7.51.0 7.52.0 7.53.0 7.54.0 7.54.1 7.54.2 7.54.3 7.54.4 7.54.5 8.0.0 8.1.0 8.2.0 8.3.0 8.4.0 8.5.0 8.6.0 8.7.0 8.8.0 8.9.0,0.0048,wrong
+prebid.js@11.55.0,compartments,schema-utils,4.8.7,,,not_indexed_or_not_found
+promise-polyfill@8.3.0,compartments,promise-polyfill,8.3.0,,,no_compartments
+protobufjs@8.8.1,compartments,long,5.3.2,5.3.0 5.3.1 5.3.2,0.3412,correct
+protobufjs@8.8.1,compartments,protobufjs,8.8.1,8.8.1,0.1963,correct
+quill@2.0.3,compartments,eventemitter3,5.0.4,3.0.0 3.0.1 3.1.0 3.1.1 3.1.2 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.0.7 5.0.0 5.0.1 5.0.2 5.0.3 5.0.4,0.1667,correct
+quill@2.0.3,compartments,fast-diff,1.3.0,1.3.0,0.3763,correct
+quill@2.0.3,compartments,lodash-es,4.18.1,3.0.0 3.0.1 3.1.0 3.10.0 3.10.1 3.2.0 3.3.0 3.3.1 3.4.0 3.5.0 3.6.0 3.7.0 3.8.0 3.9.0 3.9.2 3.9.3 4.0.0 4.0.1 4.1.0 4.10.0 4.11.0 4.11.1 4.11.2 4.12.0 4.13.0 4.13.1 4.14.0 4.14.1 4.14.2 4.15.0 4.16.0 4.16.1 4.16.2 4.16.3 4.16.4 4.16.5 4.16.6 4.17.0 4.17.1 4.17.10 4.17.11 4.17.12 4.17.13 4.17.14 4.17.15 4.17.2 4.17.20 4.17.21 4.17.22 4.17.23 4.17.3 4.17.4 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9 4.18.0 4.18.1 4.2.0 4.2.1 4.3.0 4.4.0 4.5.0 4.5.1 4.6.0 4.6.1 4.7.0 4.8.0 4.8.2 4.9.0,0.0323,correct
+quill@2.0.3,compartments,lodash.clonedeep,4.5.0,4.5.0,0.0924,correct
+quill@2.0.3,compartments,lodash.isequal,4.5.0,4.5.0,0.1106,correct
+quill@2.0.3,compartments,parchment,3.0.0,1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 2.0.0 2.0.1 3.0.0,0.5333,correct
+quill@2.0.3,compartments,quill,2.0.3,,,not_indexed_or_not_found
+quill@2.0.3,compartments,quill-delta,5.1.0,3.5.0 3.6.0 3.6.1 3.6.2 3.6.3 5.0.0 5.1.0,0.0176,correct
+react-dom@19.3.1,compartments,react,19.3.1,19.3.0 19.3.1,0.0863,correct
+react-dom@19.3.1,compartments,react-dom,19.3.1,19.3.0 19.3.1,0.0732,correct
+react@19.3.1,compartments,react,19.3.1,19.3.0 19.3.1,0.0863,correct
+rsvp@4.8.5,compartments,rsvp,4.8.5,,,no_compartments
+search-insights@2.17.3,compartments,search-insights,2.17.3,,,no_compartments
+simple-icons@16.39.0,compartments,simple-icons,16.39.0,,,no_compartments
+simplebar@6.3.3,compartments,lodash-es,4.18.1,,,no_compartments
+simplebar@6.3.3,compartments,simplebar,6.3.3,,,no_compartments
+simplebar@6.3.3,compartments,simplebar-core,1.3.2,,,no_compartments
+slick-carousel@2.0.0,compartments,jquery,4.1.0,1.11.0 1.11.1 1.11.2 1.11.3 1.12.0 1.12.1 1.12.2 1.12.3 1.12.4 1.5.1 1.6.2 1.6.3 1.7.2 1.7.3 1.8.2 1.8.3 1.9.1 2.1.0 2.1.1 2.1.2 2.1.3 2.1.4 2.2.0 2.2.1 2.2.2 2.2.3 2.2.4 3.0.0 3.1.0 3.1.1 3.2.0 3.2.1 3.3.0 3.3.1 3.4.0 3.4.1 3.5.0 3.5.1 3.6.0 3.6.1 3.6.2 3.6.3 3.6.4 3.7.0 3.7.1 3.8.0 4.0.0 4.1.0,0.2,correct
+slick-carousel@2.0.0,compartments,slick-carousel,2.0.0,2.0.0,0.2507,correct
+sortablejs@1.15.7,compartments,sortablejs,1.15.7,,,no_compartments
+speech-rule-engine@4.1.5,compartments,speech-rule-engine,4.1.5,4.1.0 4.1.1,0.1868,wrong
+sweetalert2@11.26.26,compartments,sweetalert2,11.26.26,11.26.20 11.26.23 11.26.24 11.26.26,0.0516,correct
+swiper@14.5.0,compartments,swiper,14.5.0,,,no_compartments
+systemjs@6.15.1,compartments,systemjs,6.15.1,6.15.0 6.15.1,0.2065,correct
+three@0.187.0,compartments,three,0.187.0,,,no_compartments
+tippy.js@6.3.7,compartments,@popperjs/core,2.11.8,,,no_compartments
+tippy.js@6.3.7,compartments,tippy.js,6.3.7,,,no_compartments
+toastify-js@1.12.0,compartments,toastify-js,1.12.0,1.12.0,0.1294,correct
+tom-select@2.7.0,compartments,@orchidjs/sifter,1.2.0,,,no_compartments
+tom-select@2.7.0,compartments,@orchidjs/unicode-variants,1.2.2,,,no_compartments
+tom-select@2.7.0,compartments,tom-select,2.7.0,,,no_compartments
+ua-parser-js@2.0.10,compartments,ua-parser-js,2.0.10,,,no_compartments
+uikit@3.25.31,compartments,uikit,3.25.31,3.25.30 3.25.31 3.25.32,0.0399,correct
+vanilla-lazyload@19.1.3,compartments,vanilla-lazyload,19.1.3,17.8.1 17.8.2 17.8.3 17.8.4 17.8.5 17.8.8 17.9.0 18.0.0 19.0.0 19.0.1 19.0.3 19.0.4 19.0.5 19.1.0 19.1.1 19.1.2 19.1.3,0.0281,correct
+video.js@10.7.1,compartments,video.js,10.7.1,,,no_compartments
+videojs-contrib-ads@7.5.2,compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.2143,true_version_not_indexed
+videojs-contrib-ads@7.5.2,compartments,@videojs/vhs-utils,4.1.3,3.0.0,0.5455,wrong
+videojs-contrib-ads@7.5.2,compartments,@videojs/xhr,2.7.0,2.7.0,0.223,correct
+videojs-contrib-ads@7.5.2,compartments,@xmldom/xmldom,0.8.15,0.8.15,0.5397,correct
+videojs-contrib-ads@7.5.2,compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0714,correct
+videojs-contrib-ads@7.5.2,compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0833,correct
+videojs-contrib-ads@7.5.2,compartments,m3u8-parser,7.2.1,,,not_indexed_or_not_found
+videojs-contrib-ads@7.5.2,compartments,mpd-parser,1.4.1,0.0.1 0.1.0 0.10.0 0.10.1 0.11.0 0.12.0 0.13.0 0.14.0 0.15.0 0.15.1 0.15.2 0.15.3 0.15.4 0.16.0 0.17.0 0.18.0 0.19.0 0.19.1 0.19.2 0.2.0 0.2.1 0.20.0 0.21.0 0.21.1 0.22.0 0.22.1 0.3.0 0.4.0 0.5.0 0.6.0 0.6.1 0.7.0 0.8.0 0.8.1 0.8.2 0.9.0 1.0.0 1.0.1 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.3.0 1.3.1 1.4.0 1.4.1,0,correct
+videojs-contrib-ads@7.5.2,compartments,mux.js,7.1.1,6.0.0 6.0.1 6.1.0 6.2.0 6.3.0 7.0.0 7.0.1 7.0.2 7.0.3 7.1.0 7.1.1,0.3333,correct
+videojs-contrib-ads@7.5.2,compartments,video.js,8.24.2,8.20.0 8.21.0 8.21.1 8.22.0 8.23.0 8.23.1 8.23.2 8.23.3 8.23.4 8.23.5 8.23.6 8.23.7 8.23.8 8.23.9 8.24.0 8.24.1 8.24.2,0.2878,correct
+videojs-contrib-ads@7.5.2,compartments,videojs-contrib-ads,7.5.2,7.5.2,0.4853,correct
+videojs-contrib-ads@7.5.2,compartments,videojs-vtt.js,0.15.5,0.15.2,0.2143,wrong
+videojs-ima@2.6.0,compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.2143,true_version_not_indexed
+videojs-ima@2.6.0,compartments,@videojs/vhs-utils,4.1.3,3.0.0,0.5455,wrong
+videojs-ima@2.6.0,compartments,@videojs/xhr,2.7.0,2.7.0,0.223,correct
+videojs-ima@2.6.0,compartments,@xmldom/xmldom,0.8.15,0.8.15,0.5397,correct
+videojs-ima@2.6.0,compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0714,correct
+videojs-ima@2.6.0,compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0833,correct
+videojs-ima@2.6.0,compartments,m3u8-parser,7.2.1,,,not_indexed_or_not_found
+videojs-ima@2.6.0,compartments,mpd-parser,1.4.1,0.0.1 0.1.0 0.10.0 0.10.1 0.11.0 0.12.0 0.13.0 0.14.0 0.15.0 0.15.1 0.15.2 0.15.3 0.15.4 0.16.0 0.17.0 0.18.0 0.19.0 0.19.1 0.19.2 0.2.0 0.2.1 0.20.0 0.21.0 0.21.1 0.22.0 0.22.1 0.3.0 0.4.0 0.5.0 0.6.0 0.6.1 0.7.0 0.8.0 0.8.1 0.8.2 0.9.0 1.0.0 1.0.1 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.3.0 1.3.1 1.4.0 1.4.1,0,correct
+videojs-ima@2.6.0,compartments,mux.js,7.1.1,6.0.0 6.0.1 6.1.0 6.2.0 6.3.0 7.0.0 7.0.1 7.0.2 7.0.3 7.1.0 7.1.1,0.3333,correct
+videojs-ima@2.6.0,compartments,video.js,8.24.2,8.20.0 8.21.0 8.21.1 8.22.0 8.23.0 8.23.1 8.23.2 8.23.3 8.23.4 8.23.5 8.23.6 8.23.7 8.23.8 8.23.9 8.24.0 8.24.1 8.24.2,0.2878,correct
+videojs-ima@2.6.0,compartments,videojs-ima,2.6.0,0.1.0 0.4.0 0.5.0 0.6.0 0.7.0 0.8.0 1.0.1 1.0.3 1.0.4 1.1.0 1.1.1 1.10.0 1.10.1 1.11.0 1.2.0 1.2.1 1.3.0 1.4.0 1.5.0 1.5.1 1.5.2 1.6.0 1.6.1 1.6.2 1.6.3 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.7.5 1.8.0 1.8.1 1.8.2 1.8.3 1.9.0 1.9.1 2.0.0 2.0.1 2.1.0 2.2.0 2.3.0 2.4.0 2.5.0 2.6.0,0.0286,correct
+videojs-ima@2.6.0,compartments,videojs-vtt.js,0.15.5,0.15.2,0.2143,wrong
+videojs-landscape-fullscreen@12.3.0,compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.2143,true_version_not_indexed
+videojs-landscape-fullscreen@12.3.0,compartments,@videojs/vhs-utils,4.1.3,3.0.0,0.5455,wrong
+videojs-landscape-fullscreen@12.3.0,compartments,@videojs/xhr,2.7.0,2.7.0,0.223,correct
+videojs-landscape-fullscreen@12.3.0,compartments,@xmldom/xmldom,0.8.15,0.8.15,0.5397,correct
+videojs-landscape-fullscreen@12.3.0,compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0714,correct
+videojs-landscape-fullscreen@12.3.0,compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0833,correct
+videojs-landscape-fullscreen@12.3.0,compartments,m3u8-parser,7.2.1,,,not_indexed_or_not_found
+videojs-landscape-fullscreen@12.3.0,compartments,mpd-parser,1.4.1,0.0.1 0.1.0 0.10.0 0.10.1 0.11.0 0.12.0 0.13.0 0.14.0 0.15.0 0.15.1 0.15.2 0.15.3 0.15.4 0.16.0 0.17.0 0.18.0 0.19.0 0.19.1 0.19.2 0.2.0 0.2.1 0.20.0 0.21.0 0.21.1 0.22.0 0.22.1 0.3.0 0.4.0 0.5.0 0.6.0 0.6.1 0.7.0 0.8.0 0.8.1 0.8.2 0.9.0 1.0.0 1.0.1 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.3.0 1.3.1 1.4.0 1.4.1,0,correct
+videojs-landscape-fullscreen@12.3.0,compartments,mux.js,7.1.1,6.0.0 6.0.1 6.1.0 6.2.0 6.3.0 7.0.0 7.0.1 7.0.2 7.0.3 7.1.0 7.1.1,0.3333,correct
+videojs-landscape-fullscreen@12.3.0,compartments,video.js,8.24.2,8.20.0 8.21.0 8.21.1 8.22.0 8.23.0 8.23.1 8.23.2 8.23.3 8.23.4 8.23.5 8.23.6 8.23.7 8.23.8 8.23.9 8.24.0 8.24.1 8.24.2,0.2878,correct
+videojs-landscape-fullscreen@12.3.0,compartments,videojs-landscape-fullscreen,12.3.0,0.0.0 0.0.1 0.0.2 0.0.3 0.0.4 0.0.5 0.0.6 0.0.7 1.0.0 1.0.1 1.0.10 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3 1.2.31 1.2.4 1.2.5 1.2.6 1.3.6 1.3.7 1.4.6 1.4.7 1.4.8 1.4.9 1.5.0 1.5.1 1.6.0 1.6.1 11.0.0 11.1.0 11.1111.0 11.113.0 11.22.0 11.33.0 12.0.0 12.1.0 12.2.0 12.3.0 2.0.0,0,correct
+videojs-landscape-fullscreen@12.3.0,compartments,videojs-vtt.js,0.15.5,0.15.2,0.2143,wrong
+vue-tel-input@9.9.2,compartments,@vue/reactivity,3.5.47,,,no_compartments
+vue-tel-input@9.9.2,compartments,@vue/runtime-core,3.5.47,,,no_compartments
+vue-tel-input@9.9.2,compartments,@vue/runtime-dom,3.5.47,,,no_compartments
+vue-tel-input@9.9.2,compartments,@vue/shared,3.5.47,,,no_compartments
+vue-tel-input@9.9.2,compartments,libphonenumber-js,1.13.18,,,no_compartments
+vue-tel-input@9.9.2,compartments,vue,3.5.47,,,no_compartments
+vue-tel-input@9.9.2,compartments,vue-tel-input,9.9.2,,,no_compartments
+vue@3.5.46,compartments,@vue/reactivity,3.5.46,,,no_compartments
+vue@3.5.46,compartments,@vue/runtime-core,3.5.46,,,no_compartments
+vue@3.5.46,compartments,@vue/runtime-dom,3.5.46,,,no_compartments
+vue@3.5.46,compartments,@vue/shared,3.5.46,,,no_compartments
+vue@3.5.46,compartments,vue,3.5.46,,,no_compartments
+workbox-cdn@5.1.4,compartments,workbox-cdn,5.1.4,3.0.0 3.0.1 3.1.0 3.2.0 3.3.0 3.3.1 3.4.1 3.5.0 3.6.1 3.6.2 3.6.3 4.0.0 4.1.1 4.2.0 4.3.0 4.3.1 5.0.0 5.1.2 5.1.3 5.1.4,0.0217,correct
+yandex-metrica-watch@1.458.0,compartments,yandex-metrica-watch,1.458.0,1.456.0 1.457.0 1.458.0,0.3855,correct
+zod@4.6.7,compartments,zod,4.6.7,,,no_compartments
+zoid@11.0.1,compartments,belter,3.0.1,,,no_compartments
+zoid@11.0.1,compartments,cross-domain-utils,4.0.2,,,no_compartments
+zoid@11.0.1,compartments,post-robot,12.2.1,,,no_compartments
+zoid@11.0.1,compartments,sandestin,0.5.0,,,no_compartments
+zoid@11.0.1,compartments,zalgo-promise,3.0.1,,,no_compartments
+zoid@11.0.1,compartments,zoid,11.0.1,,,no_compartments
+@accessible360+accessible-slick@1.0.1,no-compartments,@accessible360/accessible-slick,1.0.1,1.0.0 1.0.1,0.0873,correct
+@accessible360+accessible-slick@1.0.1,no-compartments,jquery,4.1.0,4.1.0,0.2242,correct
+@adrop+ads-web-sdk@1.4.0,no-compartments,@adrop/ads-web-sdk,1.4.0,1.3.0 1.4.0 1.4.1,0.0282,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/autocomplete-core,1.19.13,1.19.13,0.1323,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/autocomplete-js,1.19.13,1.19.13,0.2091,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/autocomplete-plugin-algolia-insights,1.19.13,1.19.10 1.19.11 1.19.12 1.19.13 1.19.8 1.19.9,0.0781,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/autocomplete-preset-algolia,1.19.13,1.19.10 1.19.11 1.19.12 1.19.13 1.19.8 1.19.9,0.0636,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/autocomplete-shared,1.19.13,1.0.0 1.0.1 1.1.0 1.10.0 1.11.0 1.11.1 1.12.0 1.12.1 1.12.2 1.13.0 1.14.0 1.15.0 1.15.1 1.16.0 1.17.0 1.17.1 1.17.2 1.17.3 1.17.4 1.17.5 1.17.6 1.17.7 1.17.8 1.17.9 1.18.0 1.18.1 1.19.0 1.19.1 1.19.10 1.19.11 1.19.12 1.19.13 1.19.2 1.19.3 1.19.4 1.19.5 1.19.6 1.19.7 1.19.8 1.19.9 1.2.0 1.2.1 1.2.2 1.3.0 1.4.0 1.4.1 1.5.0 1.5.1 1.5.2 1.5.3 1.5.4 1.5.5 1.5.6 1.5.7 1.6.0 1.6.1 1.6.2 1.6.3 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.8.0 1.8.1 1.8.2 1.8.3 1.9.0 1.9.2 1.9.3 1.9.4,0.0003,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,@algolia/client-search,5.67.0,4.10.0 4.10.2 4.10.3 4.10.4 4.10.5 4.11.0 4.12.0 4.12.1 4.12.2 4.13.0 4.13.1 4.14.0 4.14.1 4.14.2 4.14.3 4.15.0 4.16.0 4.17.0 4.17.1 4.17.2 4.18.0 4.19.0 4.19.1 4.20.0 4.21.0 4.21.1 4.22.0 4.22.1 4.23.0 4.23.1 4.23.2 4.23.3 4.24.0 4.25.0 4.25.1 4.25.2 4.25.3 4.26.0 4.27.0,0.0205,true_version_not_indexed
+@algolia+autocomplete-js@1.19.13,no-compartments,algoliasearch,5.67.0,4.5.0,0.0498,true_version_not_indexed
+@algolia+autocomplete-js@1.19.13,no-compartments,htm,3.1.1,3.1.0 3.1.1,0.0145,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,preact,10.29.8,10.29.8,0.0431,correct
+@algolia+autocomplete-js@1.19.13,no-compartments,search-insights,2.17.3,0.0.1 0.0.11 0.0.13 0.0.14 0.0.15 0.0.16 0.0.17 0.0.18 1.0.0 1.0.1 1.1.1 1.10.0 1.2.0 1.2.2 1.3.0 1.3.1 1.4.0 1.5.0 1.6.0 1.6.1 1.6.2 1.6.3 1.7.0 1.7.1 1.7.2 1.8.0 1.9.0 2.0.0 2.0.1 2.0.2 2.0.3 2.0.4 2.0.5 2.1.0 2.10.0 2.11.0 2.12.0 2.13.0 2.14.0 2.15.0 2.16.0 2.16.1 2.16.2 2.16.3 2.17.0 2.17.1 2.17.2 2.17.3 2.2.0 2.2.1 2.2.3 2.3.0 2.4.0 2.5.0 2.6.0 2.7.0 2.8.0 2.8.1 2.8.2 2.8.3 2.9.0,0.0003,correct
+@alma+widgets@4.7.1,no-compartments,@alma/widgets,4.7.1,4.6.0 4.6.2 4.6.3 4.6.4 4.6.5,0.3506,wrong
+@alma+widgets@4.7.1,no-compartments,react,18.3.1,16.13.0 16.13.1 16.14.0,0.0031,wrong
+@alma+widgets@4.7.1,no-compartments,react-dom,19.3.1,16.8.2 16.8.3 16.8.4 16.8.5 16.8.6,0.004,wrong
+@analytics-debugger+ga4mp@0.0.8,no-compartments,@analytics-debugger/ga4mp,0.0.8,,,not_indexed_or_not_found
+@analytics-debugger+ga4mp@0.0.8,no-compartments,picomatch,4.0.7,1.1.0 1.1.1 1.1.2,0.0577,wrong
+@blotoutio+edgetag-sdk-browser@1.78.0,no-compartments,@blotoutio/edgetag-sdk-browser,1.78.0,1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.1527,correct
+@blotoutio+providers-blotout-wallet-sdk@1.78.0,no-compartments,@blotoutio/providers-blotout-wallet-sdk,1.78.0,1.54.0 1.55.0 1.55.1 1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.2 1.63.3 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.1681,correct
+@blotoutio+providers-consentiq-sdk@1.78.0,no-compartments,@blotoutio/providers-consentiq-sdk,1.78.0,1.64.0 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.0185,correct
+@blotoutio+providers-facebook-sdk@1.78.0,no-compartments,@blotoutio/providers-facebook-sdk,1.78.0,1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.1 1.63.2 1.63.3 1.64.0 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.1915,correct
+@blotoutio+providers-google-ads-clicks-sdk@1.78.0,no-compartments,@blotoutio/providers-google-ads-clicks-sdk,1.78.0,1.54.0 1.55.0 1.55.1 1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.1 1.63.2 1.63.3 1.64.0 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.4059,correct
+@blotoutio+providers-google-analytics-4-sdk@1.78.0,no-compartments,@blotoutio/providers-google-analytics-4-sdk,1.78.0,1.54.0 1.55.0 1.55.1 1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.1 1.63.2 1.63.3 1.64.0 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1,0.4885,correct
+@blotoutio+providers-klaviyo-sdk@1.78.0,no-compartments,@blotoutio/providers-klaviyo-sdk,1.78.0,0.36.0 0.36.1 0.36.2 0.37.0 0.38.0 0.38.1 0.39.0 0.40.0 0.41.0 0.41.1 0.42.0 0.42.1 0.42.2 0.43.0 0.44.0 0.44.1 0.45.0 0.45.1 0.45.2 0.45.3 0.45.4 0.46.0 0.46.1 0.47.0 0.47.1 0.47.2 0.48.0 0.49.0 0.50.0 0.50.1 0.50.2 0.51.0 0.51.1 0.52.0 0.52.1 0.52.2 0.53.0 0.53.1 0.54.0 0.55.0 0.55.1 0.55.2 0.56.0 0.57.0 0.58.0 0.58.1 0.59.0 0.60.0 0.60.1 0.61.0 0.62.0 0.62.1 0.63.0 0.63.1 0.64.0 0.65.0 0.65.1 0.66.0 0.67.0 0.67.1 0.68.0 0.68.1 0.68.2 0.69.0 0.70.0 0.70.1 0.71.0 0.72.0 1.0.0 1.1.0 1.1.1 1.10.0 1.10.1 1.10.2 1.10.3 1.11.0 1.11.1 1.11.2 1.11.3 1.11.4 1.11.5 1.11.6 1.12.0 1.12.1 1.13.0 1.14.0 1.15.0 1.16.0 1.16.1 1.17.0 1.17.1 1.18.0 1.19.0 1.19.1 1.2.0 1.2.1 1.20.0 1.20.1 1.21.0 1.21.1 1.21.2 1.22.0 1.22.1 1.22.2 1.22.3 1.22.4 1.23.0 1.24.0 1.24.1 1.24.2 1.25.0 1.26.0 1.27.0 1.28.0 1.28.1 1.29.0 1.3.0 1.30.0 1.30.1 1.30.2 1.31.0 1.31.1 1.31.2 1.31.3 1.31.4 1.32.0 1.33.0 1.33.1 1.34.0 1.34.1 1.34.2 1.35.0 1.35.1 1.35.2 1.36.0 1.36.1 1.36.2 1.37.0 1.37.1 1.37.2 1.37.3 1.38.0 1.38.1 1.39.0 1.4.0 1.40.1 1.41.2 1.42.0 1.43.0 1.44.0 1.45.0 1.45.1 1.46.0 1.46.1 1.47.0 1.47.2 1.47.4 1.48.0 1.48.1 1.49.0 1.49.1 1.49.2 1.49.3 1.5.0 1.50.0 1.50.1 1.51.0 1.51.1 1.51.2 1.52.0 1.52.1 1.53.0 1.53.1 1.54.0 1.55.0 1.55.1 1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.6.0 1.6.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.0 1.63.1 1.63.2 1.63.3 1.64.0 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.7.0 1.7.1 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1 1.8.0 1.9.0 1.9.1,0.0172,correct
+@blotoutio+providers-tiktok-sdk@1.78.0,no-compartments,@blotoutio/providers-tiktok-sdk,1.78.0,0.35.0 0.35.1 0.35.2 0.35.3 0.36.0 0.36.1 0.36.2 0.37.0 0.38.0 0.38.1 0.39.0 0.40.0 0.41.0 0.41.1 0.42.0 0.42.1 0.42.2 0.43.0 0.44.0 0.44.1 0.45.0 0.45.1 0.45.2 0.45.3 0.45.4 0.46.0 0.46.1 0.47.0 0.47.1 0.47.2 0.48.0 0.49.0 0.50.0 0.50.1 0.50.2 0.51.0 0.51.1 0.52.0 0.52.1 0.52.2 0.53.0 0.53.1 0.54.0 0.55.0 0.55.1 0.55.2 0.56.0 0.57.0 0.58.0 0.58.1 0.59.0 0.60.0 0.60.1 0.61.0 0.62.0 0.62.1 0.63.0 0.63.1 0.64.0 0.65.0 0.65.1 0.66.0 0.67.0 0.67.1 0.68.0 0.68.1 0.68.2 0.69.0 0.70.0 0.70.1 0.71.0 0.72.0 1.0.0 1.1.0 1.1.1 1.10.0 1.10.1 1.10.2 1.10.3 1.11.0 1.11.1 1.11.2 1.11.3 1.11.4 1.11.5 1.11.6 1.12.0 1.12.1 1.13.0 1.14.0 1.15.0 1.16.0 1.16.1 1.17.0 1.17.1 1.18.0 1.19.0 1.19.1 1.2.0 1.2.1 1.20.0 1.20.1 1.21.0 1.21.1 1.21.2 1.22.0 1.22.1 1.22.2 1.22.3 1.22.4 1.23.0 1.24.0 1.24.1 1.24.2 1.25.0 1.26.0 1.27.0 1.28.0 1.28.1 1.29.0 1.3.0 1.30.0 1.30.1 1.30.2 1.31.0 1.31.1 1.31.2 1.31.3 1.31.4 1.32.0 1.33.0 1.33.1 1.34.0 1.34.1 1.34.2 1.35.0 1.35.1 1.35.2 1.36.0 1.36.1 1.36.2 1.37.0 1.37.1 1.37.2 1.37.3 1.38.0 1.38.1 1.39.0 1.4.0 1.40.1 1.41.2 1.42.0 1.43.0 1.44.0 1.45.0 1.45.1 1.46.0 1.46.1 1.47.0 1.47.2 1.47.4 1.48.0 1.48.1 1.49.0 1.49.1 1.49.2 1.49.3 1.5.0 1.50.0 1.50.1 1.51.0 1.51.1 1.51.2 1.52.0 1.52.1 1.53.0 1.53.1 1.54.0 1.55.0 1.55.1 1.55.2 1.56.0 1.56.1 1.57.0 1.57.1 1.58.0 1.58.1 1.59.0 1.59.1 1.6.0 1.6.1 1.60.0 1.61.0 1.61.1 1.61.2 1.62.0 1.62.1 1.63.1 1.63.2 1.63.3 1.64.1 1.64.2 1.64.3 1.65.0 1.65.1 1.65.2 1.66.0 1.66.1 1.66.2 1.67.0 1.68.0 1.68.1 1.68.2 1.69.0 1.69.1 1.69.2 1.7.0 1.7.1 1.70.0 1.70.1 1.70.2 1.71.0 1.71.1 1.72.0 1.73.0 1.74.0 1.74.1 1.75.0 1.75.1 1.76.0 1.76.1 1.76.2 1.76.3 1.77.0 1.77.1 1.78.0 1.78.1 1.8.0 1.9.0 1.9.1,0.187,correct
+@clappr+player@0.14.11,no-compartments,@clappr/player,0.14.11,0.14.11,0.4479,correct
+@clerk+clerk-js@6.49.0,no-compartments,@clerk/clerk-js,6.49.0,6.44.0 6.45.0 6.46.0 6.46.1 6.46.2 6.46.3 6.47.0 6.48.0 6.48.1,0.0191,wrong
+@clerk+ui@1.47.0,no-compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.0025,true_version_not_indexed
+@clerk+ui@1.47.0,no-compartments,@clerk/localizations,4.29.5,3.37.0 3.37.1 3.37.10 3.37.11 3.37.2 3.37.3 3.37.4 3.37.5 3.37.6 3.37.7 3.37.8 3.37.9,0.0104,true_version_not_indexed
+@clerk+ui@1.47.0,no-compartments,@clerk/shared,4.53.3,4.34.0 4.35.0 4.36.0 4.37.0 4.37.1 4.38.0 4.39.0 4.39.1 4.40.0 4.41.0 4.41.1 4.42.0 4.43.0 4.43.1 4.44.0 4.44.1 4.45.0 4.45.1 4.46.0 4.47.0 4.48.0 4.48.1 4.48.2 4.48.3 4.49.0 4.50.0 4.51.0 4.52.0 4.53.0,0.0036,true_version_not_indexed
+@clerk+ui@1.47.0,no-compartments,@clerk/ui,1.47.0,1.32.2 1.32.3 1.33.0 1.33.1,0.0123,wrong
+@clerk+ui@1.47.0,no-compartments,@emotion/cache,11.11.0,11.13.0 11.13.1 11.13.5 11.14.0,0.0002,wrong
+@clerk+ui@1.47.0,no-compartments,@emotion/hash,0.9.2,0.8.0 0.9.0 0.9.1 0.9.2,0.0001,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/memoize,0.8.1,0.6.1 0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 0.7.5 0.8.0 0.8.1 0.9.0,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/memoize,0.9.0,0.6.1 0.6.2 0.6.3 0.6.4 0.6.5 0.6.6 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 0.7.5 0.8.0 0.8.1 0.9.0,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/react,11.11.1,11.13.0 11.13.3 11.13.5 11.14.0,0.0001,wrong
+@clerk+ui@1.47.0,no-compartments,@emotion/serialize,1.3.3,0.0.4 0.0.5,0.0001,wrong
+@clerk+ui@1.47.0,no-compartments,@emotion/sheet,1.4.0,1.3.0 1.4.0,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/unitless,0.10.0,0.10.0 0.7.0 0.7.2 0.7.3 0.7.4 0.7.5 0.8.0 0.8.1 0.9.0,0.0001,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/use-insertion-effect-with-fallbacks,1.2.0,1.1.0 1.2.0,0.0001,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/utils,1.4.2,1.4.0 1.4.1 1.4.2,0.0001,correct
+@clerk+ui@1.47.0,no-compartments,@emotion/weak-memoize,0.3.1,0.1.1 0.1.2 0.1.3 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.3.0 0.3.1 0.4.0,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@floating-ui/core,1.8.0,1.6.2 1.6.3 1.6.4 1.6.5 1.6.6 1.6.7 1.7.5 1.8.0,0.0005,correct
+@clerk+ui@1.47.0,no-compartments,@floating-ui/dom,1.8.0,1.8.0,0.0004,correct
+@clerk+ui@1.47.0,no-compartments,@floating-ui/react,0.27.20,0.27.12 0.27.14 0.27.18 0.27.19,0.0027,wrong
+@clerk+ui@1.47.0,no-compartments,@floating-ui/react-dom,2.1.9,2.1.2 2.1.3 2.1.4 2.1.5 2.1.6 2.1.7 2.1.8 2.1.9,0.0001,correct
+@clerk+ui@1.47.0,no-compartments,@floating-ui/utils,0.2.12,0.2.12,0.0003,correct
+@clerk+ui@1.47.0,no-compartments,@formkit/auto-animate,0.8.4,0.10.0 0.8.3 0.8.4 0.9.0,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,@tanstack/query-core,5.108.7,4.35.3 4.35.7 4.36.1 4.39.1 4.39.2 4.40.0 4.41.0 4.41.1 4.43.0 4.44.0 5.102.0 5.102.1 5.102.2 5.102.3 5.102.4 5.102.5 5.102.6 5.102.7 5.102.8 5.103.0 5.103.1 5.103.2 5.103.3 5.104.0 5.104.1 5.104.2 5.104.3 5.104.4 5.104.5 5.105.0 5.105.1 5.105.2 5.105.3 5.106.0 5.106.1 5.107.0 5.107.1 5.107.2 5.108.0 5.108.1 5.108.2 5.108.3 5.108.4 5.108.5 5.108.6,0.0003,true_version_not_indexed
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/app,1.1.1,1.0.0 1.0.1 1.1.0 1.1.1,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/base,1.1.1,,,not_indexed_or_not_found
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/core,1.1.1,,,not_indexed_or_not_found
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/errors,0.1.2,0.0.0 0.1.0 0.1.1 0.1.2,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/features,1.1.1,1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1,0.0,correct
+@clerk+ui@1.47.0,no-compartments,@wallet-standard/wallet,1.1.1,1.0.0 1.0.1 1.1.0 1.1.1,0.0,correct
+@clerk+ui@1.47.0,no-compartments,copy-to-clipboard,3.3.3,3.3.0 3.3.1,0.0002,wrong
+@clerk+ui@1.47.0,no-compartments,dequal,2.0.3,2.0.0 2.0.1 2.0.2 2.0.3,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,glob-to-regexp,0.4.1,0.0.1 0.0.2 0.1.0 0.2.0 0.3.0 0.4.0 0.4.1,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,hoist-non-react-statics,3.3.2,3.3.0 3.3.1 3.3.2,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,input-otp,1.4.2,1.2.4 1.2.5 1.3.0 1.4.0 1.4.1 1.4.2 1.5.0,0.0002,correct
+@clerk+ui@1.47.0,no-compartments,qrcode.react,4.2.0,4.1.0 4.2.0,0.0004,correct
+@clerk+ui@1.47.0,no-compartments,react,19.3.1,0.14.0 0.14.1 0.14.2 0.14.3,0.0033,wrong
+@clerk+ui@1.47.0,no-compartments,react-dom,19.3.1,19.3.0,0.0474,wrong
+@clerk+ui@1.47.0,no-compartments,react-is,16.13.1,18.0.0 18.1.0 18.2.0 18.3.0 18.3.1 19.2.0 19.2.1 19.2.2 19.2.3 19.2.4 19.2.5 19.2.6 19.2.7 19.2.8 19.2.9 19.3.0 19.3.1,0.0004,wrong
+@clerk+ui@1.47.0,no-compartments,scheduler,0.28.0,0.26.0 0.27.0 0.28.0,0.0007,correct
+@clerk+ui@1.47.0,no-compartments,stylis,4.2.0,3.4.3 3.4.4,0.0007,wrong
+@clerk+ui@1.47.0,no-compartments,tabbable,6.5.3,6.1.0 6.1.1 6.1.2 6.2.0 6.3.0 6.4.0 6.5.0 6.5.1 6.5.2 6.5.3,0.0003,correct
+@clerk+ui@1.47.0,no-compartments,toggle-selection,1.0.6,1.0.5 1.0.6 2.0.0 2.1.0,0.0002,correct
+@covet-pics+covet-pics-widget@0.180.0,no-compartments,@covet-pics/covet-pics-widget,0.180.0,,,not_indexed_or_not_found
+@fancyapps+ui@6.1.15,no-compartments,@fancyapps/ui,6.1.15,6.1.15,0.0675,correct
+@fawazahmed0+currency-api@2026.12.2,no-compartments,@fawazahmed0/currency-api,2026.12.2,,,not_indexed_or_not_found
+@fingerprintjs+fingerprintjs@5.3.0,no-compartments,@fingerprintjs/fingerprintjs,5.3.0,4.0.1 4.1.0 4.2.0 4.2.1 4.2.2 4.3.0 4.6.1 4.6.2 5.0.0 5.0.1 5.1.0 5.2.0,0.1316,wrong
+@floating-ui+dom@1.8.0,no-compartments,@floating-ui/core,1.8.0,1.7.5,0.0187,wrong
+@floating-ui+dom@1.8.0,no-compartments,@floating-ui/dom,1.8.0,1.8.0,0.022,correct
+@floating-ui+dom@1.8.0,no-compartments,@floating-ui/utils,0.2.12,0.2.12,0.0165,correct
+@floating-ui+utils@0.2.12,no-compartments,@floating-ui/utils,0.2.12,0.2.12,0.0444,correct
+@fortawesome+fontawesome-free@7.3.1,no-compartments,@fortawesome/fontawesome-free,7.3.1,7.3.0 7.3.1,0.2674,correct
+@glidejs+glide@3.7.1,no-compartments,@glidejs/glide,3.7.1,3.6.2 3.7.0 3.7.1,0.4491,correct
+@growthbook+growthbook@2.2.0,no-compartments,@growthbook/growthbook,2.2.0,2.2.0,0.0262,correct
+@growthbook+growthbook@2.2.0,no-compartments,dom-mutator,0.6.0,0.6.0 0.7.0,0.0217,correct
+@id5io+id5-api.js@1.0.104,no-compartments,@id5io/diagnostics,1.0.18,1.0.0 1.0.1 1.0.10 1.0.11 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16 1.0.17 1.0.18 1.0.2 1.0.3 1.0.4 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9,0.0003,correct
+@id5io+id5-api.js@1.0.104,no-compartments,@id5io/id5-api.js,1.0.104,1.0.100 1.0.103 1.0.104 1.0.98 1.0.99,0.0197,correct
+@id5io+id5-api.js@1.0.104,no-compartments,@id5io/multiplexing,1.0.50,1.0.0 1.0.1 1.0.10 1.0.11 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16 1.0.17 1.0.18 1.0.19 1.0.2 1.0.20 1.0.21 1.0.22 1.0.23 1.0.24 1.0.25 1.0.26 1.0.27 1.0.28 1.0.29 1.0.3 1.0.30 1.0.31 1.0.32 1.0.33 1.0.34 1.0.35 1.0.36 1.0.37 1.0.38 1.0.39 1.0.4 1.0.40 1.0.41 1.0.42 1.0.43 1.0.44 1.0.45 1.0.46 1.0.47 1.0.48 1.0.49 1.0.5 1.0.50 1.0.6 1.0.7 1.0.8 1.0.9,0.0003,correct
+@ionic+core@9.0.15,no-compartments,@ionic/core,9.0.15,9.0.15,0.0475,correct
+@lit+reactive-element@2.1.2,no-compartments,@lit/reactive-element,2.1.2,2.1.0 2.1.1 2.1.2,0.008,correct
+@lottiefiles+dotlottie-web@0.83.2,no-compartments,@lottiefiles/dotlottie-web,0.83.2,0.82.0 0.82.1 0.83.0 0.83.1 0.83.2,0.0415,correct
+@mediapipe+tasks-vision@1.2.3,no-compartments,@mediapipe/tasks-vision,1.2.3,1.2.3,0.2414,correct
+@nosto+web-components@11.7.0,no-compartments,@nosto/web-components,11.7.0,10.18.6 10.18.7 10.18.8 10.18.9 11.0.0 11.1.0 11.2.0 11.2.1 11.3.0 11.3.1 11.3.2 11.3.3 11.3.4 11.4.0 11.5.0 11.6.0 11.7.0,0.0409,correct
+@permutive-engineering+realtime-api-client@0.3.0,no-compartments,@permutive-engineering/realtime-api-client,0.3.0,0.2.7 0.3.0,0.1039,correct
+@pine-ds+icons@10.8.1,no-compartments,@pine-ds/icons,10.8.1,10.0.0 10.2.0 10.3.0 10.4.0 10.4.1 10.4.2 10.5.0 10.5.1 10.6.0 10.7.0 10.8.0 10.8.1 9.10.0 9.11.0 9.12.0 9.14.0 9.15.0 9.17.0 9.19.0 9.20.0 9.4.0 9.4.3 9.5.1 9.6.1 9.6.2 9.9.0,0.0108,correct
+@popperjs+core@2.11.8,no-compartments,@popperjs/core,2.11.8,2.11.7 2.11.8,0.118,correct
+@scandit+web-datacapture-barcode@8.7.3,no-compartments,@scandit/web-datacapture-barcode,8.7.3,8.5.0 8.5.1 8.5.2 8.5.3 8.5.4 8.5.5 8.6.0 8.6.1 8.6.2 8.6.3 8.6.4 8.7.0 8.7.1 8.7.2 8.7.3 8.7.4,0.0001,correct
+@scandit+web-datacapture-barcode@8.7.3,no-compartments,@scandit/web-datacapture-core,8.7.3,7.0.0 7.0.1 7.0.2 7.1.0 7.1.1 7.1.2 7.1.3 7.2.0 7.2.1 7.2.2 7.2.3 7.2.4 7.2.5 7.2.6 7.3.0 7.3.1 7.3.2 7.3.3 7.3.4 7.4.0 7.4.1 7.4.2 7.4.3 7.4.4 7.4.5 7.5.0 7.5.1 7.5.2 7.6.0 7.6.1 7.6.10 7.6.11 7.6.12 7.6.13 7.6.14 7.6.15 7.6.2 7.6.3 7.6.4 7.6.5 7.6.6 7.6.7 7.6.8 7.6.9 8.0.0 8.0.1 8.1.0 8.1.1 8.1.2 8.1.3 8.1.4 8.1.5 8.1.6 8.1.7 8.5.0 8.5.1 8.5.2 8.5.3 8.5.4 8.5.5 8.6.0 8.6.1 8.6.2 8.6.3 8.6.4 8.7.0 8.7.1 8.7.2 8.7.3 8.7.4,0.0001,correct
+@scandit+web-datacapture-core@8.7.3,no-compartments,@scandit/web-datacapture-core,8.7.3,7.0.0 7.0.1 7.0.2 7.1.0 7.1.1 7.1.2 7.1.3 7.2.0 7.2.1 7.2.2 7.2.3 7.2.4 7.2.5 7.2.6 7.3.0 7.3.1 7.3.2 7.3.3 7.3.4 7.4.0 7.4.1 7.4.2 7.4.3 7.4.4 7.4.5 7.5.0 7.5.1 7.5.2 7.6.0 7.6.1 7.6.10 7.6.11 7.6.12 7.6.13 7.6.14 7.6.15 7.6.2 7.6.3 7.6.4 7.6.5 7.6.6 7.6.7 7.6.8 7.6.9 8.0.0 8.0.1 8.1.0 8.1.1 8.1.2 8.1.3 8.1.4 8.1.5 8.1.6 8.1.7 8.5.0 8.5.1 8.5.2 8.5.3 8.5.4 8.5.5 8.6.0 8.6.1 8.6.2 8.6.3 8.6.4 8.7.0 8.7.1 8.7.2 8.7.3 8.7.4,0.0001,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@ctrl/tinycolor,4.3.2,4.3.2,0.0095,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@floating-ui/core,1.8.0,1.7.5,0.001,wrong
+@shoelace-style+shoelace@2.20.1,no-compartments,@floating-ui/dom,1.8.0,1.8.0,0.0021,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@floating-ui/utils,0.2.12,0.2.12,0.0016,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@lit/reactive-element,2.1.2,2.1.0 2.1.1 2.1.2,0.0002,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@shoelace-style/animations,1.2.0,1.0.0 1.1.0 1.2.0,0.0001,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@shoelace-style/localize,3.2.3,1.0.0 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5 1.1.6 1.1.7 1.1.8 2.0.0 2.1.0 2.1.1 2.1.2 2.1.3 2.2.0 2.2.1 3.0.0 3.0.1 3.0.2 3.0.3 3.0.4 3.1.0 3.1.1 3.1.2 3.2.0 3.2.1 3.2.2 3.2.3,0.0001,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,@shoelace-style/shoelace,2.20.1,2.1.0 2.4.0,0.0467,wrong
+@shoelace-style+shoelace@2.20.1,no-compartments,@types/react,19.3.3,15.7.10 15.7.11 15.7.12 15.7.13 15.7.14 15.7.15 15.7.16 15.7.17 15.7.18 15.7.19 15.7.20 15.7.21 15.7.22 15.7.23 15.7.24 15.7.25 15.7.26 15.7.27 15.7.28 15.7.29 15.7.30 15.7.31 15.7.32 15.7.33 15.7.34 15.7.35 15.7.36 15.7.37 15.7.38 15.7.8 15.7.9 16.14.29 16.14.30 16.14.31 16.14.32 16.14.33 16.14.34 16.14.35 16.14.36 16.14.37 16.14.38 16.14.39 16.14.40 16.14.41 16.14.42 16.14.43 16.14.44 16.14.45 16.14.46 16.14.47 16.14.48 16.14.49 16.14.50 16.14.51 16.14.52 16.14.53 16.14.54 16.14.55 16.14.56 16.14.57 16.14.58 16.14.59 16.14.60 16.14.61 16.14.62 16.14.63 16.14.64 16.14.65 16.14.66 16.14.67 16.14.68 16.14.69 16.14.70 16.14.71 17.0.48 17.0.49 17.0.50 17.0.51 17.0.52 17.0.53 17.0.54 17.0.55 17.0.56 17.0.57 17.0.58 17.0.59 17.0.60 17.0.61 17.0.62 17.0.63 17.0.64 17.0.65 17.0.66 17.0.67 17.0.68 17.0.69 17.0.70 17.0.71 17.0.72 17.0.73 17.0.74 17.0.75 17.0.76 17.0.77 17.0.78 17.0.79 17.0.80 17.0.81 17.0.82 17.0.83 17.0.84 17.0.85 17.0.86 17.0.87 17.0.88 17.0.89 17.0.90 17.0.91 17.0.92 17.0.93 17.0.94 18.0.10 18.0.11 18.0.12 18.0.13 18.0.14 18.0.15 18.0.16 18.0.17 18.0.18 18.0.19 18.0.2 18.0.20 18.0.21 18.0.22 18.0.23 18.0.24 18.0.25 18.0.26 18.0.27 18.0.28 18.0.29 18.0.3 18.0.30 18.0.31 18.0.32 18.0.33 18.0.34 18.0.35 18.0.36 18.0.37 18.0.38 18.0.4 18.0.5 18.0.6 18.0.7 18.0.8 18.0.9 18.2.0 18.2.1 18.2.10 18.2.11 18.2.12 18.2.13 18.2.14 18.2.15 18.2.16 18.2.17 18.2.18 18.2.19 18.2.2 18.2.20 18.2.21 18.2.22 18.2.23 18.2.24 18.2.25 18.2.26 18.2.27 18.2.28 18.2.29 18.2.3 18.2.30 18.2.31 18.2.32 18.2.33 18.2.34 18.2.35 18.2.36 18.2.37 18.2.38 18.2.39 18.2.4 18.2.40 18.2.41 18.2.42 18.2.43 18.2.44 18.2.45 18.2.46 18.2.47 18.2.48 18.2.49 18.2.5 18.2.50 18.2.51 18.2.52 18.2.53 18.2.54 18.2.55 18.2.56 18.2.57 18.2.58 18.2.59 18.2.6 18.2.60 18.2.61 18.2.62 18.2.63 18.2.64 18.2.65 18.2.66 18.2.67 18.2.68 18.2.69 18.2.7 18.2.70 18.2.71 18.2.72 18.2.73 18.2.74 18.2.75 18.2.76 18.2.77 18.2.78 18.2.79 18.2.8 18.2.9 18.3.0 18.3.1 18.3.10 18.3.11 18.3.12 18.3.13 18.3.14 18.3.15 18.3.16 18.3.17 18.3.18 18.3.19 18.3.2 18.3.20 18.3.21 18.3.22 18.3.23 18.3.24 18.3.25 18.3.26 18.3.27 18.3.28 18.3.29 18.3.3 18.3.30 18.3.31 18.3.32 18.3.4 18.3.5 18.3.6 18.3.7 18.3.8 18.3.9 19.0.0 19.0.1 19.0.10 19.0.11 19.0.12 19.0.13 19.0.14 19.0.2 19.0.3 19.0.4 19.0.5 19.0.6 19.0.7 19.0.8 19.0.9 19.1.0 19.1.1 19.1.10 19.1.11 19.1.12 19.1.13 19.1.14 19.1.15 19.1.16 19.1.17 19.1.2 19.1.3 19.1.4 19.1.5 19.1.6 19.1.7 19.1.8 19.1.9 19.2.0 19.2.1 19.2.10 19.2.11 19.2.12 19.2.13 19.2.14 19.2.15 19.2.16 19.2.17 19.2.18 19.2.2 19.2.3 19.2.4 19.2.5 19.2.6 19.2.7 19.2.8 19.2.9 19.3.0 19.3.1 19.3.2 19.3.3,0.0002,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,composed-offset-position,0.0.6,0.0.1 0.0.2 0.0.3 0.0.4 0.0.5 0.0.6,0.0001,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,lit-element,4.2.2,0.1.0 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.4.0 0.4.1 0.4.10 0.4.11 0.4.12 0.4.13 0.4.2 0.4.3 0.4.4 0.4.5 0.4.6 0.4.7 0.4.8 0.4.9 0.5.0 1.0.0 2.0.0 2.0.1 2.1.0 2.2.0 2.2.1 2.3.0 2.3.1 2.4.0 2.5.0 2.5.1 3.0.0 3.0.1 3.0.2 3.1.0 3.1.1 3.1.2 3.2.0 3.2.1 3.2.2 3.3.0 3.3.1 3.3.2 3.3.3 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.1.0 4.1.1 4.2.0 4.2.1 4.2.2,0.0001,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,lit-html,3.3.3,3.2.0 3.2.1 3.3.0 3.3.1 3.3.2 3.3.3,0.0021,correct
+@shoelace-style+shoelace@2.20.1,no-compartments,qr-creator,1.0.0,1.0.0,0.0281,correct
+@snowplow+browser-plugin-focalmeter@4.10.3,no-compartments,@snowplow/browser-plugin-focalmeter,4.10.3,3.16.0 3.17.0 3.18.0 3.19.0 3.20.0 3.21.0 3.22.0 3.22.1 3.23.0 3.23.1 3.24.0 3.24.1 3.24.2 3.24.3 3.24.4 3.24.5 3.24.6 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.1.0 4.10.0 4.10.1 4.10.2 4.10.3 4.2.0 4.3.0 4.3.1 4.4.0 4.5.0 4.6.0 4.6.1 4.6.2 4.6.3 4.6.4 4.6.5 4.6.6 4.6.7 4.6.8 4.6.9 4.7.0 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.9.0,0.0254,correct
+@snowplow+browser-plugin-focalmeter@4.10.3,no-compartments,@snowplow/browser-tracker,4.10.3,3.10.0 3.10.1 3.11.0 3.12.0 3.12.1 3.13.0 3.13.1 3.14.0 3.15.0 3.16.0 3.17.0 3.18.0 3.19.0 3.20.0 3.21.0 3.22.0 3.22.1 3.23.0 3.23.1 3.24.0 3.24.1 3.24.2 3.24.3 3.24.4 3.24.5 3.24.6 3.4.0 3.5.0 3.6.0 3.7.0 3.8.0 3.9.0 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.1.0 4.10.0 4.10.1 4.10.2 4.10.3 4.2.0 4.3.0 4.3.1 4.4.0 4.5.0 4.6.0 4.6.1 4.6.2 4.6.3 4.6.4 4.6.5 4.6.6 4.6.7 4.6.8 4.6.9 4.7.0 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.9.0,0.0763,correct
+@snowplow+browser-plugin-focalmeter@4.10.3,no-compartments,@snowplow/browser-tracker-core,4.10.3,3.4.0 3.5.0 3.6.0 3.7.0 3.8.0 4.10.0 4.10.1 4.10.2 4.10.3 4.7.0 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.9.0,0.1271,correct
+@snowplow+javascript-tracker@4.10.3,no-compartments,@snowplow/javascript-tracker,4.10.3,4.10.0 4.10.1 4.10.2 4.10.3,0.2081,correct
+@splidejs+splide@4.1.4,no-compartments,@splidejs/splide,4.1.4,4.1.1 4.1.2,0.0957,wrong
+@splinetool+runtime@2.0.229,no-compartments,@splinetool/runtime,2.0.229,,,not_indexed_or_not_found
+@statsig+js-client@3.33.8,no-compartments,@statsig/client-core,3.33.8,3.33.3 3.33.4 3.33.5 3.33.7 3.33.8,0.0258,correct
+@statsig+js-client@3.33.8,no-compartments,@statsig/js-client,3.33.8,3.33.3 3.33.4 3.33.5 3.33.7 3.33.8,0.0295,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/auth-js,2.120.0,2.116.0 2.117.0 2.117.1 2.117.2 2.117.3 2.118.0 2.119.0 2.119.1 2.119.2 2.120.0,0.007,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/functions-js,2.120.0,2.74.0 2.75.0 2.75.1,0.0023,wrong
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/phoenix,0.4.5,0.4.5,0.0041,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/postgrest-js,2.120.0,2.112.0 2.112.1 2.112.2 2.112.3 2.112.4 2.113.0 2.114.0 2.115.0 2.116.0 2.117.0 2.117.1 2.117.2 2.117.3 2.118.0 2.119.0 2.119.1 2.119.2 2.120.0,0.004,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/realtime-js,2.120.0,2.113.0 2.114.0 2.115.0 2.116.0 2.117.0 2.117.1 2.117.2 2.117.3 2.118.0 2.119.0 2.119.1 2.119.2 2.120.0,0.004,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/storage-js,2.120.0,2.118.0 2.119.0 2.119.1 2.119.2 2.120.0,0.0024,correct
+@supabase+supabase-js@2.120.0,no-compartments,@supabase/supabase-js,2.120.0,2.119.0 2.119.1 2.119.2 2.120.0,0.0232,correct
+@supabase+supabase-js@2.120.0,no-compartments,iceberg-js,0.8.1,1.0.0,0.0014,wrong
+@supabase+supabase-js@2.120.0,no-compartments,tslib,2.8.1,1.10.0 1.11.0 1.11.1 1.11.2 1.12.0 1.13.0 1.14.0 1.14.1 2.0.0 2.0.1 2.0.2 2.0.3 2.1.0 2.2.0 2.3.0 2.3.1 2.4.0 2.4.1 2.5.0 2.5.1 2.5.2 2.5.3 2.6.0 2.6.1 2.6.2 2.6.3 2.7.0 2.8.0 2.8.1 2.9.1,0.0013,correct
+@tailwindcss+browser@4.3.5,no-compartments,@tailwindcss/browser,4.3.5,4.3.5,0.1274,correct
+@thumbmarkjs+thumbmarkjs@1.13.0,no-compartments,@thumbmarkjs/thumbmarkjs,1.13.0,1.13.0,0.1227,correct
+@trendyol+baklava-icons@1.4.0,no-compartments,@trendyol/baklava-icons,1.4.0,1.0.0 1.1.0 1.2.0 1.3.0 1.4.0,0.0,correct
+@trendyol+baklava@3.6.0,no-compartments,@trendyol/baklava,3.6.0,3.6.0,0.1054,correct
+@trendyol+baklava@3.6.0,no-compartments,@types/react,19.3.3,15.7.10 15.7.11 15.7.12 15.7.13 15.7.14 15.7.15 15.7.16 15.7.17 15.7.18 15.7.19 15.7.20 15.7.21 15.7.22 15.7.23 15.7.24 15.7.25 15.7.26 15.7.27 15.7.28 15.7.29 15.7.30 15.7.31 15.7.32 15.7.33 15.7.34 15.7.35 15.7.36 15.7.37 15.7.38 15.7.8 15.7.9 16.14.29 16.14.30 16.14.31 16.14.32 16.14.33 16.14.34 16.14.35 16.14.36 16.14.37 16.14.38 16.14.39 16.14.40 16.14.41 16.14.42 16.14.43 16.14.44 16.14.45 16.14.46 16.14.47 16.14.48 16.14.49 16.14.50 16.14.51 16.14.52 16.14.53 16.14.54 16.14.55 16.14.56 16.14.57 16.14.58 16.14.59 16.14.60 16.14.61 16.14.62 16.14.63 16.14.64 16.14.65 16.14.66 16.14.67 16.14.68 16.14.69 16.14.70 16.14.71 17.0.48 17.0.49 17.0.50 17.0.51 17.0.52 17.0.53 17.0.54 17.0.55 17.0.56 17.0.57 17.0.58 17.0.59 17.0.60 17.0.61 17.0.62 17.0.63 17.0.64 17.0.65 17.0.66 17.0.67 17.0.68 17.0.69 17.0.70 17.0.71 17.0.72 17.0.73 17.0.74 17.0.75 17.0.76 17.0.77 17.0.78 17.0.79 17.0.80 17.0.81 17.0.82 17.0.83 17.0.84 17.0.85 17.0.86 17.0.87 17.0.88 17.0.89 17.0.90 17.0.91 17.0.92 17.0.93 17.0.94 18.0.10 18.0.11 18.0.12 18.0.13 18.0.14 18.0.15 18.0.16 18.0.17 18.0.18 18.0.19 18.0.2 18.0.20 18.0.21 18.0.22 18.0.23 18.0.24 18.0.25 18.0.26 18.0.27 18.0.28 18.0.29 18.0.3 18.0.30 18.0.31 18.0.32 18.0.33 18.0.34 18.0.35 18.0.36 18.0.37 18.0.38 18.0.4 18.0.5 18.0.6 18.0.7 18.0.8 18.0.9 18.2.0 18.2.1 18.2.10 18.2.11 18.2.12 18.2.13 18.2.14 18.2.15 18.2.16 18.2.17 18.2.18 18.2.19 18.2.2 18.2.20 18.2.21 18.2.22 18.2.23 18.2.24 18.2.25 18.2.26 18.2.27 18.2.28 18.2.29 18.2.3 18.2.30 18.2.31 18.2.32 18.2.33 18.2.34 18.2.35 18.2.36 18.2.37 18.2.38 18.2.39 18.2.4 18.2.40 18.2.41 18.2.42 18.2.43 18.2.44 18.2.45 18.2.46 18.2.47 18.2.48 18.2.49 18.2.5 18.2.50 18.2.51 18.2.52 18.2.53 18.2.54 18.2.55 18.2.56 18.2.57 18.2.58 18.2.59 18.2.6 18.2.60 18.2.61 18.2.62 18.2.63 18.2.64 18.2.65 18.2.66 18.2.67 18.2.68 18.2.69 18.2.7 18.2.70 18.2.71 18.2.72 18.2.73 18.2.74 18.2.75 18.2.76 18.2.77 18.2.78 18.2.79 18.2.8 18.2.9 18.3.0 18.3.1 18.3.10 18.3.11 18.3.12 18.3.13 18.3.14 18.3.15 18.3.16 18.3.17 18.3.18 18.3.19 18.3.2 18.3.20 18.3.21 18.3.22 18.3.23 18.3.24 18.3.25 18.3.26 18.3.27 18.3.28 18.3.29 18.3.3 18.3.30 18.3.31 18.3.32 18.3.4 18.3.5 18.3.6 18.3.7 18.3.8 18.3.9 19.0.0 19.0.1 19.0.10 19.0.11 19.0.12 19.0.13 19.0.14 19.0.2 19.0.3 19.0.4 19.0.5 19.0.6 19.0.7 19.0.8 19.0.9 19.1.0 19.1.1 19.1.10 19.1.11 19.1.12 19.1.13 19.1.14 19.1.15 19.1.16 19.1.17 19.1.2 19.1.3 19.1.4 19.1.5 19.1.6 19.1.7 19.1.8 19.1.9 19.2.0 19.2.1 19.2.10 19.2.11 19.2.12 19.2.13 19.2.14 19.2.15 19.2.16 19.2.17 19.2.18 19.2.2 19.2.3 19.2.4 19.2.5 19.2.6 19.2.7 19.2.8 19.2.9 19.3.0 19.3.1 19.3.2 19.3.3,0.0002,correct
+@videojs+html@10.7.1,no-compartments,@lit/context,1.1.6,1.0.0 1.0.1 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5 1.1.6,0.0001,correct
+@videojs+html@10.7.1,no-compartments,@videojs/core,10.7.1,10.7.0 10.7.1 10.8.0,0.0025,correct
+@videojs+html@10.7.1,no-compartments,@videojs/element,10.7.1,10.0.0 10.0.1 10.1.0 10.2.0 10.3.0 10.4.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0,0.0001,correct
+@videojs+html@10.7.1,no-compartments,@videojs/html,10.7.1,10.0.0 10.0.1 10.1.0 10.2.0 10.3.0 10.4.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0,0.0012,correct
+@videojs+html@10.7.1,no-compartments,@videojs/media,10.7.1,10.0.0 10.0.1 10.1.0 10.2.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0,0.0002,correct
+@videojs+html@10.7.1,no-compartments,@videojs/store,10.7.1,10.0.0 10.0.1 10.1.0 10.2.0 10.3.0 10.4.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0,0.0001,correct
+@videojs+html@10.7.1,no-compartments,@videojs/utils,10.7.1,10.4.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0,0.0002,correct
+@volcengine+tls-js-sdk@0.0.3,no-compartments,@volcengine/tls-js-sdk,0.0.3,0.0.3,0.4711,correct
+@zonos+elements@1.5.5,no-compartments,@zonos/elements,1.5.5,1.3.100 1.3.102 1.3.104 1.3.106 1.3.107 1.3.109 1.3.110 1.3.111 1.3.112 1.3.114 1.3.115 1.3.116 1.3.118 1.3.119 1.3.120 1.3.121 1.3.122 1.3.123 1.3.124 1.3.125 1.3.126 1.3.128 1.3.129 1.3.13 1.3.130 1.3.131 1.3.134 1.3.135 1.3.136 1.3.137 1.3.138 1.3.139 1.3.140 1.3.141 1.3.143 1.3.144 1.3.145 1.3.146 1.3.147 1.3.148 1.3.149 1.3.151 1.3.152 1.3.155 1.3.156 1.3.157 1.3.158 1.3.159 1.3.16 1.3.160 1.3.161 1.3.162 1.3.163 1.3.164 1.3.165 1.3.166 1.3.167 1.3.168 1.3.169 1.3.170 1.3.171 1.3.173 1.3.174 1.3.175 1.3.176 1.3.177 1.3.178 1.3.179 1.3.18 1.3.181 1.3.183 1.3.184 1.3.186 1.3.187 1.3.188 1.3.189 1.3.19 1.3.190 1.3.191 1.3.192 1.3.193 1.3.194 1.3.195 1.3.196 1.3.197 1.3.199 1.3.200 1.3.201 1.3.202 1.3.203 1.3.204 1.3.205 1.3.207 1.3.208 1.3.209 1.3.21 1.3.210 1.3.211 1.3.212 1.3.213 1.3.214 1.3.216 1.3.217 1.3.220 1.3.223 1.3.224 1.3.225 1.3.226 1.3.227 1.3.228 1.3.229 1.3.23 1.3.231 1.3.232 1.3.233 1.3.234 1.3.235 1.3.236 1.3.237 1.3.238 1.3.239 1.3.24 1.3.240 1.3.241 1.3.242 1.3.244 1.3.245 1.3.246 1.3.247 1.3.248 1.3.249 1.3.25 1.3.250 1.3.251 1.3.252 1.3.253 1.3.255 1.3.256 1.3.257 1.3.258 1.3.259 1.3.260 1.3.261 1.3.262 1.3.264 1.3.265 1.3.266 1.3.267 1.3.269 1.3.27 1.3.270 1.3.272 1.3.273 1.3.274 1.3.275 1.3.276 1.3.277 1.3.279 1.3.280 1.3.281 1.3.282 1.3.283 1.3.284 1.3.285 1.3.286 1.3.287 1.3.288 1.3.289 1.3.29 1.3.290 1.3.291 1.3.292 1.3.293 1.3.30 1.3.31 1.3.32 1.3.33 1.3.35 1.3.37 1.3.38 1.3.39 1.3.40 1.3.43 1.3.44 1.3.45 1.3.46 1.3.48 1.3.50 1.3.52 1.3.53 1.3.57 1.3.59 1.3.6 1.3.60 1.3.62 1.3.63 1.3.64 1.3.66 1.3.67 1.3.7 1.3.71 1.3.72 1.3.74 1.3.75 1.3.76 1.3.77 1.3.78 1.3.79 1.3.8 1.3.80 1.3.81 1.3.82 1.3.85 1.3.86 1.3.87 1.3.88 1.3.89 1.3.9 1.3.90 1.3.91 1.3.92 1.3.93 1.3.95 1.4.0 1.4.1 1.4.2 1.5.0 1.5.1 1.5.2 1.5.3 1.5.4 1.5.5,0.0382,correct
+@zonos+elements@1.5.5,no-compartments,graphql,16.15.0,16.0.0 16.0.1 16.1.0 16.10.0 16.11.0 16.12.0 16.13.0 16.13.1 16.13.2 16.14.0 16.14.1 16.14.2 16.15.0 16.2.0 16.3.0 16.4.0 16.5.0 16.6.0 16.7.0 16.7.1 16.8.0 16.8.1 16.8.2 16.9.0,0.0382,correct
+ace-builds@1.45.2,no-compartments,ace-builds,1.45.2,1.45.1 1.45.2,0.5069,correct
+add-to-calendar-button@3.7.0,no-compartments,@lit/reactive-element,2.1.2,2.1.0 2.1.1 2.1.2,0.0007,correct
+add-to-calendar-button@3.7.0,no-compartments,add-to-calendar-button,3.7.0,3.6.1 3.6.2 3.6.3,0.1197,wrong
+add-to-calendar-button@3.7.0,no-compartments,lit-element,4.2.2,0.1.0 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.4.0 0.4.1 0.4.10 0.4.11 0.4.12 0.4.13 0.4.2 0.4.3 0.4.4 0.4.5 0.4.6 0.4.7 0.4.8 0.4.9 0.5.0 1.0.0 2.0.0 2.0.1 2.1.0 2.2.0 2.2.1 2.3.0 2.3.1 2.4.0 2.5.0 2.5.1 3.0.0 3.0.1 3.0.2 3.1.0 3.1.1 3.1.2 3.2.0 3.2.1 3.2.2 3.3.0 3.3.1 3.3.2 3.3.3 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.1.0 4.1.1 4.2.0 4.2.1 4.2.2,0.0001,correct
+add-to-calendar-button@3.7.0,no-compartments,lit-html,3.3.3,3.2.0 3.2.1 3.3.0 3.3.1 3.3.2 3.3.3,0.0029,correct
+add-to-calendar-button@3.7.0,no-compartments,timezones-ical-library,3.2.0,3.0.0,0.0737,true_version_not_indexed
+alertifyjs@1.14.0,no-compartments,alertifyjs,1.14.0,1.14.0,0.2586,correct
+algoliasearch@5.65.1,no-compartments,@algolia/abtesting,1.31.1,1.26.0 1.27.0 1.29.0 1.30.0 1.31.0 1.31.1,0.067,correct
+algoliasearch@5.65.1,no-compartments,@algolia/client-abtesting,5.65.1,5.57.0,0.0357,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-analytics,5.65.1,5.57.0,0.0686,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-common,5.65.1,5.0.0 5.0.2 5.1.0 5.1.1 5.2.1 5.2.2 5.2.3 5.2.4,0.0006,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-insights,5.65.1,5.57.0,0.002,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-personalization,5.65.1,5.57.0,0.002,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-query-suggestions,5.65.1,5.57.0,0.002,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/client-search,5.65.1,5.57.0,0.0381,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/ingestion,1.65.1,1.57.0,0.0686,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/monitoring,1.65.1,1.57.0,0.002,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/recommend,5.65.1,5.57.0,0.0049,wrong
+algoliasearch@5.65.1,no-compartments,@algolia/requester-browser-xhr,5.65.1,4.0.0 4.0.1 4.0.2 4.0.3 4.1.0 4.10.0 4.10.2 4.10.3 4.10.4 4.10.5 4.11.0 4.12.0 4.12.1 4.12.2 4.13.0 4.13.1 4.14.0 4.14.1 4.14.2 4.14.3 4.15.0 4.16.0 4.17.0 4.17.1 4.17.2 4.18.0 4.19.0 4.19.1 4.2.0 4.20.0 4.21.0 4.21.1 4.22.0 4.22.1 4.23.0 4.23.1 4.23.2 4.23.3 4.24.0 4.25.0 4.25.1 4.25.2 4.25.3 4.26.0 4.27.0 4.3.0 4.3.1 4.4.0 4.5.0 4.5.1 4.6.0 4.7.0 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.8.5 4.8.6 4.9.0 4.9.1 4.9.2 4.9.3 5.0.0 5.0.2 5.1.0 5.1.1 5.2.1 5.2.2 5.2.3 5.2.4,0.0002,wrong
+algoliasearch@5.65.1,no-compartments,algoliasearch,5.65.1,5.57.0,0.0761,wrong
+alpinejs@3.17.6,no-compartments,alpinejs,3.17.6,3.17.0 3.17.1 3.17.2 3.17.3 3.17.4 3.17.5 3.17.6,0.0257,correct
+altcha@3.8.0,no-compartments,altcha,3.8.0,3.8.0,0.0635,correct
+aos@2.3.4,no-compartments,aos,2.3.4,2.3.4,0.09,correct
+axios@1.22.0,no-compartments,axios,1.22.0,1.22.0,0.0321,correct
+bitmovin-player-ui@4.24.1,no-compartments,bitmovin-player-ui,4.24.1,4.24.1,0.3401,correct
+bitmovin-player@8.287.0,no-compartments,bitmovin-player,8.287.0,8.287.0,0.5138,correct
+bootstrap-select@1.13.18,no-compartments,@popperjs/core,2.11.8,2.0.0 2.0.1 2.0.2 2.0.3 2.0.4 2.0.5 2.0.6 2.1.0 2.1.1 2.10.0 2.10.1 2.10.2 2.11.0 2.11.1 2.11.2 2.11.3 2.11.4 2.11.5 2.11.6 2.11.7 2.11.8 2.2.0 2.2.1 2.2.2 2.2.3 2.3.0 2.3.1 2.3.2 2.3.3 2.4.0 2.4.1 2.4.2 2.4.3 2.4.4 2.5.0 2.5.1 2.5.2 2.5.3 2.5.4 2.6.0 2.7.0 2.7.1 2.7.2 2.8.0 2.8.1 2.8.2 2.8.3 2.8.4 2.8.5 2.8.6 2.9.0 2.9.1 2.9.2 2.9.3,0.0002,correct
+bootstrap-select@1.13.18,no-compartments,bootstrap,5.3.9,4.6.0,0.0113,wrong
+bootstrap-select@1.13.18,no-compartments,bootstrap-select,1.13.18,1.13.18,0.1357,correct
+bootstrap-select@1.13.18,no-compartments,jquery,3.8.0,3.8.0,0.2448,correct
+bootstrap@5.3.9,no-compartments,@popperjs/core,2.11.8,2.11.7 2.11.8,0.035,correct
+bootstrap@5.3.9,no-compartments,bootstrap,5.3.9,5.3.0 5.3.1 5.3.2 5.3.3 5.3.4 5.3.5 5.3.6,0.0199,wrong
+canvas-confetti@1.9.4,no-compartments,canvas-confetti,1.9.4,1.9.3 1.9.4,0.1836,correct
+chart.js@4.6.2,no-compartments,@kurkle/color,0.6.6,0.2.0 0.2.1,0.0003,wrong
+chart.js@4.6.2,no-compartments,chart.js,4.6.2,4.6.2,0.0684,correct
+chartist@2.4.0,no-compartments,chartist,2.4.0,2.3.0 2.4.0,0.0434,correct
+chartjs-plugin-datalabels@2.2.0,no-compartments,@kurkle/color,0.6.6,0.2.0 0.2.1,0.0006,wrong
+chartjs-plugin-datalabels@2.2.0,no-compartments,chart.js,4.6.3,4.6.3,0.0835,correct
+chartjs-plugin-datalabels@2.2.0,no-compartments,chartjs-plugin-datalabels,2.2.0,0.5.0 0.6.0,0.0239,wrong
+choices.js@11.2.4,no-compartments,choices.js,11.2.4,11.2.4,0.345,correct
+clipboard@2.0.11,no-compartments,clipboard,2.0.11,2.0.11,0.1695,correct
+cookieconsent@3.1.1,no-compartments,cookieconsent,3.1.1,3.1.1,0.54,correct
+country-flag-emoji-json@3.0.0,no-compartments,country-flag-emoji-json,3.0.0,,,not_indexed_or_not_found
+crypto-js@4.2.0,no-compartments,crypto-js,4.2.0,4.2.0,0.412,correct
+daterangepicker@4.0.2,no-compartments,daterangepicker,4.0.2,4.0.1 4.0.2,0.4042,correct
+dayjs@1.11.23,no-compartments,dayjs,1.11.23,1.11.10 1.11.11 1.11.12 1.11.13 1.11.14 1.11.15 1.11.16 1.11.17 1.11.18 1.11.19 1.11.20 1.11.21 1.11.22 1.11.23,0.3844,correct
+disable-devtool@0.3.9,no-compartments,disable-devtool,0.3.9,0.3.9,0.369,correct
+dompurify@3.5.1,no-compartments,dompurify,3.5.1,3.5.1,0.2234,correct
+driver.js@1.14.0,no-compartments,driver.js,1.14.0,1.14.0,0.025,correct
+echarts@6.1.0,no-compartments,echarts,6.1.0,6.1.0,0.3995,correct
+echarts@6.1.0,no-compartments,tslib,2.3.0,2.5.0 2.5.1 2.5.2 2.5.3 2.6.0 2.6.1 2.6.2 2.6.3 2.7.0 2.8.0 2.8.1 2.9.1,0.0001,wrong
+echarts@6.1.0,no-compartments,zrender,6.1.0,5.4.4,0.0711,wrong
+emoji-datasource-apple@16.0.0,no-compartments,emoji-datasource-apple,16.0.0,,,not_indexed_or_not_found
+emoji-picker-element@1.30.0,no-compartments,emoji-picker-element,1.30.0,1.21.0 1.21.1 1.21.2 1.21.3 1.22.0 1.22.1 1.22.2 1.22.3 1.22.4 1.30.0,0.0174,correct
+entreprise7pro-bootstrap@3.4.10,no-compartments,entreprise7pro-bootstrap,3.4.10,3.4.4,0.4708,wrong
+es6-promise@4.2.8,no-compartments,es6-promise,4.2.8,4.2.7 4.2.8,0.1346,correct
+flatpickr@4.6.13,no-compartments,flatpickr,4.6.13,4.6.10,0.303,wrong
+froala-editor@5.6.0,no-compartments,froala-editor,5.6.0,5.6.0,0.5982,correct
+fullcalendar@7.1.5,no-compartments,@full-ui/headless-calendar,7.1.5,7.0.0 7.0.1 7.0.2 7.1.0 7.1.1 7.1.2 7.1.3 7.1.4 7.1.5,0.0002,correct
+fullcalendar@7.1.5,no-compartments,fullcalendar,7.1.5,7.1.5,0.1173,correct
+fullcalendar@7.1.5,no-compartments,preact,10.29.8,10.29.8,0.0583,correct
+fullcalendar@7.1.5,no-compartments,temporal-polyfill,1.0.9,0.0.1 0.0.2 0.0.3 0.0.4 0.0.5 0.2.1 0.2.2 0.2.3 0.3.0 0.3.1 0.3.2,0.0004,wrong
+fullcalendar@7.1.5,no-compartments,temporal-utils,1.0.5,1.0.1 1.0.2 1.0.3 1.0.4 1.0.5,0.0002,correct
+glightbox@3.3.1,no-compartments,glightbox,3.3.1,3.3.1,0.4419,correct
+gsap@3.15.1,no-compartments,gsap,3.15.1,3.13.0,0.3313,wrong
+hls.js@1.7.4,no-compartments,hls.js,1.7.4,1.7.4,0.0638,correct
+instantsearch.js@4.123.1,no-compartments,@algolia/events,4.0.1,4.0.0 4.0.1,0.0048,correct
+instantsearch.js@4.123.1,no-compartments,@swc/helpers,0.5.18,0.4.15 0.4.16 0.4.17 0.4.36 0.4.37 0.5.0 0.5.1 0.5.10 0.5.11 0.5.18 0.5.19 0.5.2 0.5.20 0.5.21 0.5.22 0.5.23 0.5.24 0.5.3 0.5.5 0.5.6 0.5.7 0.5.8 0.5.9,0.0011,correct
+instantsearch.js@4.123.1,no-compartments,algoliasearch,5.67.0,5.54.0 5.54.1 5.55.0 5.55.1 5.55.2 5.56.0 5.57.0 5.59.0 5.60.0 5.61.0 5.63.0 5.64.0 5.65.0 5.65.1,0.0052,true_version_not_indexed
+instantsearch.js@4.123.1,no-compartments,algoliasearch-helper,3.30.3,3.30.2 3.30.3,0.0806,correct
+instantsearch.js@4.123.1,no-compartments,call-bind-apply-helpers,1.0.2,1.0.0 1.0.1 1.0.2,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,call-bound,1.0.4,1.0.1 1.0.2 1.0.3 1.0.4,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,dunder-proto,1.0.1,1.0.0 1.0.1,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,es-define-property,1.0.1,1.0.0 1.0.1,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,es-errors,1.3.0,1.0.0 1.1.0 1.2.0 1.2.1 1.3.0,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,es-object-atoms,1.1.2,1.0.0 1.0.1 1.1.0 1.1.1 1.1.2,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,function-bind,1.1.2,1.1.2,0.0016,correct
+instantsearch.js@4.123.1,no-compartments,get-intrinsic,1.3.0,1.2.5 1.2.6 1.2.7 1.3.0,0.0144,correct
+instantsearch.js@4.123.1,no-compartments,get-proto,1.0.1,1.0.0 1.0.1,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,gopd,1.2.0,1.0.1 1.1.0 1.2.0,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,has-symbols,1.1.0,1.0.0 1.0.1 1.0.2 1.0.3 1.1.0,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,hasown,2.0.4,1.0.1 2.0.0 2.0.1 2.0.2 2.0.3 2.0.4,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,instantsearch.js,4.123.1,4.123.0 4.123.1,0.12,correct
+instantsearch.js@4.123.1,no-compartments,math-intrinsics,1.1.0,1.0.0 1.1.0,0.0002,correct
+instantsearch.js@4.123.1,no-compartments,object-inspect,1.14.0,1.14.0,0.0099,correct
+instantsearch.js@4.123.1,no-compartments,qs,6.17.2,6.17.1,0.0149,true_version_not_indexed
+instantsearch.js@4.123.1,no-compartments,side-channel,1.1.1,1.0.1 1.0.2 1.0.6,0.0004,wrong
+instantsearch.js@4.123.1,no-compartments,side-channel-list,1.0.1,1.0.1,0.002,correct
+instantsearch.js@4.123.1,no-compartments,side-channel-map,1.0.1,1.0.0 1.0.1,0.0018,correct
+instantsearch.js@4.123.1,no-compartments,side-channel-weakmap,1.0.2,1.0.0 1.0.1 1.0.2,0.0011,correct
+intersection-observer@0.12.2,no-compartments,intersection-observer,0.12.2,0.12.0 0.12.1 0.12.2,0.3277,correct
+intl-tel-input@29.5.12,no-compartments,intl-tel-input,29.5.12,29.4.0 29.4.1 29.5.0 29.5.1 29.5.10 29.5.11 29.5.12 29.5.13 29.5.2 29.5.3 29.5.4 29.5.5 29.5.6 29.5.7 29.5.8 29.5.9,0.1235,correct
+ionicons@8.1.1,no-compartments,ionicons,8.1.1,4.0.0 4.1.0 4.1.1 4.1.2 4.2.0 4.2.1 4.2.2 4.2.3 4.2.4 4.2.5 4.2.6 4.3.0 4.4.0 4.4.1 4.4.2 4.4.3 4.4.4 4.4.5 4.4.6 4.4.7 4.4.8 4.5.0 4.5.1 4.5.2 4.5.3 4.5.4 4.5.5 4.5.6 4.5.7 4.5.8 4.6.0 4.6.1 4.6.2 4.6.3 5.0.0 5.0.1 5.1.0 5.1.1 5.1.2 5.2.0 5.2.1 5.2.2 5.2.3 5.3.0 5.4.0 5.5.2 5.5.3 5.5.4 6.0.0 6.0.1 6.0.2 6.0.3 6.0.4 6.1.0 6.1.1 6.1.2 6.1.3 7.0.0 7.1.0 7.1.1 7.1.2 7.2.0 7.2.1 7.2.2 7.2.3 7.3.0 7.3.1 7.4.0 8.0.0 8.0.1 8.0.10 8.0.11 8.0.12 8.0.13 8.0.2 8.0.3 8.0.4 8.0.5 8.0.6 8.0.7 8.0.8 8.0.9 8.1.0 8.1.1,0.0034,correct
+jquery-ui@1.14.2,no-compartments,jquery-ui,1.14.2,1.14.1 1.14.2,0.3415,correct
+jquery-validation@1.22.1,no-compartments,jquery,4.1.0,4.1.0,0.256,correct
+jquery-validation@1.22.1,no-compartments,jquery-validation,1.22.1,1.22.1,0.0933,correct
+jquery@4.1.0,no-compartments,jquery,4.1.0,4.1.0,0.3239,correct
+js-cookie@3.0.8,no-compartments,js-cookie,3.0.8,3.0.6 3.0.7 3.0.8,0.1228,correct
+js-md5@0.11.0,no-compartments,js-md5,0.11.0,0.11.0,0.5987,correct
+katex@0.19.1,no-compartments,katex,0.19.1,0.19.1,0.2561,correct
+ky@2.2.0,no-compartments,ky,2.2.0,0.1.0 0.10.0 0.11.0 0.11.1 0.11.2 0.12.0 0.13.0 0.14.0 0.15.0 0.16.0 0.16.1 0.16.2 0.17.0 0.18.0 0.19.0 0.19.1 0.2.0 0.20.0 0.21.0 0.22.0 0.23.0 0.24.0 0.25.0 0.25.1 0.26.0 0.27.0 0.28.0 0.28.1 0.28.2 0.28.3 0.28.4 0.28.5 0.28.6 0.28.7 0.29.0 0.3.0 0.30.0 0.31.0 0.31.1 0.31.2 0.31.3 0.31.4 0.32.0 0.32.1 0.32.2 0.33.0 0.33.1 0.33.2 0.33.3 0.4.0 0.4.1 0.5.0 0.5.1 0.5.2 0.6.0 0.7.0 0.7.1 0.8.0 0.9.0 0.9.1 1.0.0 1.0.1 1.1.0 1.1.1 1.1.2 1.1.3 1.10.0 1.11.0 1.12.0 1.13.0 1.14.0 1.14.1 1.14.2 1.14.3 1.2.0 1.2.1 1.2.2 1.2.3 1.2.4 1.3.0 1.4.0 1.5.0 1.6.0 1.7.0 1.7.1 1.7.2 1.7.3 1.7.4 1.7.5 1.8.0 1.8.1 1.8.2 1.9.0 1.9.1 2.0.0 2.0.1 2.0.2 2.1.0 2.2.0,0.0009,correct
+leaflet@1.9.4,no-compartments,leaflet,1.9.4,1.9.0 1.9.1,0.5265,wrong
+lightgallery@3.0.0,no-compartments,lightgallery,3.0.0,3.0.0,0.0378,correct
+lit-html@3.3.3,no-compartments,lit-html,3.3.3,3.2.0 3.2.1 3.3.0 3.3.1 3.3.2 3.3.3,0.0616,correct
+lit@3.3.3,no-compartments,@lit/reactive-element,2.1.2,2.1.0 2.1.1 2.1.2,0.0036,correct
+lit@3.3.3,no-compartments,lit,3.3.3,,,not_indexed_or_not_found
+lit@3.3.3,no-compartments,lit-element,4.2.2,0.1.0 0.2.0 0.2.1 0.2.2 0.2.3 0.2.4 0.2.5 0.4.0 0.4.1 0.4.10 0.4.11 0.4.12 0.4.13 0.4.2 0.4.3 0.4.4 0.4.5 0.4.6 0.4.7 0.4.8 0.4.9 0.5.0 1.0.0 2.0.0 2.0.1 2.1.0 2.2.0 2.2.1 2.3.0 2.3.1 2.4.0 2.5.0 2.5.1 3.0.0 3.0.1 3.0.2 3.1.0 3.1.1 3.1.2 3.2.0 3.2.1 3.2.2 3.3.0 3.3.1 3.3.2 3.3.3 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.1.0 4.1.1 4.2.0 4.2.1 4.2.2,0.0018,correct
+lit@3.3.3,no-compartments,lit-html,3.3.3,3.2.0 3.2.1 3.3.0 3.3.1 3.3.2 3.3.3,0.0307,correct
+livcounter@1.0.0,no-compartments,livcounter,1.0.0,1.0.0,0.0323,correct
+lodash-es@4.18.1,no-compartments,lodash-es,4.18.1,4.17.10 4.17.11 4.17.12 4.17.13 4.17.14 4.17.15 4.17.20 4.17.21 4.17.22 4.17.23 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9 4.18.0 4.18.1,0.0241,correct
+lodash@4.18.1,no-compartments,lodash,4.18.1,4.18.0 4.18.1,0.2514,correct
+lottie-web@5.13.0,no-compartments,lottie-web,5.13.0,5.13.0,0.3999,correct
+lozad@1.16.0,no-compartments,lozad,1.16.0,1.16.0,0.371,correct
+lucide-static@1.86.0,no-compartments,lucide-static,1.86.0,0.0.1 0.100.0 0.101.0 0.102.0 0.103.0 0.104.0 0.105.0 0.106.0 0.107.0 0.108.0 0.109.0 0.110.0 0.111.0 0.112.0 0.113.0 0.114.0 0.115.0 0.116.0 0.117.0 0.118.0 0.119.0 0.120.0 0.121.0 0.122.0 0.123.0 0.124.0 0.125.0 0.126.0 0.127.0 0.128.0 0.129.0 0.130.0 0.130.1 0.131.0 0.132.0 0.133.0 0.134.0 0.135.0 0.136.0 0.137.0 0.138.0 0.139.0 0.140.0 0.141.0 0.142.0 0.143.0 0.144.0 0.145.0 0.146.0 0.147.0 0.148.0 0.149.0 0.150.0 0.151.0 0.152.0 0.153.0 0.154.0 0.155.0 0.156.0 0.157.0 0.158.0 0.159.0 0.16.23 0.16.24 0.16.25 0.16.26 0.16.27 0.16.28 0.16.29 0.160.0 0.161.0 0.162.0 0.163.0 0.164.0 0.165.0 0.166.0 0.167.0 0.168.0 0.169.0 0.17.0 0.17.1 0.17.10 0.17.11 0.17.12 0.17.13 0.17.14 0.17.15 0.17.16 0.17.17 0.17.2 0.17.3 0.17.4 0.17.5 0.17.6 0.17.7 0.17.8 0.17.9 0.170.0 0.171.0 0.172.0 0.173.0 0.174.0 0.175.0 0.176.0 0.177.0 0.178.0 0.179.0 0.18.0 0.180.0 0.181.0 0.182.0 0.183.0 0.184.0 0.185.0 0.186.0 0.187.0 0.188.0 0.189.0 0.19.0 0.190.0 0.191.0 0.192.0 0.193.0 0.194.0 0.195.0 0.196.0 0.197.0 0.198.0 0.199.0 0.20.0 0.200.0 0.201.0 0.202.0 0.203.0 0.204.0 0.205.0 0.206.0 0.207.0 0.208.0 0.209.0 0.21.0 0.210.0 0.211.0 0.212.0 0.213.0 0.214.0 0.215.0 0.216.0 0.217.0 0.218.0 0.219.0 0.22.0 0.220.0 0.221.0 0.222.0 0.223.0 0.224.0 0.225.0 0.226.0 0.227.0 0.228.0 0.229.0 0.230.0 0.231.0 0.232.0 0.233.0 0.234.0 0.235.0 0.236.0 0.239.0 0.240.0 0.241.0 0.242.0 0.243.0 0.244.0 0.245.0 0.246.0 0.247.0 0.248.0 0.249.0 0.250.0 0.251.0 0.252.0 0.253.0 0.254.0 0.255.0 0.256.0 0.257.0 0.258.0 0.259.0 0.26.0 0.260.0 0.261.0 0.262.0 0.263.0 0.264.0 0.265.0 0.266.0 0.267.0 0.268.0 0.269.0 0.27.0 0.270.0 0.271.0 0.272.0 0.273.0 0.274.0 0.275.0 0.276.0 0.277.0 0.278.0 0.279.0 0.28.0 0.280.0 0.281.0 0.282.0 0.283.0 0.284.0 0.285.0 0.286.0 0.287.0 0.288.0 0.289.0 0.29.0 0.290.0 0.291.0 0.292.0 0.293.0 0.294.0 0.295.0 0.296.0 0.297.0 0.298.0 0.299.0 0.30.0 0.300.0 0.301.0 0.302.0 0.303.0 0.304.0 0.305.0 0.306.0 0.307.0 0.308.0 0.309.0 0.31.0 0.310.0 0.311.0 0.312.0 0.313.0 0.314.0 0.315.0 0.316.0 0.317.0 0.318.0 0.319.0 0.32.0 0.320.0 0.321.0 0.322.0 0.323.0 0.324.0 0.325.0 0.326.0 0.327.0 0.328.0 0.329.0 0.33.0 0.330.0 0.331.0 0.332.0 0.333.0 0.334.0 0.335.0 0.336.0 0.337.0 0.338.0 0.339.0 0.34.0 0.340.0 0.341.0 0.342.0 0.343.0 0.344.0 0.345.0 0.346.0 0.347.0 0.348.0 0.349.0 0.35.0 0.350.0 0.351.0 0.352.0 0.353.0 0.354.0 0.355.0 0.356.0 0.357.0 0.358.0 0.359.0 0.36.0 0.360.0 0.361.0 0.362.0 0.363.0 0.364.0 0.365.0 0.366.0 0.367.0 0.368.0 0.369.0 0.37.0 0.370.0 0.371.0 0.372.0 0.373.0 0.374.0 0.375.0 0.376.0 0.377.0 0.378.0 0.379.0 0.38.0 0.380.0 0.381.0 0.382.0 0.383.0 0.384.0 0.385.0 0.386.0 0.387.0 0.39.0 0.390.0 0.391.0 0.394.0 0.395.0 0.396.0 0.397.0 0.398.0 0.399.0 0.40.0 0.400.0 0.401.0 0.402.0 0.403.0 0.404.0 0.405.0 0.406.0 0.407.0 0.408.0 0.409.0 0.41.0 0.410.0 0.411.0 0.412.0 0.413.0 0.414.0 0.415.0 0.416.0 0.417.0 0.418.0 0.419.0 0.42.0 0.420.0 0.421.0 0.422.0 0.423.0 0.424.0 0.425.0 0.426.0 0.427.0 0.428.0 0.429.0 0.43.0 0.432.0 0.433.0 0.434.0 0.435.0 0.436.0 0.437.0 0.438.0 0.439.0 0.44.0 0.440.0 0.441.0 0.442.0 0.443.0 0.444.0 0.445.0 0.446.0 0.447.0 0.448.0 0.449.0 0.45.0 0.451.0 0.452.0 0.453.0 0.454.0 0.455.0 0.456.0 0.457.0 0.458.0 0.459.0 0.46.0 0.460.0 0.461.0 0.462.0 0.463.0 0.464.0 0.465.0 0.466.0 0.467.0 0.468.0 0.469.0 0.47.0 0.470.0 0.471.0 0.472.0 0.473.0 0.477.0 0.478.0 0.479.0 0.48.0 0.480.0 0.481.0 0.482.0 0.483.0 0.484.0 0.485.0 0.486.0 0.487.0 0.488.0 0.489.0 0.49.0 0.490.0 0.491.0 0.492.0 0.493.0 0.494.0 0.495.0 0.496.0 0.497.0 0.498.0 0.499.0 0.50.0 0.500.0 0.501.0 0.502.0 0.503.0 0.504.0 0.505.0 0.506.0 0.507.0 0.508.0 0.509.0 0.510.0 0.511.0 0.512.0 0.513.0 0.514.0 0.515.0 0.516.0 0.517.0 0.518.0 0.519.0 0.52.0 0.520.0 0.521.0 0.522.0 0.523.0 0.524.0 0.525.0 0.526.0 0.527.0 0.528.0 0.529.0 0.53.0 0.530.0 0.531.0 0.532.0 0.533.0 0.534.0 0.535.0 0.536.0 0.537.0 0.538.0 0.539.0 0.54.0 0.540.0 0.541.0 0.542.0 0.543.0 0.544.0 0.545.0 0.546.0 0.547.0 0.548.0 0.549.0 0.55.0 0.550.0 0.551.0 0.552.0 0.553.0 0.554.0 0.555.0 0.556.0 0.557.0 0.558.0 0.559.0 0.56.0 0.560.0 0.561.0 0.562.0 0.563.0 0.564.0 0.565.0 0.566.0 0.567.0 0.568.0 0.569.0 0.57.0 0.570.0 0.571.0 0.572.0 0.573.0 0.574.0 0.575.0 0.576.0 0.577.0 0.58.0 0.59.0 0.60.0 0.61.0 0.62.0 0.63.0 0.64.0 0.65.0 0.66.0 0.67.0 0.68.0 0.69.0 0.70.0 0.71.0 0.72.0 0.73.0 0.74.0 0.75.0 0.76.0 0.77.0 0.78.0 0.79.0 0.80.0 0.81.0 0.82.0 0.83.0 0.84.0 0.87.0 0.88.0 0.89.0 0.90.0 0.91.0 0.92.0 0.93.0 0.94.0 0.95.0 0.96.0 0.97.0 0.98.0 0.99.0 1.0.0 1.0.1 1.1.0 1.10.0 1.11.0 1.12.0 1.13.0 1.14.0 1.15.0 1.16.0 1.17.0 1.18.0 1.19.0 1.2.0 1.20.0 1.21.0 1.22.0 1.23.0 1.24.0 1.25.0 1.26.0 1.27.0 1.28.0 1.29.0 1.3.0 1.30.0 1.31.0 1.32.0 1.33.0 1.34.0 1.35.0 1.36.0 1.37.0 1.38.0 1.39.0 1.4.0 1.40.0 1.41.0 1.42.0 1.43.0 1.44.0 1.45.0 1.46.0 1.47.0 1.48.0 1.49.0 1.5.0 1.50.0 1.51.0 1.52.0 1.53.0 1.54.0 1.55.0 1.56.0 1.57.0 1.58.0 1.59.0 1.6.0 1.60.0 1.61.0 1.62.0 1.63.0 1.64.0 1.65.0 1.66.0 1.67.0 1.68.0 1.69.0 1.7.0 1.70.0 1.71.0 1.72.0 1.73.0 1.74.0 1.75.0 1.76.0 1.77.0 1.78.0 1.79.0 1.8.0 1.80.0 1.81.0 1.82.0 1.83.0 1.84.0 1.85.0 1.86.0 1.87.0 1.88.0 1.9.0,0.0004,correct
+marked@18.4.0,no-compartments,marked,18.4.0,18.3.0,0.0706,wrong
+masonry-layout@4.2.2,no-compartments,desandro-matches-selector,2.0.2,1.0.2 1.0.3 2.0.0 2.0.1 2.0.2,0.0013,correct
+masonry-layout@4.2.2,no-compartments,ev-emitter,1.1.1,0.1.0 1.0.0 1.0.1 1.0.2 1.0.3 1.1.0 1.1.1 2.0.0 2.1.0 2.1.1 2.1.2,0.0013,correct
+masonry-layout@4.2.2,no-compartments,fizzy-ui-utils,2.0.7,2.0.7,0.0204,correct
+masonry-layout@4.2.2,no-compartments,get-size,2.0.3,2.0.1 2.0.2 2.0.3,0.0165,correct
+masonry-layout@4.2.2,no-compartments,masonry-layout,4.2.2,4.2.0 4.2.1 4.2.2,0.0547,correct
+masonry-layout@4.2.2,no-compartments,outlayer,2.1.1,2.1.1,0.1921,correct
+media-chrome@4.19.5,no-compartments,media-chrome,4.19.5,3.1.1 3.2.0,0.0253,wrong
+media-chrome@4.19.5,no-compartments,react,19.3.1,0.13.1 0.13.2 0.13.3,0.0041,wrong
+mermaid@12.4.1,no-compartments,@braintree/sanitize-url,7.1.2,7.1.0 7.1.1,0.0,wrong
+mermaid@12.4.1,no-compartments,@chevrotain/cst-dts-gen,13.2.0,10.2.0,0.0001,wrong
+mermaid@12.4.1,no-compartments,@chevrotain/gast,13.2.0,10.2.0,0.0001,wrong
+mermaid@12.4.1,no-compartments,@chevrotain/regexp-to-ast,13.2.0,11.0.0 11.0.1 11.0.2 11.0.3 11.1.0 11.1.1 11.1.2 11.2.0 12.0.0 13.0.0 13.1.0 13.2.0,0.0,correct
+mermaid@12.4.1,no-compartments,@chevrotain/utils,13.2.0,9.0.2 9.1.0,0.0004,wrong
+mermaid@12.4.1,no-compartments,@iconify/utils,3.1.8,3.0.0 3.0.1 3.0.2 3.1.0 3.1.1,0.0,wrong
+mermaid@12.4.1,no-compartments,@mermaid-js/parser,2.0.1,1.2.0 1.2.1 2.0.0,0.0111,wrong
+mermaid@12.4.1,no-compartments,@upsetjs/venn.js,2.0.0,1.4.1,0.0008,wrong
+mermaid@12.4.1,no-compartments,chevrotain,13.2.0,4.7.0 4.8.0 4.8.1 5.0.0,0.0023,wrong
+mermaid@12.4.1,no-compartments,cose-base,1.0.3,2.1.0,0.0062,wrong
+mermaid@12.4.1,no-compartments,cose-base,2.2.0,2.1.0,0.0062,wrong
+mermaid@12.4.1,no-compartments,cytoscape,3.35.1,3.35.0,0.0259,true_version_not_indexed
+mermaid@12.4.1,no-compartments,cytoscape-cose-bilkent,4.1.0,3.0.3 3.0.4,0.0105,wrong
+mermaid@12.4.1,no-compartments,cytoscape-fcose,2.2.0,1.2.3,0.0019,wrong
+mermaid@12.4.1,no-compartments,d3,7.9.2,5.16.0,0.0088,wrong
+mermaid@12.4.1,no-compartments,d3-array,2.12.1,3.2.3 3.2.4,0.0001,wrong
+mermaid@12.4.1,no-compartments,d3-array,3.2.5,3.2.3 3.2.4,0.0001,wrong
+mermaid@12.4.1,no-compartments,d3-axis,3.0.1,2.1.0 3.0.0,0.0005,wrong
+mermaid@12.4.1,no-compartments,d3-brush,3.0.1,1.1.1 1.1.2,0.0002,wrong
+mermaid@12.4.1,no-compartments,d3-chord,3.0.2,2.0.0 3.0.0 3.0.1,0.0002,wrong
+mermaid@12.4.1,no-compartments,d3-color,3.1.1,3.1.1,0.0007,correct
+mermaid@12.4.1,no-compartments,d3-contour,4.0.3,4.0.1 4.0.2 4.0.3,0.0006,correct
+mermaid@12.4.1,no-compartments,d3-delaunay,6.0.6,6.0.5 6.0.6,0.0009,correct
+mermaid@12.4.1,no-compartments,d3-dispatch,3.0.2,0.4.4 0.5.0 1.0.0 1.0.1 1.0.2 1.0.3,0.0001,wrong
+mermaid@12.4.1,no-compartments,d3-drag,3.0.1,0.1.2 0.1.3 0.1.4 0.1.5 0.2.0 0.2.1 0.2.2 0.3.0 0.3.1 1.0.0 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0 1.1.1 1.2.0 1.2.1 1.2.2 1.2.3,0.0,wrong
+mermaid@12.4.1,no-compartments,d3-dsv,3.0.2,1.1.1 3.0.2,0.0002,correct
+mermaid@12.4.1,no-compartments,d3-ease,3.0.2,0.0.1 0.0.2 0.1.0 0.1.1 0.1.2,0.0001,wrong
+mermaid@12.4.1,no-compartments,d3-fetch,3.0.2,3.0.2,0.0001,correct
+mermaid@12.4.1,no-compartments,d3-force,3.0.1,0.5.0,0.0001,wrong
+mermaid@12.4.1,no-compartments,d3-format,3.1.3,0.4.0 0.4.1 0.4.2 0.5.0 0.5.1,0.0004,wrong
+mermaid@12.4.1,no-compartments,d3-geo,3.1.2,1.11.4 1.11.5 1.11.6 1.12.1,0.0026,wrong
+mermaid@12.4.1,no-compartments,d3-hierarchy,3.1.3,0.2.1 0.2.4 1.1.2 1.1.3 1.1.4,0.0018,wrong
+mermaid@12.4.1,no-compartments,d3-interpolate,3.0.2,0.1.2,0.0005,wrong
+mermaid@12.4.1,no-compartments,d3-path,1.0.9,1.0.4 1.0.5 1.0.6 1.0.7,0.0003,wrong
+mermaid@12.4.1,no-compartments,d3-path,3.1.1,1.0.4 1.0.5 1.0.6 1.0.7,0.0003,wrong
+mermaid@12.4.1,no-compartments,d3-polygon,3.0.2,1.0.4 1.0.5 1.0.6,0.0,wrong
+mermaid@12.4.1,no-compartments,d3-quadtree,3.0.2,3.0.2,0.0004,correct
+mermaid@12.4.1,no-compartments,d3-random,3.0.2,2.1.0 2.2.0 2.2.1 2.2.2 3.0.0 3.0.1 3.0.2,0.0001,correct
+mermaid@12.4.1,no-compartments,d3-sankey,0.12.3,0.1.0 0.12.2 0.12.3 0.3.0 0.3.1 0.3.2 0.3.3 0.3.4 0.4.0 0.4.1 0.4.2,0.0001,correct
+mermaid@12.4.1,no-compartments,d3-scale,4.0.3,0.1.2,0.001,wrong
+mermaid@12.4.1,no-compartments,d3-scale-chromatic,3.1.1,0.1.0,0.0005,wrong
+mermaid@12.4.1,no-compartments,d3-selection,3.0.1,2.0.0,0.0002,wrong
+mermaid@12.4.1,no-compartments,d3-shape,1.3.7,0.0.1,0.0017,wrong
+mermaid@12.4.1,no-compartments,d3-shape,3.2.1,0.0.1,0.0017,wrong
+mermaid@12.4.1,no-compartments,d3-time,3.1.1,0.0.0,0.0005,wrong
+mermaid@12.4.1,no-compartments,d3-time-format,4.1.1,2.2.0 2.2.1 2.2.2 2.2.3 2.3.0 4.0.0 4.1.0 4.1.1,0.0009,correct
+mermaid@12.4.1,no-compartments,d3-timer,3.0.2,3.0.2,0.0001,correct
+mermaid@12.4.1,no-compartments,d3-transition,3.0.2,0.0.4,0.0002,wrong
+mermaid@12.4.1,no-compartments,d3-zoom,3.0.1,1.7.4 1.8.0 1.8.1 1.8.2 1.8.3,0.0002,wrong
+mermaid@12.4.1,no-compartments,dagre-d3-es,7.0.14,5.0.0 5.0.1 5.0.2 7.0.0 7.0.1 7.0.2,0.0001,wrong
+mermaid@12.4.1,no-compartments,dayjs,1.11.23,1.5.1,0.0009,wrong
+mermaid@12.4.1,no-compartments,dompurify,3.5.1,0.6.7,0.0028,wrong
+mermaid@12.4.1,no-compartments,elkjs,0.12.2,0.12.2,0.0997,correct
+mermaid@12.4.1,no-compartments,es-toolkit,1.54.0,1.10.0,0.0032,true_version_not_indexed
+mermaid@12.4.1,no-compartments,katex,0.18.10,0.18.11 0.19.0,0.0098,wrong
+mermaid@12.4.1,no-compartments,khroma,2.1.0,1.0.0,0.0016,wrong
+mermaid@12.4.1,no-compartments,layout-base,1.0.2,2.0.1,0.0096,wrong
+mermaid@12.4.1,no-compartments,layout-base,2.0.1,2.0.1,0.0096,correct
+mermaid@12.4.1,no-compartments,lodash-es,4.18.1,4.17.10 4.17.11 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9,0.0019,wrong
+mermaid@12.4.1,no-compartments,marked,16.4.2,17.0.5 17.0.6,0.0005,wrong
+mermaid@12.4.1,no-compartments,mermaid,12.4.1,9.1.2,0.0398,wrong
+mermaid@12.4.1,no-compartments,roughjs,4.6.6,4.6.5 4.6.6,0.0009,correct
+mermaid@12.4.1,no-compartments,stylis,4.4.0,3.4.1 3.4.2 3.4.3 3.4.4 3.4.5,0.0016,wrong
+mermaid@12.4.1,no-compartments,ts-dedent,2.3.0,2.3.0,0.0,correct
+meta-capi-param-builder-clientjs@1.3.3,no-compartments,meta-capi-param-builder-clientjs,1.3.3,1.3.2 1.3.3,0.3221,correct
+moment@2.31.0,no-compartments,moment,2.31.0,2.31.0,0.2011,correct
+onnxruntime-web@1.31.1,no-compartments,onnxruntime-web,1.31.1,1.31.1,0.039,correct
+opencc-js@1.4.2,no-compartments,opencc-js,1.4.2,1.3.2 1.4.0 1.4.1 1.4.2,0.0945,correct
+p2p-media-loader-core@4.0.0,no-compartments,debug,4.4.3,3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 4.0.0 4.0.1 4.1.0 4.1.1,0.0037,wrong
+p2p-media-loader-core@4.0.0,no-compartments,ms,2.1.3,2.1.0 2.1.1 2.1.2 2.1.3,0.0018,correct
+p2p-media-loader-core@4.0.0,no-compartments,p2p-media-loader-core,4.0.0,0.3.0 0.4.0 0.5.0 0.6.0 0.6.1,0.0134,wrong
+p2p-media-loader-hlsjs@4.0.0,no-compartments,debug,4.4.3,3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 4.0.0 4.0.1 4.1.0 4.1.1,0.0034,wrong
+p2p-media-loader-hlsjs@4.0.0,no-compartments,ms,2.1.3,2.1.0 2.1.1 2.1.2 2.1.3,0.0017,correct
+p2p-media-loader-hlsjs@4.0.0,no-compartments,p2p-media-loader-core,4.0.0,0.3.0 0.4.0 0.5.0 0.6.0 0.6.1,0.0123,wrong
+p2p-media-loader-hlsjs@4.0.0,no-compartments,p2p-media-loader-hlsjs,4.0.0,0.1.0 0.2.0 0.2.1 0.3.0 0.4.0 0.5.0 0.6.1,0.0123,wrong
+player-venom@0.3.8,no-compartments,player-venom,0.3.8,0.3.8,0.6179,correct
+plyr@3.8.5,no-compartments,plyr,3.8.5,3.8.5,0.0887,correct
+popper.js@1.16.1,no-compartments,popper.js,1.16.1,1.14.5 1.14.6,0.2566,wrong
+prebid-universal-creative@1.17.2,no-compartments,prebid-universal-creative,1.17.2,1.17.2,0.4144,correct
+prebid.js@11.55.0,no-compartments,dlv,1.1.3,1.0.0 1.0.1 1.0.2 1.1.0 1.1.1 1.1.2 1.1.3,0.0002,correct
+prebid.js@11.55.0,no-compartments,dset,3.1.4,1.0.0 1.0.1 2.0.0 2.0.1 2.1.0 3.0.0 3.1.0 3.1.1 3.1.2 3.1.3 3.1.4,0.0002,correct
+prebid.js@11.55.0,no-compartments,fun-hooks,1.1.0,1.0.4 1.1.0,0.0031,correct
+prebid.js@11.55.0,no-compartments,klona,2.0.6,1.0.0 1.1.0 1.1.1 1.1.2 2.0.0 2.0.1 2.0.2 2.0.3 2.0.4 2.0.5 2.0.6,0.0002,correct
+prebid.js@11.55.0,no-compartments,prebid.js,11.55.0,11.48.0 11.49.0 11.50.0 11.51.0 11.52.0 11.53.0 11.54.0 11.55.0,0.0039,correct
+prebid.js@11.55.0,no-compartments,schema-utils,4.8.7,4.8.6,0.0005,true_version_not_indexed
+promise-polyfill@8.3.0,no-compartments,promise-polyfill,8.3.0,8.3.0,0.0962,correct
+protobufjs@8.8.1,no-compartments,long,5.3.2,5.3.0 5.3.1 5.3.2,0.0327,correct
+protobufjs@8.8.1,no-compartments,protobufjs,8.8.1,8.8.1,0.1754,correct
+quill@2.0.3,no-compartments,eventemitter3,5.0.4,3.0.0 3.0.1 3.1.0 3.1.1 3.1.2 4.0.0 4.0.1 4.0.2 4.0.3 4.0.4 4.0.5 4.0.6 4.0.7 5.0.0 5.0.1 5.0.2 5.0.3 5.0.4,0.0026,correct
+quill@2.0.3,no-compartments,fast-diff,1.3.0,1.3.0,0.0204,correct
+quill@2.0.3,no-compartments,lodash-es,4.18.1,4.14.0 4.14.1 4.14.2 4.15.0 4.16.0 4.16.1 4.16.2 4.16.3 4.16.4 4.16.5 4.16.6 4.17.0 4.17.1 4.17.10 4.17.11 4.17.12 4.17.13 4.17.14 4.17.15 4.17.2 4.17.20 4.17.21 4.17.22 4.17.23 4.17.3 4.17.4 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9 4.18.0 4.18.1,0.0025,correct
+quill@2.0.3,no-compartments,lodash.clonedeep,4.5.0,4.5.0,0.0091,correct
+quill@2.0.3,no-compartments,lodash.isequal,4.5.0,4.5.0,0.0123,correct
+quill@2.0.3,no-compartments,parchment,3.0.0,3.0.0,0.0018,correct
+quill@2.0.3,no-compartments,quill,2.0.3,2.0.0 2.0.1 2.0.2 2.0.3,0.0155,correct
+quill@2.0.3,no-compartments,quill-delta,5.1.0,3.5.0 3.6.0 3.6.1 3.6.2,0.0012,wrong
+react-dom@19.3.1,no-compartments,react,19.3.1,19.3.0 19.3.1,0.0606,correct
+react-dom@19.3.1,no-compartments,react-dom,19.3.1,19.3.0 19.3.1,0.049,correct
+react@19.3.1,no-compartments,react,19.3.1,19.3.0 19.3.1,0.0844,correct
+rsvp@4.8.5,no-compartments,rsvp,4.8.5,4.8.5,0.139,correct
+search-insights@2.17.3,no-compartments,search-insights,2.17.3,2.17.2 2.17.3,0.0744,correct
+simple-icons@16.39.0,no-compartments,simple-icons,16.39.0,7.0.0 7.1.0 7.10.0 7.11.0 7.12.0 7.13.0 7.14.0 7.15.0 7.16.0 7.17.0 7.18.0 7.19.0 7.2.0 7.20.0 7.21.0 7.3.0 7.4.0 7.5.0 7.6.0 7.7.0 7.8.0 7.9.0 8.0.0 8.1.0 8.10.0 8.11.0 8.12.1 8.13.0 8.14.0 8.15.0 8.2.0 8.3.0 8.4.0 8.5.0 8.6.0 8.7.0 8.8.0 8.9.0,0.0094,wrong
+simplebar@6.3.3,no-compartments,lodash-es,4.18.1,4.14.0 4.14.1 4.14.2 4.15.0 4.16.0 4.16.1 4.16.2 4.16.3 4.16.4 4.16.5 4.16.6 4.17.0 4.17.1 4.17.10 4.17.11 4.17.12 4.17.13 4.17.14 4.17.15 4.17.2 4.17.20 4.17.21 4.17.22 4.17.23 4.17.3 4.17.4 4.17.5 4.17.6 4.17.7 4.17.8 4.17.9 4.18.0 4.18.1,0.0024,correct
+simplebar@6.3.3,no-compartments,simplebar,6.3.3,6.3.0,0.4075,wrong
+simplebar@6.3.3,no-compartments,simplebar-core,1.3.2,1.3.0 1.3.1 1.3.2,0.3479,correct
+slick-carousel@2.0.0,no-compartments,jquery,4.1.0,4.1.0,0.2243,correct
+slick-carousel@2.0.0,no-compartments,slick-carousel,2.0.0,2.0.0,0.0761,correct
+sortablejs@1.15.7,no-compartments,sortablejs,1.15.7,1.13.0,0.2728,wrong
+speech-rule-engine@4.1.5,no-compartments,speech-rule-engine,4.1.5,4.1.0 4.1.1,0.1866,wrong
+sweetalert2@11.26.26,no-compartments,sweetalert2,11.26.26,11.26.20 11.26.23 11.26.24 11.26.26,0.0504,correct
+swiper@14.5.0,no-compartments,swiper,14.5.0,14.4.0,0.0795,wrong
+systemjs@6.15.1,no-compartments,systemjs,6.15.1,6.15.0 6.15.1,0.1954,correct
+three@0.187.0,no-compartments,three,0.187.0,0.162.0,0.0786,wrong
+tippy.js@6.3.7,no-compartments,@popperjs/core,2.11.8,2.11.7 2.11.8,0.0559,correct
+tippy.js@6.3.7,no-compartments,tippy.js,6.3.7,6.3.7,0.1189,correct
+toastify-js@1.12.0,no-compartments,toastify-js,1.12.0,1.12.0,0.1128,correct
+tom-select@2.7.0,no-compartments,@orchidjs/sifter,1.2.0,1.0.2 1.0.3 1.1.0 1.2.0,0.0053,correct
+tom-select@2.7.0,no-compartments,@orchidjs/unicode-variants,1.2.2,1.0.3 1.0.4 1.1.0 1.1.1 1.1.2 1.2.2,0.0057,correct
+tom-select@2.7.0,no-compartments,tom-select,2.7.0,2.7.0,0.0635,correct
+ua-parser-js@2.0.10,no-compartments,ua-parser-js,2.0.10,2.0.10,0.331,correct
+uikit@3.25.31,no-compartments,uikit,3.25.31,3.25.30 3.25.31 3.25.32,0.0399,correct
+vanilla-lazyload@19.1.3,no-compartments,vanilla-lazyload,19.1.3,17.8.1 17.8.2 17.8.3 17.8.4 17.8.5 17.8.8 17.9.0 18.0.0 19.0.0 19.0.1 19.0.3 19.0.4 19.0.5 19.1.0 19.1.1 19.1.2 19.1.3,0.0263,correct
+video.js@10.7.1,no-compartments,video.js,10.7.1,10.1.0 10.2.0 10.3.0 10.4.0 10.5.0 10.6.0 10.7.0 10.7.1 10.8.0 4.1.0 4.10.0 4.10.1 4.10.2 4.11.0 4.11.1 4.11.2 4.11.3 4.11.4 4.12.0 4.12.1 4.12.10 4.12.11 4.12.12 4.12.13 4.12.14 4.12.15 4.12.2 4.12.3 4.12.4 4.12.5 4.12.6 4.12.7 4.12.8 4.12.9 4.2.0 4.2.1 4.2.2 4.3.0 4.4.0 4.4.1 4.4.2 4.4.3 4.5.0 4.5.1 4.5.2 4.6.0 4.6.1 4.6.2 4.6.3 4.6.4 4.7.0 4.7.1 4.7.2 4.7.3 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.8.5 4.9.0 4.9.1 5.0.0 5.0.2 5.1.0 5.10.1 5.10.2 5.10.4 5.10.5 5.10.6 5.10.7 5.10.8 5.11.0 5.11.1 5.11.2 5.11.3 5.11.4 5.11.5 5.11.6 5.11.7 5.11.8 5.11.9 5.12.0 5.12.1 5.12.2 5.12.3 5.12.4 5.12.5 5.12.6 5.13.0 5.13.1 5.13.2 5.14.0 5.14.1 5.15.0 5.15.1 5.16.0 5.17.0 5.18.0 5.18.1 5.18.2 5.18.3 5.18.4 5.19.0 5.19.1 5.19.2 5.2.0 5.2.1 5.2.2 5.2.3 5.2.4 5.20.0 5.20.1 5.20.2 5.20.3 5.20.4 5.20.5 5.3.0 5.4.0 5.4.2 5.4.3 5.4.4 5.4.5 5.4.6 5.5.0 5.5.1 5.5.2 5.5.3 5.6.0 5.7.0 5.7.1 5.8.0 5.8.1 5.8.2 5.8.3 5.8.4 5.8.5 5.8.6 5.8.7 5.8.8 5.9.0 5.9.1 5.9.2 6.0.0 6.0.1 6.1.0 6.10.0 6.10.1 6.10.2 6.10.3 6.11.0 6.12.0 6.12.1 6.13.0 6.2.0 6.2.1 6.2.2 6.2.3 6.2.4 6.2.5 6.2.6 6.2.7 6.2.8 6.3.0 6.3.1 6.3.2 6.3.3 6.4.0 6.5.0 6.5.1 6.5.2 6.6.0 6.6.1 6.6.2 6.6.3 6.7.0 6.7.1 6.7.2 6.7.3 6.7.4 6.8.0 6.9.0 7.0.0 7.0.1 7.0.2 7.0.3 7.0.4 7.0.5 7.1.0 7.10.0 7.10.1 7.10.2 7.11.0 7.11.1 7.11.2 7.11.3 7.11.4 7.11.5 7.11.6 7.11.7 7.11.8 7.12.0 7.12.1 7.12.2 7.12.3 7.12.4 7.13.0 7.13.1 7.13.2 7.13.3 7.13.4 7.14.0 7.14.1 7.14.2 7.14.3 7.15.0 7.15.1 7.15.2 7.15.3 7.15.4 7.15.5 7.15.6 7.15.7 7.16.0 7.17.0 7.17.1 7.17.2 7.17.3 7.18.0 7.18.1 7.19.0 7.19.1 7.19.2 7.2.0 7.2.1 7.2.2 7.2.3 7.2.4 7.20.0 7.20.1 7.20.2 7.20.3 7.21.0 7.21.1 7.21.2 7.21.3 7.21.4 7.21.5 7.21.6 7.21.7 7.3.0 7.4.0 7.4.1 7.4.2 7.4.3 7.5.0 7.5.1 7.5.2 7.5.3 7.5.4 7.5.5 7.5.6 7.6.0 7.6.1 7.6.2 7.6.3 7.6.4 7.6.5 7.6.6 7.7.0 7.7.1 7.7.3 7.7.4 7.7.5 7.7.6 7.7.7 7.8.0 7.8.1 7.8.2 7.8.3 7.8.4 7.9.0 7.9.1 7.9.2 7.9.3 7.9.4 7.9.5 7.9.6 7.9.7 8.0.0 8.0.1 8.0.2 8.0.3 8.0.4 8.1.0 8.1.1 8.10.0 8.11.0 8.11.1 8.11.2 8.11.3 8.11.4 8.11.5 8.11.6 8.11.7 8.11.8 8.12.0 8.13.0 8.14.0 8.14.1 8.15.0 8.16.0 8.16.1 8.17.0 8.17.1 8.17.2 8.17.3 8.17.4 8.18.0 8.18.1 8.19.0 8.19.1 8.19.2 8.2.0 8.2.1 8.20.0 8.21.0 8.21.1 8.22.0 8.23.0 8.23.1 8.23.2 8.23.3 8.23.4 8.23.5 8.23.6 8.23.7 8.23.8 8.23.9 8.24.0 8.24.1 8.24.2 8.3.0 8.4.0 8.4.1 8.4.2 8.5.0 8.5.1 8.5.2 8.5.3 8.6.0 8.6.1 8.7.0 8.8.0 8.9.0,0.0278,correct
+videojs-contrib-ads@7.5.2,no-compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.0003,true_version_not_indexed
+videojs-contrib-ads@7.5.2,no-compartments,@videojs/vhs-utils,4.1.3,3.0.3,0.0069,wrong
+videojs-contrib-ads@7.5.2,no-compartments,@videojs/xhr,2.7.0,2.7.0,0.0029,correct
+videojs-contrib-ads@7.5.2,no-compartments,@xmldom/xmldom,0.8.15,0.8.15,0.0408,correct
+videojs-contrib-ads@7.5.2,no-compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0,correct
+videojs-contrib-ads@7.5.2,no-compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0,correct
+videojs-contrib-ads@7.5.2,no-compartments,m3u8-parser,7.2.1,7.2.0 7.2.1,0.003,correct
+videojs-contrib-ads@7.5.2,no-compartments,mpd-parser,1.4.1,1.3.1 1.4.0 1.4.1,0.0016,correct
+videojs-contrib-ads@7.5.2,no-compartments,mux.js,7.1.1,7.1.0,0.0452,wrong
+videojs-contrib-ads@7.5.2,no-compartments,video.js,8.24.2,8.24.0 8.24.1 8.24.2,0.1114,correct
+videojs-contrib-ads@7.5.2,no-compartments,videojs-contrib-ads,7.5.2,7.5.2,0.0185,correct
+videojs-contrib-ads@7.5.2,no-compartments,videojs-vtt.js,0.15.5,0.15.2,0.0071,wrong
+videojs-ima@2.6.0,no-compartments,@babel/runtime,7.29.19,8.0.0 8.0.5,0.0004,true_version_not_indexed
+videojs-ima@2.6.0,no-compartments,@videojs/vhs-utils,4.1.3,3.0.3,0.0068,wrong
+videojs-ima@2.6.0,no-compartments,@videojs/xhr,2.7.0,2.7.0,0.0029,correct
+videojs-ima@2.6.0,no-compartments,@xmldom/xmldom,0.8.15,0.8.15,0.0403,correct
+videojs-ima@2.6.0,no-compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0,correct
+videojs-ima@2.6.0,no-compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0,correct
+videojs-ima@2.6.0,no-compartments,m3u8-parser,7.2.1,7.2.0 7.2.1,0.0029,correct
+videojs-ima@2.6.0,no-compartments,mpd-parser,1.4.1,1.3.1 1.4.0 1.4.1,0.0015,correct
+videojs-ima@2.6.0,no-compartments,mux.js,7.1.1,7.1.0,0.0447,wrong
+videojs-ima@2.6.0,no-compartments,video.js,8.24.2,8.24.0 8.24.1 8.24.2,0.1102,correct
+videojs-ima@2.6.0,no-compartments,videojs-ima,2.6.0,2.6.0,0.0113,correct
+videojs-ima@2.6.0,no-compartments,videojs-vtt.js,0.15.5,0.15.2,0.0073,wrong
+videojs-landscape-fullscreen@12.3.0,no-compartments,@babel/runtime,7.29.19,8.0.0 8.0.10 8.0.5 8.0.7 8.0.8 8.1.0 8.1.2 8.1.3 8.1.4 8.1.5,0.0003,true_version_not_indexed
+videojs-landscape-fullscreen@12.3.0,no-compartments,@videojs/vhs-utils,4.1.3,3.0.3,0.0073,wrong
+videojs-landscape-fullscreen@12.3.0,no-compartments,@videojs/xhr,2.7.0,2.7.0,0.0031,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,@xmldom/xmldom,0.8.15,0.8.15,0.0428,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,global,4.4.0,0.1.5 2.0.1 2.0.2 2.0.4 2.0.5 2.0.6 2.0.7 3.0.0 3.0.1 3.0.2 4.0.0 4.0.1 4.1.0 4.2.0 4.2.1 4.3.0 4.3.1 4.3.2 4.4.0,0.0,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,is-function,1.0.2,0.0.0 1.0.0 1.0.1 1.0.2,0.0,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,m3u8-parser,7.2.1,7.2.0 7.2.1,0.0031,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,mpd-parser,1.4.1,1.3.1 1.4.0 1.4.1,0.0016,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,mux.js,7.1.1,7.1.0,0.0475,wrong
+videojs-landscape-fullscreen@12.3.0,no-compartments,video.js,8.24.2,8.24.0 8.24.1 8.24.2,0.1169,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,videojs-landscape-fullscreen,12.3.0,12.0.0 12.1.0 12.2.0 12.3.0,0.0002,correct
+videojs-landscape-fullscreen@12.3.0,no-compartments,videojs-vtt.js,0.15.5,0.15.2,0.0074,wrong
+vue-tel-input@9.9.2,no-compartments,@vue/reactivity,3.5.47,3.5.44 3.5.45 3.5.46 3.5.47,0.003,correct
+vue-tel-input@9.9.2,no-compartments,@vue/runtime-core,3.5.47,3.2.40 3.2.41 3.2.42 3.2.43 3.2.44 3.2.45 3.2.46 3.2.47,0.0048,wrong
+vue-tel-input@9.9.2,no-compartments,@vue/runtime-dom,3.5.47,3.5.46 3.5.47,0.0063,correct
+vue-tel-input@9.9.2,no-compartments,@vue/shared,3.5.47,3.4.0 3.4.1 3.4.2 3.4.3 3.4.4 3.4.6 3.4.7 3.4.8,0.0003,wrong
+vue-tel-input@9.9.2,no-compartments,libphonenumber-js,1.13.18,1.9.52,0.3107,wrong
+vue-tel-input@9.9.2,no-compartments,vue,3.5.47,3.5.46 3.5.47,0.0075,correct
+vue-tel-input@9.9.2,no-compartments,vue-tel-input,9.9.2,5.15.0 5.16.0,0.2322,wrong
+vue@3.5.46,no-compartments,@vue/reactivity,3.5.46,3.5.44 3.5.45 3.5.46,0.0042,correct
+vue@3.5.46,no-compartments,@vue/runtime-core,3.5.46,3.4.6 3.4.7 3.4.8,0.0076,wrong
+vue@3.5.46,no-compartments,@vue/runtime-dom,3.5.46,3.5.46,0.0276,correct
+vue@3.5.46,no-compartments,@vue/shared,3.5.46,3.4.0 3.4.1 3.4.2 3.4.3 3.4.4 3.4.6 3.4.7 3.4.8,0.0006,wrong
+vue@3.5.46,no-compartments,vue,3.5.46,3.5.46,0.0276,correct
+workbox-cdn@5.1.4,no-compartments,workbox-cdn,5.1.4,3.0.0 3.0.1 3.1.0 3.2.0 3.3.0 3.3.1 3.4.1 3.5.0 3.6.1 3.6.2 3.6.3 4.0.0 4.1.1 4.2.0 4.3.0 4.3.1 5.0.0 5.1.2 5.1.3 5.1.4,0.0143,correct
+yandex-metrica-watch@1.458.0,no-compartments,yandex-metrica-watch,1.458.0,1.456.0 1.457.0 1.458.0,0.3842,correct
+zod@4.6.7,no-compartments,zod,4.6.7,4.6.7,0.0622,correct
+zoid@11.0.1,no-compartments,belter,3.0.1,1.0.187 1.0.188 3.0.0 3.0.1,0.0007,correct
+zoid@11.0.1,no-compartments,cross-domain-utils,4.0.2,1.0.10 1.0.11 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16 1.0.17 1.0.18 1.0.19 1.0.20 1.0.21 1.0.22 1.0.23 1.0.24 1.0.25 1.0.26 1.0.7 1.0.8 1.0.9 2.0.0 2.0.1 2.0.10 2.0.11 2.0.12 2.0.13 2.0.14 2.0.15 2.0.16 2.0.17 2.0.18 2.0.19 2.0.2 2.0.20 2.0.21 2.0.22 2.0.23 2.0.24 2.0.25 2.0.26 2.0.27 2.0.28 2.0.29 2.0.3 2.0.30 2.0.31 2.0.32 2.0.33 2.0.34 2.0.35 2.0.36 2.0.38 2.0.4 2.0.5 2.0.6 2.0.7 2.0.8 2.0.9 4.0.0 4.0.1 4.0.2,0.0003,correct
+zoid@11.0.1,no-compartments,post-robot,12.2.1,10.0.41 10.0.42 10.0.43 10.0.44 10.0.46,0.001,wrong
+zoid@11.0.1,no-compartments,sandestin,0.5.0,0.1.0 0.2.0 0.3.0 0.4.0 0.5.0,0.0003,correct
+zoid@11.0.1,no-compartments,zalgo-promise,3.0.1,1.0.1 1.0.10 1.0.11 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16 1.0.17 1.0.18 1.0.19 1.0.2 1.0.20 1.0.21 1.0.22 1.0.23 1.0.24 1.0.25 1.0.26 1.0.27 1.0.28 1.0.29 1.0.3 1.0.30 1.0.31 1.0.32 1.0.33 1.0.34 1.0.35 1.0.36 1.0.37 1.0.38 1.0.39 1.0.4 1.0.40 1.0.41 1.0.42 1.0.43 1.0.44 1.0.45 1.0.46 1.0.47 1.0.48 1.0.5 1.0.6 1.0.7 1.0.8 1.0.9 3.0.0 3.0.1,0.0003,correct
+zoid@11.0.1,no-compartments,zoid,11.0.1,9.0.61 9.0.62 9.0.63 9.0.64 9.0.65 9.0.66 9.0.67 9.0.68 9.0.69 9.0.70 9.0.71 9.0.72 9.0.73 9.0.74 9.0.75 9.0.76 9.0.78 9.0.79 9.0.80 9.0.81 9.0.82 9.0.84 9.0.85 9.0.86 9.0.87,0.002,wrong

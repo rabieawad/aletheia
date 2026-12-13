@@ -1,0 +1,25 @@
+{
+ "mode": "known-packages",
+ "bundles": 136,
+ "instances": 160,
+ "status": {
+  "wrong": 120,
+  "correct": 40
+ },
+ "scored_instances": 160,
+ "correct_pct": 25.0,
+ "correct_unique_pct": 9.38,
+ "exact_top1_pct": 10.62,
+ "correct_major_pct": 78.75,
+ "correct_minor_pct": 38.12,
+ "mean_tied_versions": 3.11,
+ "median_tied_versions": 1,
+ "settings": {
+  "tau": 0.8,
+  "delta": 0.03,
+  "full_tokens": 256,
+  "dims": 0,
+  "cross_kind": false,
+  "queries": "bundle"
+ }
+}

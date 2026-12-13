@@ -1,0 +1,111 @@
+{
+ "packages": 26,
+ "units": 193615,
+ "entries": 94090,
+ "per_package": {
+  "three": {
+   "units": 40282,
+   "entries": 25172
+  },
+  "d3": {
+   "units": 60957,
+   "entries": 7566
+  },
+  "vue": {
+   "units": 13773,
+   "entries": 9958
+  },
+  "core-js": {
+   "units": 7882,
+   "entries": 5252
+  },
+  "requirejs": {
+   "units": 6466,
+   "entries": 5059
+  },
+  "jquery": {
+   "units": 6650,
+   "entries": 4675
+  },
+  "jquery-ui": {
+   "units": 7496,
+   "entries": 4110
+  },
+  "riot": {
+   "units": 4540,
+   "entries": 3360
+  },
+  "gsap": {
+   "units": 3706,
+   "entries": 2335
+  },
+  "leaflet": {
+   "units": 5814,
+   "entries": 3951
+  },
+  "lodash": {
+   "units": 4335,
+   "entries": 3447
+  },
+  "preact": {
+   "units": 5619,
+   "entries": 2165
+  },
+  "react": {
+   "units": 4268,
+   "entries": 3316
+  },
+  "flot": {
+   "units": 4152,
+   "entries": 1978
+  },
+  "bootstrap": {
+   "units": 3345,
+   "entries": 2472
+  },
+  "moment": {
+   "units": 1897,
+   "entries": 1412
+  },
+  "spf": {
+   "units": 3273,
+   "entries": 681
+  },
+  "knockout": {
+   "units": 2814,
+   "entries": 2241
+  },
+  "handlebars": {
+   "units": 1390,
+   "entries": 1072
+  },
+  "underscore": {
+   "units": 1352,
+   "entries": 1067
+  },
+  "modernizr": {
+   "units": 1436,
+   "entries": 1059
+  },
+  "backbone": {
+   "units": 817,
+   "entries": 730
+  },
+  "hammerjs": {
+   "units": 877,
+   "entries": 595
+  },
+  "flexslider": {
+   "units": 199,
+   "entries": 164
+  },
+  "moment-timezone": {
+   "units": 186,
+   "entries": 178
+  },
+  "swfobject": {
+   "units": 89,
+   "entries": 75
+  }
+ }
+}

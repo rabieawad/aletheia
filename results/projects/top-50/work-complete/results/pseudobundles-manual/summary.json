@@ -1,0 +1,32 @@
+{
+ "@algolia/requester-browser-xhr@5.65.1": {
+  "files": 1,
+  "raw": 992,
+  "min": 928
+ },
+ "@trendyol/baklava-icons@1.4.0": {
+  "files": 1,
+  "raw": 10683,
+  "min": 10604
+ },
+ "add-to-calendar-button@1.4.0": {
+  "files": 1,
+  "raw": 31615,
+  "min": 19815
+ },
+ "@scandit/web-datacapture-barcode@7.0.0": {
+  "files": 87,
+  "raw": 293501,
+  "min": 283931
+ },
+ "mermaid@10.9.4": {
+  "files": 2,
+  "raw": 239607,
+  "min": 141442
+ },
+ "@babel/runtime@7.5.4": {
+  "files": 1,
+  "raw": 81,
+  "min": 69
+ }
+}
