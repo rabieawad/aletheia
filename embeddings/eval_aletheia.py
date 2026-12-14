@@ -39,7 +39,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "pipeline"))
 import simcache  # noqa: E402
 from simcache_grid import KIND_SETS, bracket, detect, vkey  # noqa: E402
-from aletheia_pipeline.evaluate import _load_original_functions, _summarise  # noqa: E402
+from aletheia_pipeline.evaluate import _instance_rows, _load_original_functions, _summarise  # noqa: E402
 
 MODES = ("compartments", "no-compartments")
 SETUPS = {  # name: (kinds, min tokens, method, birth threshold)
@@ -228,6 +228,7 @@ def main(argv=None) -> int:
          "in Aletheia's index AND units in the embedding index; an instance counts only if its true version is one of "
          "them. Aletheia's results are restricted to those versions (its top-scoring versions among them).", ""]
         if a.matched else [])
+    instances = {}
     for mode in MODES:
         al_all = [json.loads(f.read_text()) for f in sorted(a.aletheia.glob(f"*/result.{mode}.json"))]
         for setup_name, setup in setups.items():
@@ -277,8 +278,11 @@ def main(argv=None) -> int:
                                        "aletheia": run_original(ns, pick(al_common), mode),
                                        "embeddings": run_original(ns, pick(em_common), mode)}
             summary.setdefault(mode, {})[setup_name] = res
+            instances.setdefault(mode, {})[setup_name] = {"aletheia": _instance_rows(al_used, mode),
+                                                          "method": _instance_rows(em_all, mode)}
             lines += _section(mode, setup_name, res)
     (out / "summary.json").write_text(json.dumps(summary, indent=1))
+    (out / "instances.json").write_text(json.dumps(instances))   # per instance: detected versions (for voting)
     (out / "report.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
