@@ -1,0 +1,2052 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>JSNorm report</title><style>body{font-family:'DejaVu Sans','Noto Sans','Noto Sans Math',Arial,sans-serif;font-size:10.5pt;line-height:1.45;max-width:180mm;margin:auto;color:#1a1a1a}
+h1{font-size:20pt;border-bottom:2px solid #333;padding-bottom:4px}h2{font-size:14.5pt;margin-top:22px;border-bottom:1px solid #bbb;page-break-after:avoid}
+h3{font-size:12pt;page-break-after:avoid}table{border-collapse:collapse;margin:8px 0;font-size:9pt;page-break-inside:avoid}
+th,td{border:1px solid #bbb;padding:3px 6px;text-align:left}th{background:#eee}li{margin:1px 0}
+code{font-family:'DejaVu Sans Mono','Noto Sans Mono','Noto Sans Math',monospace;font-size:8.5pt;background:#f4f4f4;padding:0 2px}
+pre{background:#f6f6f6;border:1px solid #ddd;padding:6px;font-size:7.3pt;line-height:1.3;white-space:pre-wrap;word-break:break-all}
+pre code{background:none;font-size:7.3pt}hr{border:0;border-top:1px solid #ccc}
+@page{size:A4;margin:16mm 14mm}</style></head><body><h1>JSNorm: Version Detection by Normalised Function Text</h1>
+<p><em>Report of 13 December 2026. Covers the JSNorm method, the pipeline that produces its inputs, and its results next
+to Aletheia and to the best embedding method (weight-spec), on Aletheia's top-50 lab bundles, on DEBUN, and on the
+top-50 bundles rebuilt with seven bundler settings.</em></p>
+<hr />
+<h2>1 Summary</h2>
+<ul>
+<li><strong>JSNorm beats Aletheia on both original datasets, in every mode and at every version level</strong> (major / minor / patch), scored on the same
+    version database with Aletheia's own scoring function, unchanged.</li>
+<li>Patch-level accuracy, no-compartments mode (whole bundle, packages given, module boundaries unknown):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Aletheia</th>
+<th>Embeddings weight-spec</th>
+<th><strong>JSNorm τ 0.8</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top-50 lab bundles (434 instances)</td>
+<td>69.82</td>
+<td>65.90</td>
+<td><strong>85.25</strong></td>
+</tr>
+<tr>
+<td>DEBUN (163 instances)</td>
+<td>74.23</td>
+<td>33.74</td>
+<td><strong>89.57</strong></td>
+</tr>
+<tr>
+<td>Top-50 rebuilt with esbuild, not minified (410 instances)</td>
+<td>65.37</td>
+<td>–</td>
+<td><strong>84.88</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>JSNorm is <strong>robust to the bundler</strong>. Aletheia loses 4.5 patch points when the same packages are bundled with
+    esbuild instead of webpack; JSNorm loses nothing (84.10 → 84.88).</li>
+<li><strong>Deduplicating</strong> the normalised package functions (one entry per distinct normalised text) halves the database
+    (top-50: 4,141,217 → 1,936,019 entries, 46.8 %) and leaves the results identical or slightly better.</li>
+<li>
+<p><strong>Across 7 bundler builds</strong> (webpack with/without scope hoisting and minification, rollup, esbuild),
+    JSNorm wins every accuracy metric without compartments (+12 to +20 patch points). Its mean version error is
+  lower everywhere. The exceptions are compartments mode on webpack-hoist and webpack-nomin, where Aletheia is
+  slightly more often correct but returns far more tied versions (29 and 121 on average).</p>
+</li>
+<li>
+<p><strong>Experimental JSNorm</strong> (Aletheia's swc settings on both sides, section 8) is as accurate as JSNorm with fewer
+    ties on DEBUN, and on the 19 top-50 packages where JSNorm lost with compartments it reaches 83.3 % (from 12.5 %)
+  together with an all-files index. The all-files index hurts on DEBUN (vendored copies of other libraries).</p>
+</li>
+<li>
+<p><strong>Leakage checks pass.</strong> No ground truth is used in detection. Masking version strings changes nothing. A random
+    baseline gets 8.6 % correct.</p>
+</li>
+<li>The embedding method (weight-spec, no birth bound) is clearly behind JSNorm. On DEBUN it is far behind
+    Aletheia too.</li>
+</ul>
+<hr />
+<h2>2 The task and how it is scored</h2>
+<p><strong>Task.</strong> A JavaScript bundle contains one or more npm packages. For each package (known from the ground truth: "known
+packages" setting), find its <strong>version</strong>.</p>
+<p><strong>Datasets.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Bundles</th>
+<th>Instances (bundle, package)</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top-50 (Aletheia's lab setting)</td>
+<td>158</td>
+<td>356 (compartments) / 434 (no compartments)</td>
+<td>Aletheia's <code>generate_bundles.py</code>: webpack 5 production, terser, no export analysis</td>
+</tr>
+<tr>
+<td>DEBUN</td>
+<td>139</td>
+<td>163 (no compartments only)</td>
+<td>real-world bundles with known library versions</td>
+</tr>
+<tr>
+<td>Top-50 rebuilt (§ 7)</td>
+<td>158 × 7 variants</td>
+<td>≈ 410–430 per variant</td>
+<td>the same packages, other bundlers/settings</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Modes (Aletheia's).</strong></p>
+<ul>
+<li><strong>Compartments.</strong> The bundle is split per package with its source map; each package is scored on its own part.</li>
+<li><strong>No compartments.</strong> The whole bundle is used and module boundaries are unknown, as with scope hoisting. JSNorm and
+    the embeddings assign each bundle function to the given package whose best match is the most similar (≥ τ, within
+  ε = 0.001 of the best package).</li>
+</ul>
+<p><strong>Scoring.</strong> Every method is scored with Aletheia's <strong>own</strong> <code>real_version_detection()</code>, loaded unchanged from the
+authors' notebook (<code>pipeline/aletheia_pipeline/evaluate.py</code>):</p>
+<ul>
+<li><strong>correct</strong> means the true version is among the top-scoring (tied) versions, at major / minor / patch level;</li>
+<li><strong>unique</strong> means only the true version is returned;</li>
+<li><strong>tied</strong> is the number of versions returned.</li>
+</ul>
+<p><strong>Matched database.</strong> Both methods choose only among the versions that have Aletheia fingerprints <strong>and</strong> package
+functions on our side. An instance counts only if its true version is one of them. Aletheia's results are
+restricted to those versions as well. Neither method gets a version the other one lacks.</p>
+<hr />
+<h2>3 From the npm package to the normalised function: the pipeline</h2>
+<p>Aletheia's code (<code>aletheia-code/</code>) is never modified. Everything below is an extension that reads the same files.</p>
+<h3>3.1 Indexing (Aletheia, unchanged)</h3>
+<p><code>pipeline/run.py batch</code> runs Aletheia's original steps:</p>
+<ol>
+<li>bundle (Aletheia's <code>generate_bundles.py</code> setting);</li>
+<li>deps (ground truth from the source map: <code>/.pnpm/&lt;name&gt;@&lt;ver&gt;/node_modules</code>);</li>
+<li>
+<p>index (download every version of every package with the original <code>npm_mirror.py</code>, select files with the original
+    <code>fileSelector()</code>, build a pseudo-bundle with <code>aletheia-preprocessor.mjs</code>, fingerprint with dolospy, k = 27,
+   w = 15);</p>
+</li>
+<li>
+<p>detect;</p>
+</li>
+<li>evaluate.</li>
+</ol>
+<h3>3.2 Package units (<code>pipeline/js/extract_units_aletheia.mjs</code>, <code>extract_units.mjs</code>)</h3>
+<p>While a version is downloaded for indexing, its files are also cut into <strong>units</strong>:</p>
+<ul>
+<li><strong>Which files:</strong> exactly the files Aletheia's <code>fileSelector()</code> picks for its pseudo-bundle, so units and
+    fingerprints cover the same code.</li>
+<li><strong>Unit kinds:</strong><ul>
+<li><code>function</code> covers every function, inner ones included; an inner function's body is replaced by <code>⟨fn⟩</code>, and
+inner functions are units of their own;</li>
+<li><code>object</code>, <code>array</code>, <code>regex</code>: top-level literals;</li>
+<li><code>class</code>: class outlines;</li>
+<li><code>exports</code>: export lists.</li>
+</ul>
+</li>
+<li><strong>Cleaning:</strong> comments, blank lines, trailing spaces and shared indentation are removed. The package's own version
+    string literal becomes <code>⟨version⟩</code>, so there is no version signal in the text.</li>
+<li><strong>Storage:</strong> one record per distinct text per package, with the list of versions that contain it:
+    <code>&lt;pkg&gt;.units.jsonl</code> holds <code>{id, kind, name, text, versions, where}</code>.</li>
+</ul>
+<h3>3.3 Minification of the package side (<code>pipeline/js/minify_units.mjs</code>)</h3>
+<p>Package units are minified with <strong>the same function and settings the Aletheia index uses</strong> (<code>minify()</code> of
+<code>aletheia-preprocessor.mjs</code>: swc, <code>compress.unsafe</code>, names kept). Each unit is wrapped by its shape (expression,
+object member, class member, …) so swc keeps it. Output: <code>work/dataset/after-min/packages/&lt;pkg&gt;.units.jsonl</code>.</p>
+<h3>3.4 Bundle units (<code>pipeline/js/extract_bundle_units.mjs</code>)</h3>
+<p>Every unit of each bundle is extracted in the same way, one record per occurrence, with no deduplication. Each
+unit carries its ground truth from the source map: package, version, file and line. <strong>The ground truth is used only
+for scoring</strong> and in compartments mode to select a package's units, as Aletheia does with its compartments.</p>
+<h3>3.5 JSNorm normalisation (<code>embeddings/jsnorm.mjs</code>)</h3>
+<p>The aim is to bring <strong>both sides</strong> to <strong>one canonical shape</strong>, so the same function gives the same text:</p>
+<ul>
+<li>on the package side, the function minified by swc with names kept;</li>
+<li>on the bundle side, the function minified by the site's minifier with names mangled.</li>
+</ul>
+<p>The text is tokenised with acorn (<code>ecmaVersion: latest</code>), and each token is rewritten:</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Example (before → after)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Folded inner function bodies <code>⟨fn⟩</code> → <code>{}</code></td>
+<td><code>function(e){⟨fn⟩}</code> → <code>function ( v0 ) { }</code></td>
+</tr>
+<tr>
+<td>Local names → <code>v0, v1, …</code> in order of first use</td>
+<td><code>function(t,n){return t+n}</code> and <code>function(a,b){return a+b}</code> → <code>function ( v0 , v1 ) { return v0 + v1 }</code></td>
+</tr>
+<tr>
+<td>Property names after <code>.</code>/<code>?.</code> and object keys kept</td>
+<td><code>e.length</code>, <code>{default:x}</code> keep <code>length</code>, <code>default</code></td>
+</tr>
+<tr>
+<td>Built-in globals kept (<code>Object</code>, <code>Array</code>, <code>Math</code>, <code>JSON</code>, <code>Promise</code>, <code>Error</code>, …)</td>
+<td><code>Object.keys(e)</code> → <code>Object . keys ( v0 )</code></td>
+</tr>
+<tr>
+<td><code>new</code> dropped before <code>Error</code>, <code>TypeError</code>, <code>Array</code>, <code>Object</code>, <code>Function</code>, <code>RegExp</code>, …</td>
+<td><code>new Error(e)</code> → <code>Error ( v0 )</code></td>
+</tr>
+<tr>
+<td>A function's own name dropped</td>
+<td><code>function foo(){}</code> → <code>function ( ) { }</code></td>
+</tr>
+<tr>
+<td><code>===</code> → <code>==</code>, <code>!==</code> → <code>!=</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>true</code> → <code>! 0</code>, <code>false</code> → <code>! 1</code>, <code>undefined</code> → <code>void 0</code></td>
+<td></td>
+</tr>
+<tr>
+<td>Strings re-quoted canonically; numbers by value (<code>1e3</code> = <code>1000</code>, <code>.5</code> = <code>0.5</code>)</td>
+<td><code>'a'</code> → <code>"a"</code></td>
+</tr>
+<tr>
+<td>Tokens joined by one space</td>
+<td>whitespace and semicolons no longer matter</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Effect, on jquery 3.0.0:</strong> exact normalised matches between bundle and package functions rose from <strong>7 to 333</strong>
+of 585 (the matcher later found 362 with similarity 1).</p>
+<p><strong>Not normalised (on purpose):</strong></p>
+<ul>
+<li>the global names <code>window</code>, <code>self</code> and <code>document</code>, because libraries also use them as local names (treating them
+    as globals lowered exact matches from 303 to 279);</li>
+<li>statement reordering;</li>
+<li>ES5 transpilation.</li>
+</ul>
+<h3>3.6 Text similarity and candidates (<code>embeddings/textcache.py</code>)</h3>
+<ol>
+<li><strong>3-grams.</strong> Each normalised text becomes the sorted set of 32-bit hashes of its token 3-grams. The unit kind is
+    part of every hash, so units of different kinds never match.</li>
+<li><strong>Similarity.</strong> Dice coefficient of the two 3-gram sets: <code>2·|A∩B| / (|A|+|B|)</code>. Two identical normalised texts
+    score 1.</li>
+<li>
+<p><strong>Candidates per bundle unit.</strong> The package units with the <strong>identical</strong> normalised text, plus the 30 package
+    units sharing the most 3-grams. Candidates are found through an inverted index; 3-grams held by more than 2,000
+   units are not used to find candidates, and for the top-50 packages only every 4th 3-gram is indexed. The
+   similarity itself always uses all 3-grams.</p>
+</li>
+<li>
+<p><strong>Cache.</strong> Per bundle and given package, as for the embeddings (<code>simcache.py</code> format):</p>
+<ul>
+<li><code>M[q, v]</code>: the best similarity of bundle unit q to any unit of version v;</li>
+<li><code>best[q]</code>: the maximum over versions;</li>
+<li><code>row[q]</code>: the package unit that gave it.</li>
+</ul>
+</li>
+<li><strong>Work package by package</strong> (<code>ProcessPoolExecutor</code>), so packages with millions of units fit in memory.</li>
+</ol>
+<h3>3.7 Detection: intersection (<code>embeddings/simcache_grid.py: detect</code>, <code>eval_aletheia.py: embed_versions</code>)</h3>
+<ol>
+<li><strong>Select units:</strong><ul>
+<li>functions only;</li>
+<li>at least <strong>20 tokens</strong>;</li>
+<li><code>best[q] ≥ τ</code>;</li>
+<li>in no-compartments mode, assigned to this package (its best package);</li>
+<li>in compartments mode, mapped to this package by the source map.</li>
+</ul>
+</li>
+<li><strong>Range of a unit:</strong> the versions that hold its best variant, <code>{v : M[q, v] ≥ best[q] − ε}</code>.</li>
+<li><strong>Intersection:</strong> the versions that lie in the <strong>most ranges</strong> win. When one version is in every range, this is the
+    strict intersection. Ties are all returned.</li>
+</ol>
+<p>No birth bound, no lineage and no weighting are used for JSNorm.</p>
+<pre><code class="language-python">inr = Mc &gt;= (best - eps)[:, None]     # units x versions: version holds the unit's best variant
+cnt = inr.sum(0)                       # number of units whose range contains the version
+return cand[cnt == cnt.max()]          # the versions in the most ranges (all ties)
+</code></pre>
+<p><strong>τ (tau)</strong> is the minimum similarity for a bundle function to count. With τ 0.8, a function must be at least 80 %
+similar (Dice of 3-grams) to some package function.</p>
+<ul>
+<li><strong>Higher τ:</strong> fewer, safer functions, more correct answers, more ties.</li>
+<li><strong>Lower τ (0.6):</strong> more functions, more unique answers, slightly fewer correct.</li>
+</ul>
+<h3>3.8 Deduplicated JSNorm dataset (<code>embeddings/jsnorm_dedup.py</code>, <code>textcache.py --dedup</code>)</h3>
+<p>Many package functions differ only in what JSNorm normalises away. The deduplicated dataset keeps <strong>one entry per
+distinct (kind, normalised text)</strong> per package; its versions are the union of the merged functions' versions.</p>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Package functions</th>
+<th>Entries after dedup</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DEBUN (26 packages)</td>
+<td>193,615</td>
+<td>94,090</td>
+<td>48.6 %</td>
+</tr>
+<tr>
+<td>Top-50 (352 packages)</td>
+<td>4,141,217</td>
+<td>1,936,019</td>
+<td>46.8 %</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4 The embedding method compared: weight-spec (no birth bound)</h2>
+<p><strong>Embeddings.</strong> Every unit (package and bundle side) is embedded with the code model <code>jina-code-0.5b</code>, using the
+index <code>jina-code-0.5b_units-complete_6k</code>. Similarity is exact cosine between units of the same kind. The cache is the
+same <code>M</code>, <code>best</code>, <code>row</code> (<code>embeddings/simcache.py</code>).</p>
+<p><strong>weight-spec</strong> scores each version by summing over the selected bundle functions:</p>
+<pre><code>score(v) = Σ_q  size(q) × M[q, v] × spec(q)
+size(q)  = min(1, log2(1 + tokens_q) / log2(257))      (a function of 256 tokens or more counts fully)
+spec(q)  = 1 / (number of index packages that contain the same unit text)
+</code></pre>
+<p>The versions with the top score are detected.</p>
+<p><strong>Settings reported here:</strong> functions with at least 20 tokens. There is <strong>no birth bound, no lineage and no
+intersection</strong>: weighting only. That is the configuration requested for this report. (A birth bound of θ 0.9
+improves DEBUN to 89.57 / 58.90 / 47.85 but is not used here.)</p>
+<hr />
+<h2>5 Results on the original datasets (matched database)</h2>
+<p>All rows are scored on the <strong>same instances and versions</strong>. "Tied" is the mean number of versions returned.</p>
+<h3>5.1 Top-50 lab bundles, compartments (356 instances)</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Major</th>
+<th>Minor</th>
+<th>Patch</th>
+<th>Unique</th>
+<th>Tied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aletheia</td>
+<td>92.42</td>
+<td>85.67</td>
+<td>82.58</td>
+<td>28.09</td>
+<td>18.5</td>
+</tr>
+<tr>
+<td>Embeddings weight-spec</td>
+<td>88.48</td>
+<td>78.09</td>
+<td>70.79</td>
+<td>35.96</td>
+<td>8.9</td>
+</tr>
+<tr>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>95.51</strong></td>
+<td><strong>92.13</strong></td>
+<td><strong>90.45</strong></td>
+<td>35.67</td>
+<td>15.5</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6</td>
+<td>96.07</td>
+<td>92.13</td>
+<td>87.64</td>
+<td><strong>41.29</strong></td>
+<td>10.4</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.8, deduplicated</td>
+<td>95.51</td>
+<td>92.13</td>
+<td>90.45</td>
+<td>35.67</td>
+<td>15.5</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6, deduplicated</td>
+<td>96.35</td>
+<td>92.70</td>
+<td>88.20</td>
+<td>41.29</td>
+<td>10.6</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 Top-50 lab bundles, no compartments (434 instances)</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Major</th>
+<th>Minor</th>
+<th>Patch</th>
+<th>Unique</th>
+<th>Tied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aletheia</td>
+<td>86.18</td>
+<td>74.19</td>
+<td>69.82</td>
+<td>28.57</td>
+<td>9.3</td>
+</tr>
+<tr>
+<td>Embeddings weight-spec</td>
+<td>86.87</td>
+<td>75.58</td>
+<td>65.90</td>
+<td>30.18</td>
+<td>10.1</td>
+</tr>
+<tr>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>93.78</strong></td>
+<td><strong>87.56</strong></td>
+<td><strong>85.25</strong></td>
+<td>33.41</td>
+<td>12.8</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6</td>
+<td>92.86</td>
+<td>86.87</td>
+<td>81.80</td>
+<td><strong>37.33</strong></td>
+<td>9.6</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.8, deduplicated</td>
+<td>93.78</td>
+<td>87.79</td>
+<td>85.48</td>
+<td>33.41</td>
+<td>12.9</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6, deduplicated</td>
+<td>93.09</td>
+<td>87.33</td>
+<td>82.26</td>
+<td>37.33</td>
+<td>9.6</td>
+</tr>
+</tbody>
+</table>
+<h3>5.3 DEBUN, no compartments (163 instances)</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Major</th>
+<th>Minor</th>
+<th>Patch</th>
+<th>Unique</th>
+<th>Tied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aletheia</td>
+<td>94.48</td>
+<td>81.60</td>
+<td>74.23</td>
+<td><strong>38.04</strong></td>
+<td>3.1</td>
+</tr>
+<tr>
+<td>Embeddings weight-spec</td>
+<td>74.23</td>
+<td>43.56</td>
+<td>33.74</td>
+<td>10.43</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>97.55</strong></td>
+<td><strong>92.64</strong></td>
+<td><strong>89.57</strong></td>
+<td>31.29</td>
+<td>4.7</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6</td>
+<td>96.32</td>
+<td>90.18</td>
+<td>85.89</td>
+<td><strong>38.04</strong></td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.8, deduplicated</td>
+<td>97.55</td>
+<td>92.64</td>
+<td>89.57</td>
+<td>31.29</td>
+<td>4.8</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6, deduplicated</td>
+<td>96.32</td>
+<td>90.18</td>
+<td>85.89</td>
+<td>38.04</td>
+<td>3.3</td>
+</tr>
+</tbody>
+</table>
+<p>DEBUN bundles have no webpack compartments, so only no-compartments mode applies.</p>
+<h3>5.4 By number of packages in the bundle</h3>
+<p>Each cell gives <strong>patch-level correct / unique</strong>, in %.</p>
+<p><strong>Top-50, compartments</strong></p>
+<table>
+<thead>
+<tr>
+<th>Packages in bundle</th>
+<th>Bundles / instances</th>
+<th>Aletheia</th>
+<th>Emb. weight-spec</th>
+<th>JSNorm τ 0.6</th>
+<th>JSNorm τ 0.8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>95 / 95</td>
+<td>83.2 / 39.0</td>
+<td>74.7 / 54.7</td>
+<td>91.6 / 54.7</td>
+<td><strong>96.8</strong> / 51.6</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>24 / 50</td>
+<td>84.0 / 32.0</td>
+<td>66.0 / 38.0</td>
+<td>88.0 / 48.0</td>
+<td><strong>92.0</strong> / 46.0</td>
+</tr>
+<tr>
+<td>4–9</td>
+<td>13 / 73</td>
+<td>79.5 / 23.3</td>
+<td>78.1 / 26.0</td>
+<td>91.8 / 43.8</td>
+<td><strong>94.5</strong> / 30.1</td>
+</tr>
+<tr>
+<td>10–23</td>
+<td>6 / 33</td>
+<td><strong>93.9</strong> / 30.3</td>
+<td>66.7 / 36.4</td>
+<td><strong>93.9</strong> / 36.4</td>
+<td>90.9 / 33.3</td>
+</tr>
+<tr>
+<td>24+</td>
+<td>3 / 105</td>
+<td>80.0 / 19.0</td>
+<td>65.7 / 24.8</td>
+<td>79.0 / 25.7</td>
+<td><strong>81.0</strong> / 21.0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Top-50, no compartments</strong></p>
+<table>
+<thead>
+<tr>
+<th>Packages in bundle</th>
+<th>Bundles / instances</th>
+<th>Aletheia</th>
+<th>Emb. weight-spec</th>
+<th>JSNorm τ 0.6</th>
+<th>JSNorm τ 0.8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>102 / 102</td>
+<td>84.3 / 41.2</td>
+<td>72.5 / 52.0</td>
+<td>92.2 / 54.9</td>
+<td><strong>97.1</strong> / 52.0</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>26 / 59</td>
+<td>76.3 / 30.5</td>
+<td>64.4 / 28.8</td>
+<td>79.7 / 39.0</td>
+<td><strong>84.7</strong> / 39.0</td>
+</tr>
+<tr>
+<td>4–9</td>
+<td>13 / 78</td>
+<td>62.8 / 25.6</td>
+<td>66.7 / 21.8</td>
+<td>84.6 / 41.0</td>
+<td><strong>88.5</strong> / 29.5</td>
+</tr>
+<tr>
+<td>10–23</td>
+<td>6 / 67</td>
+<td>67.2 / 31.3</td>
+<td>52.2 / 19.4</td>
+<td>82.1 / 34.3</td>
+<td><strong>83.6</strong> / 34.3</td>
+</tr>
+<tr>
+<td>24+</td>
+<td>3 / 128</td>
+<td>60.9 / 18.0</td>
+<td>68.0 / 24.2</td>
+<td>72.7 / 21.9</td>
+<td><strong>75.0</strong> / 18.0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>DEBUN, no compartments</strong></p>
+<table>
+<thead>
+<tr>
+<th>Packages in bundle</th>
+<th>Bundles / instances</th>
+<th>Aletheia</th>
+<th>Emb. weight-spec</th>
+<th>JSNorm τ 0.6</th>
+<th>JSNorm τ 0.8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>123 / 123</td>
+<td>74.0 / 37.4</td>
+<td>34.1 / 10.6</td>
+<td>87.0 / 35.8</td>
+<td><strong>91.1</strong> / 27.6</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>15 / 36</td>
+<td>75.0 / 38.9</td>
+<td>30.6 / 8.3</td>
+<td>80.6 / 44.4</td>
+<td><strong>83.3</strong> / 41.7</td>
+</tr>
+<tr>
+<td>4–9</td>
+<td>1 / 4</td>
+<td>75.0 / 50.0</td>
+<td>50.0 / 25.0</td>
+<td><strong>100</strong> / 50.0</td>
+<td><strong>100</strong> / 50.0</td>
+</tr>
+</tbody>
+</table>
+<p>Observations:</p>
+<ul>
+<li><strong>JSNorm leads at patch level in nearly every bracket.</strong> The largest gains are in mid-sized bundles without
+    compartments: +22 to +26 points with 4–9 packages.</li>
+<li><strong>Bundles with 24+ packages</strong> are the hardest for every method.</li>
+<li>The 10–23 and 24+ brackets rest on 6 and 3 bundles, so they are indications only.</li>
+</ul>
+<h3>5.5 Correct by package and mean error (the paper's other metrics)</h3>
+<p>"Correct by package" counts each package once. "Mean error" is the mean distance between the detected and the true
+version at major / minor / patch (lower is better).</p>
+<table>
+<thead>
+<tr>
+<th>Dataset, mode</th>
+<th>Method</th>
+<th>Correct by pkg</th>
+<th>Mean error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top-50, compartments</td>
+<td>Aletheia</td>
+<td>92.03 / 85.63 / 82.14</td>
+<td>0.19 / 1.04 / 0.88</td>
+</tr>
+<tr>
+<td></td>
+<td>Emb. weight-spec</td>
+<td>90.61 / 78.88 / 72.31</td>
+<td>0.18 / 1.67 / 0.79</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>96.18 / 92.36 / 90.86</strong></td>
+<td><strong>0.06 / 0.23 / 0.17</strong></td>
+</tr>
+<tr>
+<td></td>
+<td>JSNorm τ 0.6</td>
+<td>96.18 / 92.03 / 88.12</td>
+<td>0.06 / 0.24 / 0.24</td>
+</tr>
+<tr>
+<td>Top-50, no compartments</td>
+<td>Aletheia</td>
+<td>87.40 / 74.85 / 70.30</td>
+<td>0.42 / 2.43 / 1.32</td>
+</tr>
+<tr>
+<td></td>
+<td>Emb. weight-spec</td>
+<td>88.88 / 76.96 / 69.01</td>
+<td>0.21 / 1.71 / 1.43</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>94.63 / 87.87 / 86.25</strong></td>
+<td><strong>0.13 / 1.18 / 0.29</strong></td>
+</tr>
+<tr>
+<td></td>
+<td>JSNorm τ 0.6</td>
+<td>93.67 / 87.06 / 82.77</td>
+<td>0.16 / 1.23 / 0.36</td>
+</tr>
+<tr>
+<td>DEBUN, no compartments</td>
+<td>Aletheia</td>
+<td>95.05 / 81.10 / 70.49</td>
+<td>0.67 / 0.76 / 0.37</td>
+</tr>
+<tr>
+<td></td>
+<td>Emb. weight-spec</td>
+<td>90.14 / 68.86 / 51.25</td>
+<td>1.91 / 3.13 / 0.91</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>99.45 / 87.46 / 84.35</strong></td>
+<td><strong>0.13 / 0.28 / 0.13</strong></td>
+</tr>
+<tr>
+<td></td>
+<td>JSNorm τ 0.6</td>
+<td>99.16 / 82.69 / 79.07</td>
+<td>0.35 / 0.33 / 0.42</td>
+</tr>
+</tbody>
+</table>
+<p>JSNorm's wrong answers are also closer to the truth: patch error is 3–5× lower than Aletheia's on top-50 and about
+3× lower on DEBUN.</p>
+<hr />
+<h2>6 Checks against leakage and errors</h2>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ground truth in detection?</td>
+<td>No. The source map is used only for scoring, and in compartments mode to pick the package's units (Aletheia does the same with compartments).</td>
+</tr>
+<tr>
+<td>Version strings in the code</td>
+<td>The package's own version literal is <code>⟨version⟩</code> in every unit. <code>JSNORM_MASK_VERSIONS=1</code> also masks every string that looks like a version: results unchanged.</td>
+</tr>
+<tr>
+<td>Random baseline</td>
+<td>Picking versions at random: 8.6 % correct.</td>
+</tr>
+<tr>
+<td>Fallbacks</td>
+<td>Only 3 instances had no selected unit, so all versions were returned.</td>
+</tr>
+<tr>
+<td>Same database</td>
+<td>Matched database: both methods see exactly the same versions.</td>
+</tr>
+<tr>
+<td>Ground truth independent of both methods</td>
+<td>It comes from the pnpm paths in the source map.</td>
+</tr>
+<tr>
+<td>Bundles without vectors (embeddings)</td>
+<td>3 bundles whose names contain <code>.bundle.</code> lost their vectors (fixed in <code>embeddings/match.py</code>, <code>rsplit</code>).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7 Latest experiment: the top-50 bundles rebuilt with other bundlers</h2>
+<p><strong>Question.</strong> Aletheia's lab bundles all come from one webpack setting without scope hoisting. Does JSNorm still work
+when the same packages are bundled by the other common bundlers, with scope hoisting, other minifiers, or no
+minification?</p>
+<p><strong>Setup</strong> (<code>projects/top-50-bundlers/</code>):</p>
+<ul>
+<li><code>build_all.py</code>: for each of the 158 lab bundles, install the same <code>package@version</code> with pnpm (exact version, no
+    scripts), then build it with every variant (<code>tools/build.mjs</code>).</li>
+<li>Entry for every variant: <code>import * as pkg0 from "&lt;pkg&gt;"; globalThis.__pkg0 = pkg0;</code>. That's Aletheia's import plus
+    one use, so bundlers that remove unused code keep the package.</li>
+<li>One output file per variant, with a source map. Bundlers with the highest share in Aletheia's web crawl: webpack ≫
+    rollup &gt; browserify &gt; esbuild &gt; parcel.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Bundler</th>
+<th>Minified</th>
+<th>Scope hoisting</th>
+<th>Unused code removed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>webpack-orig</td>
+<td>webpack 5.99.5</td>
+<td>terser</td>
+<td>no</td>
+<td>no (Aletheia's exact setting)</td>
+</tr>
+<tr>
+<td>webpack-hoist</td>
+<td>webpack 5.99.5</td>
+<td>terser</td>
+<td>yes (<code>concatenateModules</code>)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>webpack-nomin</td>
+<td>webpack 5.99.5</td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>rollup-min</td>
+<td>rollup 4 + node-resolve + commonjs + json</td>
+<td>terser</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>rollup-nomin</td>
+<td>rollup 4</td>
+<td>no</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>esbuild-min</td>
+<td>esbuild 0.25</td>
+<td>esbuild's own minifier</td>
+<td>yes (ES modules)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>esbuild-nomin</td>
+<td>esbuild 0.25</td>
+<td>no</td>
+<td>yes (ES modules)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Builds.</strong> 1,106 of 1,106 succeeded. Sizes compared with webpack-orig (median): about 0.99 for the minified
+variants, 1.9–2.5 for the unminified ones.</p>
+<p><strong>Tree shaking.</strong> It removes whole packages and parts of packages:</p>
+<ul>
+<li>rollup shrank 10 bundles to almost nothing (e.g. <code>@alma/widgets</code>: 357 bytes);</li>
+<li>esbuild shrank 3 bundles, webpack-hoist 2.</li>
+</ul>
+<p><strong>Ground truth.</strong> It comes from each variant's own source map, so package sets differ slightly. Example: esbuild
+drops <code>uuid</code>, <code>pdfjs-dist</code> and 6 others, and includes 8 that webpack's map did not list.</p>
+<p><strong>Running per variant</strong> (<code>run_aletheia.py</code>, <code>chain_seq.sh</code>, <code>jsnorm_variant.sh</code>):</p>
+<ol>
+<li><strong>Aletheia, original code:</strong> <code>pipeline/run.py batch --steps bundle,deps,detect,evaluate</code> with
+    <code>input_type: bundles</code>. It reuses the top-50 index read-only; nothing is downloaded or added.</li>
+<li><strong>JSNorm:</strong> <code>textcache.py --new-bundles &lt;variant's bundle units&gt;</code>, the same package-side normalised database. It
+    is scored with the same settings (functions ≥ 20 tokens, intersection, τ 0.8 / 0.6, matched database). For the new
+   variants the 20-token filter counts JSNorm tokens, since they have no embedding cache.</li>
+</ol>
+<p><strong>Reference: the original lab bundles scored the same way</strong> (20-token filter in JSNorm tokens):</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Instances</th>
+<th>Aletheia</th>
+<th>JSNorm τ 0.8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compartments</td>
+<td>356</td>
+<td>92.42 / 85.67 / 82.58, unique 28.09</td>
+<td><strong>95.22 / 91.85 / 90.17</strong>, unique 35.39</td>
+</tr>
+<tr>
+<td>No compartments</td>
+<td>434</td>
+<td>86.18 / 74.19 / 69.82, unique 28.57</td>
+<td><strong>92.86 / 86.87 / 84.10</strong>, unique 33.64</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Results: all 8 builds</strong> (matched database, Aletheia's own scoring). Correct is major / minor / patch in %. Mean
+error is the paper's metric: the mean distance between detected and true version, at major / minor / patch (lower
+is better). Ties is the mean number of versions returned.</p>
+<p><em>No compartments (whole bundle):</em></p>
+<table>
+<thead>
+<tr>
+<th>Build</th>
+<th>Instances</th>
+<th>Method</th>
+<th>Correct</th>
+<th>Correct by pkg</th>
+<th>Mean error</th>
+<th>Unique</th>
+<th>Ties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original lab bundles</td>
+<td>434</td>
+<td>Aletheia</td>
+<td>86.18 / 74.19 / 69.82</td>
+<td>87.40 / 74.85 / 70.30</td>
+<td>0.42 / 2.43 / 1.32</td>
+<td>28.6</td>
+<td>9.3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>93.78 / 87.56 / 85.25</strong></td>
+<td><strong>94.63 / 87.87 / 86.25</strong></td>
+<td><strong>0.13 / 1.18 / 0.29</strong></td>
+<td>33.4</td>
+<td>12.8</td>
+</tr>
+<tr>
+<td>webpack-orig</td>
+<td>355</td>
+<td>Aletheia</td>
+<td>91.55 / 78.59 / 75.77</td>
+<td>92.07 / 77.88 / 75.14</td>
+<td>0.31 / 1.70 / 1.18</td>
+<td>30.7</td>
+<td>10.6</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>96.62 / 91.27 / 89.01</strong></td>
+<td><strong>97.19 / 91.07 / 89.56</strong></td>
+<td><strong>0.06 / 0.85 / 0.16</strong></td>
+<td>36.6</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td>webpack-hoist</td>
+<td>392</td>
+<td>Aletheia</td>
+<td>88.78 / 79.59 / 75.26</td>
+<td>89.35 / 80.44 / 76.19</td>
+<td>0.34 / 1.06 / 0.98</td>
+<td>29.9</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>93.88 / 87.76 / 85.46</strong></td>
+<td><strong>94.73 / 88.29 / 86.91</strong></td>
+<td><strong>0.14 / 0.39 / 0.35</strong></td>
+<td>35.0</td>
+<td>12.1</td>
+</tr>
+<tr>
+<td>webpack-nomin</td>
+<td>418</td>
+<td>Aletheia</td>
+<td>81.82 / 67.22 / 63.64</td>
+<td>82.00 / 68.74 / 65.61</td>
+<td>0.47 / 1.78 / 2.26</td>
+<td>12.9</td>
+<td>16.1</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>92.34 / 87.08 / 83.97</strong></td>
+<td><strong>92.94 / 87.37 / 84.06</strong></td>
+<td><strong>0.19 / 0.76 / 0.34</strong></td>
+<td>20.6</td>
+<td>14.9</td>
+</tr>
+<tr>
+<td>rollup-min</td>
+<td>387</td>
+<td>Aletheia</td>
+<td>88.63 / 79.59 / 74.42</td>
+<td>88.76 / 79.97 / 74.57</td>
+<td>0.29 / 1.06 / 1.19</td>
+<td>27.7</td>
+<td>11.5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>94.57 / 88.63 / 86.30</strong></td>
+<td><strong>95.19 / 88.78 / 86.97</strong></td>
+<td><strong>0.12 / 0.36 / 0.35</strong></td>
+<td>35.1</td>
+<td>11.6</td>
+</tr>
+<tr>
+<td>rollup-nomin</td>
+<td>387</td>
+<td>Aletheia</td>
+<td>85.01 / 72.09 / 67.96</td>
+<td>85.52 / 73.31 / 69.91</td>
+<td>0.44 / 1.52 / 2.08</td>
+<td>14.0</td>
+<td>18.3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>94.06 / 88.37 / 85.53</strong></td>
+<td><strong>94.76 / 88.51 / 85.74</strong></td>
+<td><strong>0.11 / 0.69 / 0.39</strong></td>
+<td>20.9</td>
+<td>16.8</td>
+</tr>
+<tr>
+<td>esbuild-min</td>
+<td>409</td>
+<td>Aletheia</td>
+<td>85.33 / 75.06 / 69.19</td>
+<td>85.41 / 75.20 / 69.97</td>
+<td>0.42 / 1.22 / 1.16</td>
+<td>23.0</td>
+<td>10.8</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>91.93 / 85.82 / 82.64</strong></td>
+<td><strong>91.92 / 85.29 / 81.98</strong></td>
+<td><strong>0.18 / 0.49 / 0.41</strong></td>
+<td>24.7</td>
+<td>13.0</td>
+</tr>
+<tr>
+<td>esbuild-nomin</td>
+<td>410</td>
+<td>Aletheia</td>
+<td>81.71 / 69.27 / 65.37</td>
+<td>82.15 / 69.76 / 66.06</td>
+<td>0.49 / 1.49 / 1.48</td>
+<td>10.5</td>
+<td>18.3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>93.41 / 88.78 / 84.88</strong></td>
+<td><strong>94.28 / 89.18 / 85.03</strong></td>
+<td><strong>0.17 / 0.70 / 0.42</strong></td>
+<td>20.2</td>
+<td>15.0</td>
+</tr>
+</tbody>
+</table>
+<p>JSNorm τ 0.6 gives 2–4 fewer patch points than τ 0.8 and 5–11 more unique answers in every build (full numbers in
+<code>projects/top-50-bundlers/jsnorm/&lt;build&gt;/match/eval-*-tau0.6/</code>).</p>
+<p><em>Compartments</em> (only the webpack builds and esbuild-min have enough compartments; rollup and esbuild-nomin have
+3–12 instances):</p>
+<table>
+<thead>
+<tr>
+<th>Build</th>
+<th>Instances</th>
+<th>Method</th>
+<th>Correct</th>
+<th>Correct by pkg</th>
+<th>Mean error</th>
+<th>Unique</th>
+<th>Ties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original lab bundles</td>
+<td>356</td>
+<td>Aletheia</td>
+<td>92.42 / 85.67 / 82.58</td>
+<td>92.03 / 85.63 / 82.14</td>
+<td>0.19 / 1.04 / 0.88</td>
+<td>28.1</td>
+<td>18.5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>95.51 / 92.13 / 90.45</strong></td>
+<td><strong>96.18 / 92.36 / 90.86</strong></td>
+<td><strong>0.06 / 0.23 / 0.17</strong></td>
+<td>35.7</td>
+<td>15.5</td>
+</tr>
+<tr>
+<td>webpack-orig</td>
+<td>286</td>
+<td>Aletheia</td>
+<td>94.76 / 87.06 / 84.27</td>
+<td>94.21 / 86.64 / 83.33</td>
+<td>0.17 / 0.79 / 0.97</td>
+<td>29.4</td>
+<td>20.4</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>97.55 / 94.06 / 93.01</strong></td>
+<td><strong>97.93 / 93.80 / 92.98</strong></td>
+<td><strong>0.03 / 0.22 / 0.09</strong></td>
+<td>38.1</td>
+<td>16.9</td>
+</tr>
+<tr>
+<td>webpack-hoist</td>
+<td>166</td>
+<td>Aletheia</td>
+<td>95.18 / <strong>92.17 / 90.36</strong></td>
+<td>95.58 / <strong>92.52 / 90.82</strong></td>
+<td>0.08 / 0.50 / <strong>0.11</strong></td>
+<td>31.3</td>
+<td>29.1</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>JSNorm τ 0.8</td>
+<td>95.18 / 89.76 / 89.16</td>
+<td><strong>95.92</strong> / 90.82 / 90.14</td>
+<td>0.08 / <strong>0.33</strong> / 0.23</td>
+<td><strong>43.4</strong></td>
+<td><strong>5.2</strong></td>
+</tr>
+<tr>
+<td>webpack-nomin</td>
+<td>84</td>
+<td>Aletheia</td>
+<td>98.81 / <strong>97.62 / 97.62</strong></td>
+<td>98.67 / <strong>97.33 / 97.33</strong></td>
+<td>0.01 / <strong>0.26 / 0.00</strong></td>
+<td>6.0</td>
+<td><strong>121.2</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>JSNorm τ 0.8</td>
+<td>98.81 / 91.67 / 89.29</td>
+<td>98.67 / 90.67 / 88.00</td>
+<td>0.01 / 0.31 / 0.31</td>
+<td><strong>41.7</strong></td>
+<td>10.0</td>
+</tr>
+<tr>
+<td>esbuild-min</td>
+<td>218</td>
+<td>Aletheia</td>
+<td>91.74 / 89.91 / 84.86</td>
+<td>92.16 / 91.08 / 86.22</td>
+<td>0.16 / 0.46 / 0.29</td>
+<td>20.6</td>
+<td>14.8</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>JSNorm τ 0.8</strong></td>
+<td><strong>92.66 / 90.37 / 88.53</strong></td>
+<td><strong>93.51 / 91.35 / 89.19</strong></td>
+<td><strong>0.12 / 0.07 / 0.18</strong></td>
+<td>27.1</td>
+<td>7.9</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Without compartments, JSNorm wins every accuracy metric in all 8 builds.</strong> Patch lead: +11.9 (rollup-min) to
+    +20.3 (webpack-nomin). Its mean error is lower at every level.</li>
+<li><strong>JSNorm is stable across bundlers:</strong> 82.6–89.0 patch. <strong>Aletheia drops</strong> from 75.8 (webpack-orig) to 63.6–68.0 on
+    unminified builds (webpack-nomin, rollup-nomin, esbuild-nomin).</li>
+<li><strong>Exceptions, both with compartments:</strong><ul>
+<li><strong>webpack-hoist:</strong> Aletheia is ahead on minor/patch (+2.4 / +1.2), with 29 ties against JSNorm's 5. JSNorm has
+far more unique answers (43 % vs 31 %).</li>
+<li><strong>webpack-nomin (84 instances):</strong> Aletheia reaches 97.6 patch, but by returning <strong>121 versions on average</strong>,
+i.e. almost every version of the package. Only 6 % of its answers are unique, against JSNorm's 42 %.</li>
+</ul>
+</li>
+<li><strong>The rebuild has fewer instances than the original lab bundles.</strong> pnpm resolves the <em>dependencies</em> of each
+    package to today's versions (e.g. <code>@babel/runtime@7.29.19</code>), and some of those are newer than the index. An
+  instance counts only if its true version is in the database, so these drop out for both methods equally. The main
+  packages are pinned to the lab versions.</li>
+</ul>
+<p><strong>What the normalisation contributes: rudimentary vs JSNorm (esbuild-nomin, no compartments, 410 instances).</strong>
+<code>JSNORM_LEVEL=raw</code> keeps the tokens exactly as written; only whitespace and comments are ignored. Everything else is
+unchanged: 3-grams, Dice, candidates, intersection, ≥ 20 tokens.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Correct</th>
+<th>Mean error</th>
+<th>Unique</th>
+<th>Ties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aletheia</td>
+<td>81.71 / 69.27 / 65.37</td>
+<td>0.49 / 1.49 / 1.48</td>
+<td>10.5</td>
+<td>18.3</td>
+</tr>
+<tr>
+<td>Raw tokens τ 0.8</td>
+<td>93.17 / 89.76 / 87.07</td>
+<td>–</td>
+<td>15.9</td>
+<td>27.8</td>
+</tr>
+<tr>
+<td>Raw tokens τ 0.6</td>
+<td>89.27 / 81.95 / 79.51</td>
+<td>–</td>
+<td>28.5</td>
+<td>13.8</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.8</td>
+<td>93.41 / 88.78 / 84.88</td>
+<td>0.17 / 0.70 / 0.42</td>
+<td>20.2</td>
+<td>15.0</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.6</td>
+<td>91.22 / 85.85 / 81.71</td>
+<td>0.22 / 0.71 / 0.41</td>
+<td>32.0</td>
+<td>9.3</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.9</td>
+<td>94.39 / 89.27 / 85.37</td>
+<td>–</td>
+<td>14.6</td>
+<td>19.8</td>
+</tr>
+<tr>
+<td>JSNorm τ 0.95</td>
+<td>96.83 / 93.90 / 92.20</td>
+<td>–</td>
+<td>11.0</td>
+<td>33.1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>
+<p>On this build, <strong>most of the gain over Aletheia comes from function-level matching and intersection</strong>, not from
+    the normalisation. esbuild-nomin is not minified: bundle and package functions both keep their original names,
+  so raw tokens already match.</p>
+</li>
+<li>
+<p><strong>JSNorm gives more precise answers at equal accuracy.</strong> At about the same ties (raw τ 0.6: 13.8, JSNorm τ 0.8:
+    15.0), JSNorm is +5.4 patch points ahead. Raw's 87.07 at τ 0.8 comes with almost twice as many ties (27.8).
+  JSNorm at τ 0.95 reaches 92.20 with 33 ties.</p>
+</li>
+<li>
+<p><strong>The decisive test of the normalisation is still open:</strong> raw vs JSNorm on a <em>minified</em> build, where the bundle's
+    names are mangled and the package's are not.</p>
+</li>
+</ul>
+<p><strong>Aletheia's paper (Table 2, its full lab set and 2,516 real-world pnpm bundles), for reference:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Correct</th>
+<th>Correct by pkg</th>
+<th>Mean error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lab</td>
+<td>97.3 / 90.1 / 87.0</td>
+<td>95.8 / 90.5 / 87.2</td>
+<td>0.05 / 0.64 / 0.26</td>
+</tr>
+<tr>
+<td>Lab, no compartments</td>
+<td>94.1 / 85.4 / 81.8</td>
+<td>92.0 / 84.9 / 81.0</td>
+<td>0.20 / 1.06 / 0.40</td>
+</tr>
+<tr>
+<td>Real world</td>
+<td>93.9 / 86.7 / 82.1</td>
+<td>92.6 / 82.8 / 77.0</td>
+<td>0.10 / 1.81 / 0.45</td>
+</tr>
+<tr>
+<td>Real world, no compartments</td>
+<td>92.3 / 82.1 / 77.1</td>
+<td>89.7 / 76.7 / 70.4</td>
+<td>0.15 / 2.02 / 0.76</td>
+</tr>
+</tbody>
+</table>
+<p>On DEBUN (real world, no compartments), Aletheia in our run gets 94.48 / 81.60 / 74.23, close to the paper's
+real-world figure without compartments. JSNorm τ 0.8 gets 97.55 / 92.64 / 89.57 with mean error 0.13 / 0.28 / 0.13.
+The datasets differ, so this is an indication only.</p>
+<p><strong>Known limits of JSNorm, candidates for further normalisation:</strong></p>
+<ul>
+<li>webpack interop calls (<code>(0, r.A)(e)</code>) vs direct calls after scope hoisting;</li>
+<li>compressed vs uncompressed control flow (<code>a &amp;&amp; b()</code> vs <code>if (a) { b() }</code>): compress the bundle side with swc as
+    well;</li>
+<li>esbuild's minifier idioms (<code>typeof x &gt; "u"</code>);</li>
+<li>operand order (<code>void 0 !== a</code> vs <code>a !== void 0</code>);</li>
+<li>quoted keys;</li>
+<li>declaration merging;</li>
+<li>bundler helper functions;</li>
+<li>arrow vs <code>function</code>;</li>
+<li>ES5 transpilation (not yet in the variants).</li>
+</ul>
+<hr />
+<h2>8 Experimental JSNorm and an all-files index</h2>
+<p><em>Experiment of 13 December 2026. The main results above are unchanged; this section tests two changes on subsets.</em></p>
+<h3>8.1 What was changed</h3>
+<p><strong>Experimental JSNorm</strong> = Aletheia's own swc minification (<code>jsc.minify.compress</code>, <code>unsafe</code>, default target ES5,
+<strong>no mangling</strong>) applied to <strong>both</strong> sides, then JSNorm. Until now only the package side went through swc. The
+bundle side kept the site's minifier output (ES2015+ arrows, <code>const</code>, shorthand, a different operand order), so
+some identical functions normalised to different texts. Mangling was tested as well and gave identical results,
+so it is left out.</p>
+<p><strong>All-files index</strong> = the units come from <strong>every</strong> <code>.js / .mjs / .cjs</code> file of each version (<code>node_modules</code>
+skipped), instead of the files Aletheia's <code>fileSelector()</code> picks. For three.js (356 versions, too large in memory)
+the files were chosen by hand: <code>build/</code>, root <code>*.js</code>, <code>examples/js(m)/</code> without <code>libs/</code>.</p>
+<h3>8.2 Why: the compartments failures</h3>
+<p>On the top-50 bundles with compartments, JSNorm lost to Aletheia on 19 packages (18 failures on the original
+bundles, 11 on webpack-hoist). Three causes:</p>
+<ol>
+<li><strong>Aletheia ties over almost all versions</strong> and counts this as correct (instantsearch.js 406 of 406,
+    media-chrome 173 of 173, sortablejs 38 of 38).</li>
+<li><strong>The selected files miss code of the true version</strong> (media-chrome 4.19.5: 44 units from the selected file vs
+    761 in the package; preact 10.29.8: 54 vs 274). JSNorm then finds a neighbouring version.</li>
+<li><strong>Normalisation gaps</strong> between the two sides: shorthand properties, scope-name reuse, operand order, ES2015 vs
+    ES5. These are what swc on both sides removes.</li>
+</ol>
+<h3>8.3 Top-50, the 19 problem packages (patch % / mean tied versions / % unique answers)</h3>
+<table>
+<thead>
+<tr>
+<th>Build</th>
+<th>Mode</th>
+<th>n</th>
+<th>Aletheia</th>
+<th>JSNorm</th>
+<th>JSNorm, all files</th>
+<th><strong>Experimental JSNorm, all files</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original</td>
+<td>compartments</td>
+<td>24</td>
+<td>87.5 / 22.4 / 25.0</td>
+<td>12.5 / 3.3 / 4.2</td>
+<td>62.5 / 3.0 / 29.2</td>
+<td><strong>83.3 / 1.9 / 50.0</strong></td>
+</tr>
+<tr>
+<td>original</td>
+<td>no compartments</td>
+<td>24</td>
+<td>62.5 / 6.0 / 20.8</td>
+<td>20.8 / 2.1 / 20.8</td>
+<td>66.7 / 2.9 / 37.5</td>
+<td><strong>75.0 / 2.0 / 45.8</strong></td>
+</tr>
+<tr>
+<td>webpack-hoist</td>
+<td>compartments</td>
+<td>12</td>
+<td>100.0 / 59.5 / 0.0</td>
+<td>8.3 / 2.6 / 8.3</td>
+<td>58.3 / 4.2 / 16.7</td>
+<td><strong>83.3 / 2.0 / 41.7</strong></td>
+</tr>
+<tr>
+<td>webpack-hoist</td>
+<td>no compartments</td>
+<td>20</td>
+<td>55.0 / 3.8 / 30.0</td>
+<td>25.0 / 2.0 / 25.0</td>
+<td>70.0 / 2.5 / 45.0</td>
+<td><strong>80.0 / 1.4 / 55.0</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The all-files index fixed 38 instances and broke none. Experimental JSNorm added another +8 to +25 points.</li>
+<li>Experimental JSNorm gives <strong>the most unique answers and the fewest ties</strong> in every row. Aletheia's 100 % on
+    webpack-hoist comes with 59.5 tied versions on average and no unique answer.</li>
+<li>Still wrong: @emotion/sheet, parchment, @emotion/react; preact and d3-force without compartments (d3-path: the
+    mermaid bundle contains two versions of it, 3.1.1 and 1.0.9, a limit of the evaluation).</li>
+<li>Projected onto all instances (the other packages were already correct): original + compartments about 96,
+    webpack-hoist + compartments about 97, original without compartments about 89 patch %. Aletheia: 83.4 / 92.0 /
+  70.3. <em>Estimate only; the full top-50 run with experimental JSNorm is still to be done.</em></li>
+</ul>
+<h3>8.4 DEBUN, no compartments (163 instances; correct major / minor / patch, % unique, mean ties)</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Index</th>
+<th>τ 0.8</th>
+<th>τ 0.6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aletheia</td>
+<td>selected files</td>
+<td>94.48 / 81.60 / 74.23, 38.0, 3.12</td>
+<td>same</td>
+</tr>
+<tr>
+<td>JSNorm</td>
+<td>selected files</td>
+<td>97.55 / 92.64 / <strong>89.57</strong>, 31.3, 4.74</td>
+<td>96.32 / 90.18 / <strong>85.89</strong>, 38.0, 3.21</td>
+</tr>
+<tr>
+<td><strong>Experimental JSNorm</strong></td>
+<td>selected files</td>
+<td>97.55 / 92.02 / <strong>89.57</strong>, <strong>35.6</strong>, <strong>3.26</strong></td>
+<td>95.71 / 90.18 / <strong>85.89</strong>, <strong>39.3</strong>, <strong>2.91</strong></td>
+</tr>
+<tr>
+<td>Experimental JSNorm</td>
+<td>all files</td>
+<td>94.48 / 87.12 / 80.98, 38.0, 2.87</td>
+<td>87.73 / 78.53 / 71.78, 38.0, 2.53</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>On the same files, experimental JSNorm is as accurate as JSNorm and more precise</strong>: ties 4.74 → 3.26 and
+    unique answers 31 % → 36 % at τ 0.8. It never lost accuracy at patch level in any comparison.</li>
+<li><strong>The all-files index hurts on DEBUN</strong> (−8.6 patch points at τ 0.8; 18 instances worse, 5 better). DEBUN's index
+    already held the right served files (CDN builds); the extra files are mostly <strong>copies of other libraries</strong>:
+  react's old releases ship <code>vendor/jquery</code>, <code>vendor/mocha</code>, <code>vendor/chai</code> and <code>externalDocs/</code> (saved web pages);
+  backbone 1.3.0 ships <code>test/vendor/</code> (jQuery, underscore, QUnit); jquery-ui ships several pre-minified builds per
+  version. Without compartments the site's own jQuery then also votes for "backbone 1.3.0" or "react 0.6".</li>
+</ul>
+<h3>8.5 Conclusions</h3>
+<ul>
+<li><strong>Experimental JSNorm (swc on both sides) is an improvement on every dataset tested</strong> and should replace plain
+    JSNorm.</li>
+<li><strong>The file choice depends on the dataset.</strong> More files help where the selected files miss code (top-50, modern
+    npm packages) and hurt where they add vendored, test and documentation code (DEBUN, older packages).</li>
+<li>Next steps:<ol>
+<li>the all-files index <strong>without</strong> <code>vendor/</code>, <code>test(s)/</code>, <code>docs/</code>, <code>externalDocs/</code>, <code>examples/</code>, <code>libs/</code>,
+ <code>bower_components/</code> (no re-extraction needed: each unit records its file);</li>
+<li><strong>first-publisher ownership</strong> of functions found in several packages (the earliest-published package owns
+ the function; copies elsewhere count only for the owner);</li>
+<li>experimental JSNorm on the full top-50 dataset with the selected files, for exact numbers.</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h2>9 Files</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normaliser</td>
+<td><code>embeddings/jsnorm.mjs</code></td>
+</tr>
+<tr>
+<td>Text similarity cache, per package; <code>--dedup</code>, <code>--new-bundles</code></td>
+<td><code>embeddings/textcache.py</code></td>
+</tr>
+<tr>
+<td>Deduplicated dataset</td>
+<td><code>embeddings/jsnorm_dedup.py</code></td>
+</tr>
+<tr>
+<td>Detection methods (intersection, weight)</td>
+<td><code>embeddings/simcache_grid.py</code> (<code>detect</code>)</td>
+</tr>
+<tr>
+<td>Evaluation with Aletheia's own scoring (matched database, weight-spec)</td>
+<td><code>embeddings/eval_aletheia.py</code></td>
+</tr>
+<tr>
+<td>Embedding similarity cache</td>
+<td><code>embeddings/simcache.py</code></td>
+</tr>
+<tr>
+<td>Unit extraction (packages / bundles)</td>
+<td><code>pipeline/js/extract_units_aletheia.mjs</code>, <code>extract_units.mjs</code>, <code>extract_bundle_units.mjs</code></td>
+</tr>
+<tr>
+<td>Minification of package units (Aletheia's swc settings)</td>
+<td><code>pipeline/js/minify_units.mjs</code></td>
+</tr>
+<tr>
+<td>Bundler variants</td>
+<td><code>projects/top-50-bundlers/tools/build.mjs</code>, <code>build_all.py</code>, <code>run_aletheia.py</code>, <code>chain_seq.sh</code>, <code>jsnorm_variant.sh</code></td>
+</tr>
+<tr>
+<td>JSNorm results, top-50</td>
+<td><code>projects/top-50/jsnorm/match/eval-*</code>, <code>projects/top-50/jsnorm-dedup/match/eval-*</code></td>
+</tr>
+<tr>
+<td>JSNorm results, DEBUN</td>
+<td><code>projects/debun/jsnorm/match/eval-*</code>, <code>projects/debun/jsnorm-dedup/match/eval-*</code></td>
+</tr>
+<tr>
+<td>Deduplicated datasets</td>
+<td><code>projects/top-50/jsnorm-dataset-dedup/</code>, <code>projects/debun/jsnorm-dataset-dedup/</code></td>
+</tr>
+<tr>
+<td>Embedding results (weight-spec)</td>
+<td><code>hpc_results/embed_runs_af/match/eval-aletheia-matched-tokens-spec/</code>, <code>projects/debun/marvin-results/embed_runs_debun/match/eval-aletheia-matched-tokens-spec/</code></td>
+</tr>
+<tr>
+<td>Experimental JSNorm, all-files index (top-50, 19 packages)</td>
+<td><code>projects/top-50-allfiles/</code> (<code>extract_all.mjs</code>, <code>expjsnorm/</code>, <code>rematch-exp.md</code>)</td>
+</tr>
+<tr>
+<td>Experimental JSNorm, DEBUN</td>
+<td><code>projects/debun/jsnorm-exp/</code> (selected files), <code>projects/debun/jsnorm-exp-allfiles/</code> (all files)</td>
+</tr>
+<tr>
+<td>Bundler-variant results</td>
+<td><code>projects/top-50-bundlers/out/&lt;variant&gt;/</code> (Aletheia), <code>projects/top-50-bundlers/jsnorm/&lt;variant&gt;/</code> (JSNorm)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Appendix A: <code>embeddings/jsnorm.mjs</code> (complete)</h2>
+<pre><code class="language-javascript">// JSNorm: bring a JavaScript function to one canonical shape, so that the same function minified by different tools
+// (package side: swc compress, names kept; bundle side: the site's minifier, names mangled) gives the same text.
+//
+//   - nested functions folded by the unit extractor (&quot;⟨fn⟩&quot;) become &quot;{}&quot;
+//   - local names (variables, parameters, functions) -&gt; v0, v1, ... in order of first occurrence; property names
+//     (after &quot;.&quot; / &quot;?.&quot;) and object keys (&quot;{a:&quot; / &quot;,a:&quot;) are kept, since minifiers do not mangle them
+//   - global built-ins (Object, Error, document, ...) kept; &quot;new&quot; dropped before Error / Array / Object / ...
+//   - a function's own name dropped; === / !== written as == / != (minifiers swap them when types are known)
+//   - true / false -&gt; !0 / !1, undefined -&gt; void 0 (what minifiers write)
+//   - strings re-quoted canonically (&quot;...&quot;), numbers written as their value (1e3 = 1000, .5 = 0.5)
+//   - tokens joined by single spaces (whitespace and semicolon placement no longer matter)
+//
+// stdin: JSON lines {&quot;id&quot;, &quot;text&quot;}; stdout: JSON lines {&quot;id&quot;, &quot;norm&quot;, &quot;ntok&quot;}.
+// Usage: node embeddings/jsnorm.mjs &lt; units.jsonl &gt; norm.jsonl
+import { createRequire } from &quot;node:module&quot;;
+import readline from &quot;node:readline&quot;;
+
+const require = createRequire(import.meta.url);
+const acorn = require(&quot;acorn&quot;);
+const tt = acorn.tokTypes;
+// global built-ins (not names libraries also use for locals, like self / document): never mangled by minifiers, so kept as they are (more information than a canonical name)
+const GLOBALS = new Set((&quot;Object Array Function String Number Boolean Symbol BigInt Math JSON Date RegExp Promise Map Set &quot; +
+  &quot;WeakMap WeakSet Proxy Reflect Error TypeError RangeError SyntaxError ReferenceError EvalError URIError parseInt &quot; +
+  &quot;parseFloat isNaN isFinite NaN Infinity encodeURIComponent decodeURIComponent encodeURI decodeURI&quot;).split(&quot; &quot;));
+// &quot;new&quot; is dropped before these (swc and terser write Error(...) for new Error(...))
+const NEW_OPTIONAL = new Set(&quot;Error TypeError RangeError SyntaxError ReferenceError EvalError URIError Array Object Function RegExp&quot;.split(&quot; &quot;));
+
+// JSNORM_MASK_VERSIONS=1: strings that contain a version number (&quot;3.0.0&quot;) become &quot;&lt;ver&gt;&quot; (leakage check: the
+// version a library writes into its own code must not be what finds the version)
+const MASK_VERSIONS = process.env.JSNORM_MASK_VERSIONS === &quot;1&quot;;
+const VERSION_RE = /\d+\.\d+(\.\d+)?/;
+
+export function jsnorm(text) {
+  const src = text.replaceAll(&quot;⟨fn⟩&quot;, &quot;{}&quot;);
+  const toks = [];
+  try {
+    for (const t of acorn.tokenizer(src, { ecmaVersion: &quot;latest&quot;, allowHashBang: true, allowReturnOutsideFunction: true })) toks.push(t);
+  } catch {
+    // not tokenizable (rare): whitespace-collapsed text
+    return { norm: src.replace(/\s+/g, &quot; &quot;).trim(), ntok: src.split(/\s+/).length };
+  }
+  const names = new Map();
+  const out = [];
+  for (let i = 0; i &lt; toks.length; i++) {
+    const t = toks[i], prev = toks[i - 1], next = toks[i + 1];
+    const ty = t.type;
+    if (ty === tt._new &amp;&amp; next &amp;&amp; next.type === tt.name &amp;&amp; NEW_OPTIONAL.has(next.value)) continue;
+    // the function's own name (function f(...) / function* f(...)) is dropped: one tool keeps it, the other not
+    if (ty === tt.name &amp;&amp; prev &amp;&amp; (prev.type === tt._function || (prev.type === tt.star &amp;&amp; toks[i - 2]?.type === tt._function))
+        &amp;&amp; next &amp;&amp; next.type === tt.parenL) continue;
+    if (ty === tt.equality) { out.push(t.value.length === 3 ? t.value.slice(0, 2) : t.value); continue; }
+    if (ty === tt.name) {
+      const v = t.value;
+      const isProp = prev &amp;&amp; (prev.type === tt.dot || prev.type === tt.questionDot);
+      const isKey = prev &amp;&amp; (prev.type === tt.braceL || prev.type === tt.comma) &amp;&amp; next &amp;&amp; next.type === tt.colon;
+      if (isProp || isKey) out.push(v);
+      else if (v === &quot;undefined&quot;) out.push(&quot;void&quot;, &quot;0&quot;);
+      else if (GLOBALS.has(v)) out.push(v);
+      else {
+        if (!names.has(v)) names.set(v, &quot;v&quot; + names.size);
+        out.push(names.get(v));
+      }
+    } else if (ty === tt._true) out.push(&quot;!&quot;, &quot;0&quot;);
+    else if (ty === tt._false) out.push(&quot;!&quot;, &quot;1&quot;);
+    else if (ty === tt.string) out.push(MASK_VERSIONS &amp;&amp; VERSION_RE.test(t.value) ? '&quot;&lt;ver&gt;&quot;' : JSON.stringify(t.value));
+    else if (ty === tt.num) out.push(typeof t.value === &quot;bigint&quot; ? t.value + &quot;n&quot; : String(t.value));
+    else if (ty === tt.regexp) out.push(src.slice(t.start, t.end));
+    else if (ty === tt.template || ty === tt.invalidTemplate) out.push(JSON.stringify(t.value ?? &quot;&quot;));
+    else if (ty.keyword) out.push(ty.keyword);
+    else if (ty.label === &quot;privateId&quot;) out.push(&quot;#&quot; + t.value);
+    else out.push(src.slice(t.start, t.end));
+  }
+  return { norm: out.join(&quot; &quot;), ntok: out.length };
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
+  for await (const line of rl) {
+    if (!line.trim()) continue;
+    const r = JSON.parse(line);
+    process.stdout.write(JSON.stringify({ id: r.id, ...jsnorm(r.text ?? &quot;&quot;) }) + &quot;\n&quot;);
+  }
+}
+</code></pre>
+<h2>Appendix B: text similarity (from <code>embeddings/textcache.py</code>)</h2>
+<pre><code class="language-python">def grams(kind: int, norm: str) -&gt; np.ndarray:
+    &quot;&quot;&quot;Sorted unique 32-bit hashes of the token 3-grams (the kind is part of every hash: kinds never match).&quot;&quot;&quot;
+    t = norm.split(&quot; &quot;)
+    if len(t) &lt; N:
+        g = {hash((kind, norm)) &amp; MASK}
+    else:
+        g = {hash((kind, t[i], t[i + 1], t[i + 2])) &amp; MASK for i in range(len(t) - N + 1)}
+    return np.fromiter(sorted(g), np.uint32, len(g))
+
+
+def run_jsnorm(src: Path, dst: Path) -&gt; None:
+    if dst.exists():
+        return
+    tmp = dst.with_suffix(&quot;.tmp&quot;)
+    with open(src, &quot;rb&quot;) as fi, open(tmp, &quot;wb&quot;) as fo:
+        subprocess.run([str(NODE), str(HERE / &quot;jsnorm.mjs&quot;)], stdin=fi, stdout=fo, check=True)
+    os.replace(tmp, dst)
+
+
+def read_norm(path: Path, want: set | None = None) -&gt; dict[str, str]:
+    out = {}
+    with open(path, &quot;rb&quot;) as fh:
+        for line in fh:          # binary lines: only &quot;\n&quot; separates records (texts may hold U+2028)
+            if line.strip():
+                r = json.loads(line)
+                if want is None or r[&quot;id&quot;] in want:
+                    out[r[&quot;id&quot;]] = r[&quot;norm&quot;]
+    return out
+
+
+class PackageText:
+    &quot;&quot;&quot;One package's rows: their 3-gram sets (CSR), an exact-text lookup and an inverted index of sampled 3-grams.&quot;&quot;&quot;
+
+    def __init__(self, rows: np.ndarray, kinds: np.ndarray, norms: list[str], sample: int):
+        self.rows = rows
+        sets = [grams(int(k), n) for k, n in zip(kinds, norms)]
+        self.ptr = np.zeros(len(sets) + 1, np.int64)
+        self.ptr[1:] = np.cumsum([len(s) for s in sets])
+        self.g = np.concatenate(sets) if sets else np.zeros(0, np.uint32)
+        del sets
+        self.size = np.diff(self.ptr).astype(np.float32)
+        eh = np.fromiter((hash((int(k), n)) for k, n in zip(kinds, norms)), np.int64, len(norms))
+        self.eorder = np.argsort(eh, kind=&quot;stable&quot;)
+        self.eh = eh[self.eorder]
+        local = np.repeat(np.arange(len(rows), dtype=np.uint32), np.diff(self.ptr))
+        keep = (self.g % sample) == 0
+        packed = (self.g[keep].astype(np.uint64) &lt;&lt; np.uint64(32)) | local[keep].astype(np.uint64)
+        del local, keep
+        packed.sort()
+        h = (packed &gt;&gt; np.uint64(32)).astype(np.uint32)
+        self.post = (packed &amp; np.uint64(MASK)).astype(np.int32)
+        del packed
+        self.uh, self.ustart, cnt = np.unique(h, return_index=True, return_counts=True)
+        self.ucnt = cnt
+        self.sample = sample
+
+    def match(self, kind: int, norm: str, topk: int) -&gt; list[tuple[int, float]]:
+        &quot;&quot;&quot;[(local row, Dice similarity)] for one normalised bundle unit.&quot;&quot;&quot;
+        q = grams(kind, norm)
+        e = hash((kind, norm))
+        a, b = np.searchsorted(self.eh, [e, e + 1])
+        cand = set(self.eorder[a:b].tolist())
+        qs = q[(q % self.sample) == 0]
+        if len(qs):
+            i = np.searchsorted(self.uh, qs)
+            ok = i &lt; len(self.uh)
+            i, qv = i[ok], qs[ok]
+            i = i[self.uh[i] == qv]
+            i = i[self.ucnt[i] &lt;= MAX_DF]
+            if len(i):
+                ps = np.concatenate([self.post[s:s + c] for s, c in zip(self.ustart[i], self.ucnt[i])])
+                u, c = np.unique(ps, return_counts=True)
+                if len(u) &gt; topk:
+                    est = c / (len(qs) + self.size[u] / self.sample)
+                    u = u[np.argpartition(-est, topk)[:topk]]
+                cand.update(u.tolist())
+        out = []
+        for r in cand:
+            o = self.g[self.ptr[r]:self.ptr[r + 1]]
+            inter = np.intersect1d(q, o, assume_unique=True).size
+            out.append((r, 2 * inter / (len(q) + len(o))))
+        return out
+
+# ... per package (package_job):
+def package_job(name: str) -&gt; str:
+    index, work, pairs, a = G[&quot;index&quot;], G[&quot;work&quot;], G[&quot;pairs&quot;], G[&quot;args&quot;]
+    t0 = time.time()
+    p = index.pkg_of[name]
+    rows = index.rows_of_package(p)
+    ids = [str(x) for x in index.row_id[rows]]
+    stem = name.replace(&quot;/&quot;, &quot;+&quot;)
+    norm = read_norm(work / &quot;norm-units&quot; / f&quot;{stem}.norm.jsonl&quot;, set(ids))
+    miss = [i for i in ids if i not in norm]
+    if miss:
+        raise SystemExit(f&quot;{name}: {len(miss)} index units without text (e.g. {miss[0]})&quot;)
+    v0, nv = int(index.pkg_ver_start[p]), index.n_versions(p)
+    kinds, texts = index.row_kind[rows], [norm[i] for i in ids]
+    del norm
+
+    def vers(r):   # local version indices of index row r
+        return index.ver_idx[index.ver_ptr[r]:index.ver_ptr[r + 1]].astype(np.int64) - v0
+
+    if a.dedup:   # one entry per distinct (kind, normalised text); its versions = those of all its rows
+        first, grp = {}, np.empty(len(rows), np.int64)
+        for i, (k, t) in enumerate(zip(kinds, texts)):
+            grp[i] = first.setdefault((int(k), t), len(first))
+        rep = np.full(len(first), -1, np.int64)
+        for i in range(len(rows) - 1, -1, -1):
+            rep[grp[i]] = i            # the first row of each entry represents it (its row is reported)
+        ev = [[] for _ in range(len(first))]
+        for i, r in enumerate(rows):
+            ev[grp[i]].append(vers(r))
+        ent_vers = [np.unique(np.concatenate(x)) for x in ev]
+        del ev, first, grp
+        ent_rows, kinds, texts = rows[rep], kinds[rep], [texts[i] for i in rep]
+    else:
+        ent_rows, ent_vers = rows, None
+    pt = PackageText(ent_rows, kinds, texts, a.sample if len(rows) &gt; a.sample_above else 1)
+    del texts
+    best_rows = set()
+    for bid, j in pairs[name]:
+        dst = work / &quot;partial&quot; / f&quot;{bid}__{j}.npz&quot;
+        if dst.exists():
+            best_rows.update(int(r) for r in np.load(dst)[&quot;row&quot;] if r &gt;= 0)
+            continue
+        z = np.load(work / &quot;emb&quot; / f&quot;{bid}.ids.npz&quot;)
+        bids, bkind = [str(x) for x in z[&quot;unit_id&quot;]], z[&quot;kind&quot;]
+        bn = read_norm(work / &quot;norm-bundles&quot; / f&quot;{bid}.norm.jsonl&quot;)
+        M = np.zeros((len(bids), nv), np.float32)
+        best = np.zeros(len(bids), np.float32)
+        row = np.full(len(bids), -1, np.int32)
+        for q, (uid, k) in enumerate(zip(bids, bkind)):
+            for i, s in pt.match(int(k), bn[uid], a.topk):
+                r = int(pt.rows[i])
+                if s &gt; best[q]:
+                    best[q], row[q] = s, r
+                vv = ent_vers[i] if ent_vers is not None else vers(r)
+                M[q, vv] = np.maximum(M[q, vv], s)
+        tmp = dst.with_suffix(&quot;.tmp.npz&quot;)
+        np.savez_compressed(tmp, M=M.astype(np.float16), best=best.astype(np.float16), row=row)
+        os.replace(tmp, dst)
+        best_rows.update(int(r) for r in row if r &gt;= 0)
+    # lineages of the best rows: package units with the same kind and structural name
+    want = {str(index.row_id[r]): r for r in best_rows}
+    by_key, key_of = defaultdict(set), {}
+    with open(G[&quot;pkg_src&quot;][stem], &quot;rb&quot;) as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r.get(&quot;name&quot;):
+                k = (r[&quot;kind&quot;], r[&quot;name&quot;])
+                by_key[k].update(r.get(&quot;versions&quot;) or [])
+                if r[&quot;id&quot;] in want:
+                    key_of[want[r[&quot;id&quot;]]] = k
+    lin = {str(row): sorted(by_key[k]) for row, k in key_of.items()}
+    (work / &quot;lineage&quot; / f&quot;{stem}.json&quot;).write_text(json.dumps(lin))
+    return f&quot;{name}: {len(rows)} units ({len(ent_rows)} entries), {len(pairs[name])} bundles, {time.time() - t0:.0f} s&quot;
+</code></pre>
+<h2>Appendix C: detection (<code>embeddings/simcache_grid.py: detect</code>)</h2>
+<pre><code class="language-python">def detect(M: np.ndarray, best: np.ndarray, w: np.ndarray, method: str, cand: np.ndarray, eps: float,
+           R: np.ndarray | None = None) -&gt; np.ndarray:
+    &quot;&quot;&quot;Detected version indices among the candidate versions `cand` (sorted indices), for the units' rows of M.
+    R (units x versions, bool): each unit's range given from outside (e.g. its function lineage) instead of
+    &quot;the versions holding its best variant&quot;.&quot;&quot;&quot;
+    if not len(M):
+        return cand
+    Mc = M[:, cand]
+    if method == &quot;weight&quot; or method.startswith(&quot;weight~&quot;):
+        # weight~d: relaxed ties, every version scoring at least (1 - d) x the top score is detected
+        rel = float(method.split(&quot;~&quot;, 1)[1]) if &quot;~&quot; in method else 0.0
+        sc = (w[:, None] * Mc).sum(0)
+        top = sc.max()
+        return cand[sc &gt;= top - max(1e-6 * max(1.0, abs(top)), rel * abs(top))]
+    inr = Mc &gt;= (best - eps)[:, None] if R is None else R[:, cand]   # units x candidates: in the unit's range
+    has = inr.any(1)
+    if not has.any():                              # no unit's best variant is among the candidates
+        return cand
+    inr = inr[has]
+    if method == &quot;anchor&quot;:
+        # the anchor unit: the highest ceiling (last version of its range), ties -&gt; the latest birth (first version).
+        # Only the anchor's span [birth, ceiling] is considered, with only the units whose range has a version in it.
+        lo = inr.argmax(1)
+        hi = inr.shape[1] - 1 - inr[:, ::-1].argmax(1)
+        top = hi == hi.max()
+        a = np.flatnonzero(top)[lo[top].argmax()]
+        span = np.arange(lo[a], hi[a] + 1)
+        sub = inr[:, span]
+        sub = sub[sub.any(1)]
+        cnt = sub.sum(0)
+        return cand[span[cnt == cnt.max()]]
+    cnt = inr.sum(0)
+    keep = cnt == cnt.max()                        # == strict intersection when some version is in every range
+    if method == &quot;intersection+weight&quot; and keep.sum() &gt; 1:   # break the tie: size x similarity among the kept
+        sc = (w[:, None] * Mc[:, keep]).sum(0)
+        top = sc.max()
+        return cand[keep][sc &gt;= top - 1e-6 * max(1.0, abs(top))]
+    return cand[keep]
+</code></pre>
+<h2>Appendix D: unit selection, weight-spec and specificity (<code>embeddings/eval_aletheia.py</code>)</h2>
+<pre><code class="language-python">
+def embed_versions(d: dict, pkg: str, mode: str, setup, tau: float, eps: float, allowed: set | None = None,
+                   lineage: dict | None = None) -&gt; tuple[list[str], list[str]]:
+    &quot;&quot;&quot;(all indexed versions of pkg, detected versions) by the embedding method from one bundle's cache.
+    allowed: only these versions exist (the matched database); the others are removed before anything else.&quot;&quot;&quot;
+    ks, mn, meth, th = setup
+    names = list(d[&quot;packages&quot;])
+    x = d[&quot;packages&quot;][pkg]
+    vers = x[&quot;versions&quot;]
+    keep = [i for i in range(len(vers)) if allowed is None or vers[i] in allowed]
+    order = np.asarray(sorted(keep, key=lambda i: vkey(vers[i])), dtype=np.int64)
+    M, best = x[&quot;M&quot;][:, order], x[&quot;best&quot;]
+    vs = [vers[i] for i in order]
+    if mode == &quot;compartments&quot;:
+        sel = d[&quot;truth_pkg&quot;] == pkg
+        sel &amp;= best &gt;= tau
+    else:
+        B = np.stack([d[&quot;packages&quot;][n][&quot;best&quot;] for n in names])
+        top = B.max(0)
+        sel = (best &gt;= tau) &amp; (best &gt;= top - eps)
+    sel &amp;= d[&quot;ntok&quot;] &gt;= mn
+    if KIND_SETS[ks] is not None:
+        sel &amp;= np.isin(d[&quot;kind&quot;], list(KIND_SETS[ks]))
+    q = np.flatnonzero(sel)
+    allv = np.arange(len(vs))
+    cand = allv
+    R = None
+    if meth.startswith(&quot;lineage-&quot;):   # a unit's range = all versions of its function lineage (edits are no new birth)
+        meth = meth[len(&quot;lineage-&quot;):]
+        lin = (lineage or {}).get(pkg, {})
+        R = M &gt;= (best - eps)[:, None]          # fallback and union: the versions holding its best variant
+        pos = {v: i for i, v in enumerate(vs)}
+        for i in q:
+            for v in lin.get(str(int(x[&quot;row&quot;][i])), ()):
+                if v in pos:
+                    R[i, pos[v]] = True
+    if th is not None and len(q):
+        qb = q[best[q] &gt;= th]
+        if len(qb):
+            born = (M[qb] &gt;= th) if R is None else (R[qb] | (M[qb] &gt;= th))
+            cand = allv[int(born.argmax(1).max()):]
+    w = np.minimum(1.0, np.log2(1 + d[&quot;ntok&quot;].astype(np.float32)) / math.log2(257)).astype(np.float32)
+    if meth == &quot;weight-spec&quot;:   # a unit shared by more packages weighs less: idf over the index's packages
+        meth = &quot;weight&quot;
+        r = x[&quot;row&quot;]
+        w = w * np.where(r &gt;= 0, SPEC[np.maximum(r, 0)], 1.0).astype(np.float32)
+    det = detect(M[q], best[q], w[q], meth, cand, eps, None if R is None else R[q])
+    return vs, [vs[i] for i in det]
+
+
+def behind_ok(vs: list[str], v: str, group: str) -&gt; bool:
+
+    _, inv, cnt = np.unique(z[&quot;id&quot;], return_inverse=True, return_counts=True)
+    spec = (1.0 / cnt[inv]).astype(np.float32)
+    np.save(cache, spec)
+    return spec
+
+
+def relax_copy(ns, result: dict, d: float) -&gt; None:
+    &quot;&quot;&quot;In this copy of an Aletheia result: versions within d (relative) of the top score get the top entry.&quot;&quot;&quot;
+    for pkg, sims in result.get(&quot;similarities&quot;, {}).items():
+        if not sims:
+            continue
+        sc = {v: ns[&quot;metric&quot;](x) for v, x in sims.items()}
+        top_v = max(sc, key=sc.get)
+        top = sc[top_v]
+        for v, x in sc.items():
+            if x &gt;= top - d * abs(top):
+                sims[v] = dict(sims[top_v])
+</code></pre>
+<h2>Appendix E: bundler variants (<code>projects/top-50-bundlers/tools/build.mjs</code>)</h2>
+<pre><code class="language-javascript">// Build one package directory (index.js + node_modules from pnpm) with one bundler variant -&gt; &lt;out&gt;/bundle.js(.map)
+//
+//   node build.mjs &lt;variant&gt; &lt;pkgdir&gt; &lt;outdir&gt;
+//
+// Variants (all: one file, source map, browser target, every module of the package included):
+//   webpack-orig     Aletheia's lab setting (generate_bundles.py): production, minified (terser), no export analysis,
+//                    hence no scope hoisting
+//   webpack-hoist    production with export analysis on: ModuleConcatenationPlugin (scope hoisting), minified
+//   webpack-nomin    Aletheia's setting without minification
+//   rollup-min       rollup (always scope hoists) + node-resolve + commonjs + json, IIFE, minified with terser
+//   rollup-nomin     the same, not minified
+//   esbuild-min      esbuild --bundle (scope hoisting for ESM), IIFE, minified (esbuild's own minifier)
+//   esbuild-nomin    the same, not minified
+// The entry is `import * as pkg0 from &quot;&lt;pkg&gt;&quot;; globalThis.__pkg0 = pkg0;` (generate_bundles.py's import, plus a use
+// so that bundlers with tree shaking keep the package's exports).
+import fs from &quot;node:fs&quot;;
+import path from &quot;node:path&quot;;
+import { createRequire } from &quot;node:module&quot;;
+
+const require = createRequire(import.meta.url);
+const [variant, pkgdir, outdir] = process.argv.slice(2).map((p, i) =&gt; (i ? path.resolve(p) : p));
+fs.mkdirSync(outdir, { recursive: true });
+const entry = path.join(pkgdir, &quot;index.js&quot;);
+const outfile = path.join(outdir, &quot;bundle.js&quot;);
+const ASSETS = [&quot;.css&quot;, &quot;.scss&quot;, &quot;.less&quot;, &quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.gif&quot;, &quot;.svg&quot;, &quot;.ico&quot;, &quot;.webp&quot;, &quot;.woff&quot;, &quot;.woff2&quot;,
+  &quot;.ttf&quot;, &quot;.eot&quot;, &quot;.otf&quot;, &quot;.wasm&quot;, &quot;.node&quot;, &quot;.html&quot;, &quot;.md&quot;, &quot;.txt&quot;];
+
+async function webpackBuild(opt) {
+  const webpack = require(&quot;webpack&quot;);
+  const cfg = {
+    context: pkgdir,
+    entry: &quot;./index.js&quot;,
+    mode: &quot;production&quot;,
+    devtool: &quot;source-map&quot;,
+    target: &quot;web&quot;,
+    optimization: opt,
+    output: { path: path.resolve(outdir), filename: &quot;bundle.js&quot; },
+    module: { rules: [{ test: /\.(css|scss|less|png|jpe?g|gif|svg|ico|webp|woff2?|ttf|eot|otf|html|md|txt)$/i, type: &quot;asset/source&quot; }] },
+    resolve: { fallback: Object.fromEntries([&quot;fs&quot;, &quot;path&quot;, &quot;crypto&quot;, &quot;stream&quot;, &quot;os&quot;, &quot;util&quot;, &quot;buffer&quot;, &quot;http&quot;, &quot;https&quot;,
+      &quot;zlib&quot;, &quot;url&quot;, &quot;net&quot;, &quot;tls&quot;, &quot;child_process&quot;, &quot;worker_threads&quot;, &quot;vm&quot;, &quot;assert&quot;, &quot;events&quot;, &quot;querystring&quot;,
+      &quot;string_decoder&quot;, &quot;punycode&quot;, &quot;process&quot;, &quot;constants&quot;, &quot;module&quot;, &quot;perf_hooks&quot;, &quot;readline&quot;, &quot;dns&quot;, &quot;dgram&quot;,
+      &quot;cluster&quot;, &quot;tty&quot;, &quot;v8&quot;, &quot;async_hooks&quot;, &quot;inspector&quot;, &quot;http2&quot;, &quot;timers&quot;].map((m) =&gt; [m, false])) },
+    resolveLoader: { modules: [path.join(path.dirname(new URL(import.meta.url).pathname), &quot;node_modules&quot;)] },
+    plugins: [new webpack.optimize.LimitChunkCountPlugin({ maxChunks: 1 })],
+    performance: { hints: false },
+  };
+  await new Promise((res, rej) =&gt; webpack(cfg, (err, st) =&gt; {
+    if (err) return rej(err);
+    if (st.hasErrors()) return rej(new Error(st.toString({ all: false, errors: true }).slice(0, 2000)));
+    res();
+  }));
+}
+
+async function rollupBuild(minify) {
+  const { rollup } = require(&quot;rollup&quot;);
+  const resolve = require(&quot;@rollup/plugin-node-resolve&quot;).default;
+  const commonjs = require(&quot;@rollup/plugin-commonjs&quot;).default;
+  const json = require(&quot;@rollup/plugin-json&quot;).default;
+  const terser = require(&quot;@rollup/plugin-terser&quot;).default;
+  const assets = {
+    name: &quot;assets-as-empty&quot;,
+    load(id) { return ASSETS.some((e) =&gt; id.toLowerCase().endsWith(e)) ? &quot;export default '';&quot; : null; },
+  };
+  const bundle = await rollup({
+    input: entry,
+    plugins: [assets, resolve({ browser: true, preferBuiltins: false }), json(), commonjs({ transformMixedEsModules: true })],
+    onwarn() {},
+    treeshake: true,
+  });
+  await bundle.write({ file: outfile, format: &quot;iife&quot;, name: &quot;__bundle&quot;, sourcemap: true, inlineDynamicImports: true,
+    plugins: minify ? [terser()] : [] });
+  await bundle.close();
+}
+
+async function esbuildBuild(minify) {
+  const esbuild = require(&quot;esbuild&quot;);
+  await esbuild.build({
+    entryPoints: [entry], bundle: true, outfile, format: &quot;iife&quot;, platform: &quot;browser&quot;, sourcemap: true, minify,
+    logLevel: &quot;silent&quot;, loader: Object.fromEntries(ASSETS.map((e) =&gt; [e, &quot;empty&quot;])),
+  });
+}
+
+try {
+  switch (variant) {
+    case &quot;webpack-orig&quot;: await webpackBuild({ usedExports: false, providedExports: false, sideEffects: false, minimize: true, splitChunks: false, runtimeChunk: false }); break;
+    case &quot;webpack-hoist&quot;: await webpackBuild({ concatenateModules: true, usedExports: true, providedExports: true, sideEffects: true, minimize: true, splitChunks: false, runtimeChunk: false }); break;
+    case &quot;webpack-nomin&quot;: await webpackBuild({ usedExports: false, providedExports: false, sideEffects: false, minimize: false, splitChunks: false, runtimeChunk: false }); break;
+    case &quot;rollup-min&quot;: await rollupBuild(true); break;
+    case &quot;rollup-nomin&quot;: await rollupBuild(false); break;
+    case &quot;esbuild-min&quot;: await esbuildBuild(true); break;
+    case &quot;esbuild-nomin&quot;: await esbuildBuild(false); break;
+    default: throw new Error(&quot;unknown variant &quot; + variant);
+  }
+  const map = path.join(outdir, &quot;bundle.js.map&quot;);
+  if (!fs.existsSync(map)) throw new Error(&quot;no source map written&quot;);
+  console.log(JSON.stringify({ variant, ok: true, bytes: fs.statSync(outfile).size }));
+} catch (e) {
+  console.log(JSON.stringify({ variant, ok: false, error: String(e?.message ?? e).slice(0, 500) }));
+  process.exitCode = 1;
+}
+</code></pre></body></html>

@@ -1,0 +1,8230 @@
+{
+ "compartments": {
+  "functions >=0, intersection, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     88.2,
+     76.69,
+     69.1
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     89.87,
+     77.57,
+     70.85
+    ],
+    "correct_and_unique_pct": 30.9,
+    "mean_tied_versions": 8.15,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     88.2,
+     76.69,
+     69.1
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     89.87,
+     77.57,
+     70.85
+    ],
+    "correct_and_unique_pct": 30.9,
+    "mean_tied_versions": 8.26,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       93.68,
+       83.16,
+       74.74
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.68,
+       83.16,
+       74.74
+      ],
+      "correct_and_unique_pct": 47.37,
+      "mean_tied_versions": 8.83,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       84.0,
+       72.0,
+       66.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.64,
+       75.0,
+       70.45
+      ],
+      "correct_and_unique_pct": 38.0,
+      "mean_tied_versions": 6.38,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       84.93,
+       78.08
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.81,
+       84.33,
+       79.1
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 8.27,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       69.7,
+       60.61
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       67.74,
+       58.06
+      ],
+      "correct_and_unique_pct": 36.36,
+      "mean_tied_versions": 5.18,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       80.95,
+       69.52,
+       61.9
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       82.14,
+       71.43,
+       63.27
+      ],
+      "correct_and_unique_pct": 16.19,
+      "mean_tied_versions": 9.22,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=20, intersection, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     89.89,
+     78.09,
+     71.91
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.53,
+     78.46,
+     73.23
+    ],
+    "correct_and_unique_pct": 30.06,
+    "mean_tied_versions": 10.35,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     89.89,
+     78.09,
+     71.91
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.53,
+     78.46,
+     73.23
+    ],
+    "correct_and_unique_pct": 30.06,
+    "mean_tied_versions": 10.47,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       93.68,
+       83.16,
+       76.84
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.68,
+       83.16,
+       76.84
+      ],
+      "correct_and_unique_pct": 47.37,
+      "mean_tied_versions": 9.62,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       84.0,
+       74.0,
+       68.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.64,
+       77.27,
+       72.73
+      ],
+      "correct_and_unique_pct": 36.0,
+      "mean_tied_versions": 7.54,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       82.19,
+       76.71
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       76.12
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 14.08,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       69.7,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       67.74,
+       64.52
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 6.24,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       86.67,
+       75.24,
+       67.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       87.76,
+       77.04,
+       68.88
+      ],
+      "correct_and_unique_pct": 15.24,
+      "mean_tied_versions": 11.04,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=0, intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     87.64,
+     81.46
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.35,
+     87.87,
+     82.14
+    ],
+    "correct_and_unique_pct": 35.39,
+    "mean_tied_versions": 8.13,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     87.64,
+     81.46
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.35,
+     87.87,
+     82.14
+    ],
+    "correct_and_unique_pct": 35.39,
+    "mean_tied_versions": 8.25,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       98.95,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.95,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 48.42,
+      "mean_tied_versions": 9.01,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       88.0,
+       82.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       86.36,
+       81.82
+      ],
+      "correct_and_unique_pct": 38.0,
+      "mean_tied_versions": 6.84,
+      "median_tied": 1.5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       97.26,
+       95.89,
+       90.41
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.76,
+       96.27,
+       92.54
+      ],
+      "correct_and_unique_pct": 31.51,
+      "mean_tied_versions": 7.99,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       81.82,
+       78.79
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       80.65,
+       77.42
+      ],
+      "correct_and_unique_pct": 42.42,
+      "mean_tied_versions": 4.58,
+      "median_tied": 1
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       82.86,
+       74.29
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.31,
+       84.69,
+       75.51
+      ],
+      "correct_and_unique_pct": 22.86,
+      "mean_tied_versions": 9.17,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=20, intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.79,
+     88.76,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.35,
+     88.43,
+     83.19
+    ],
+    "correct_and_unique_pct": 34.83,
+    "mean_tied_versions": 10.26,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.79,
+     88.76,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.35,
+     88.43,
+     83.19
+    ],
+    "correct_and_unique_pct": 34.83,
+    "mean_tied_versions": 10.38,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       98.95,
+       91.58,
+       86.32
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.95,
+       91.58,
+       86.32
+      ],
+      "correct_and_unique_pct": 48.42,
+      "mean_tied_versions": 9.81,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       96.0,
+       88.0,
+       82.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.45,
+       86.36,
+       81.82
+      ],
+      "correct_and_unique_pct": 36.0,
+      "mean_tied_versions": 7.78,
+      "median_tied": 2.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       97.26,
+       94.52,
+       90.41
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.01,
+       94.03,
+       91.04
+      ],
+      "correct_and_unique_pct": 32.88,
+      "mean_tied_versions": 13.55,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       84.85,
+       81.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       83.87,
+       80.65
+      ],
+      "correct_and_unique_pct": 39.39,
+      "mean_tied_versions": 5.67,
+      "median_tied": 1
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       90.48,
+       83.81,
+       76.19
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.35,
+       85.71,
+       77.55
+      ],
+      "correct_and_unique_pct": 21.9,
+      "mean_tied_versions": 10.99,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=0, anchor, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.1,
+     86.52,
+     82.02
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.13,
+     87.71,
+     84.0
+    ],
+    "correct_and_unique_pct": 41.01,
+    "mean_tied_versions": 7.83,
+    "median_tied": 1.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.1,
+     86.52,
+     82.02
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.13,
+     87.71,
+     84.0
+    ],
+    "correct_and_unique_pct": 41.01,
+    "mean_tied_versions": 7.94,
+    "median_tied": 1
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       89.47,
+       86.32
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       89.47,
+       86.32
+      ],
+      "correct_and_unique_pct": 54.74,
+      "mean_tied_versions": 8.77,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       88.0,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       86.36,
+       80.68
+      ],
+      "correct_and_unique_pct": 46.0,
+      "mean_tied_versions": 6.26,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       93.15,
+       90.41,
+       84.93
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.28,
+       90.3,
+       87.31
+      ],
+      "correct_and_unique_pct": 32.88,
+      "mean_tied_versions": 7.58,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       75.76,
+       75.76
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       80.65,
+       80.65
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 5.15,
+      "median_tied": 1
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       79.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.31,
+       85.2,
+       80.1
+      ],
+      "correct_and_unique_pct": 34.29,
+      "mean_tied_versions": 8.73,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=20, anchor, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     88.2,
+     84.27
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.29,
+     88.87,
+     85.49
+    ],
+    "correct_and_unique_pct": 39.89,
+    "mean_tied_versions": 9.97,
+    "median_tied": 1.5
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     88.2,
+     84.27
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.29,
+     88.87,
+     85.49
+    ],
+    "correct_and_unique_pct": 39.89,
+    "mean_tied_versions": 10.1,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       98.95,
+       90.53,
+       87.37
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.95,
+       90.53,
+       87.37
+      ],
+      "correct_and_unique_pct": 53.68,
+      "mean_tied_versions": 9.51,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       96.0,
+       90.0,
+       82.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.45,
+       88.64,
+       82.95
+      ],
+      "correct_and_unique_pct": 44.0,
+      "mean_tied_versions": 7.48,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       94.52,
+       90.41,
+       87.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.03,
+       89.55,
+       88.06
+      ],
+      "correct_and_unique_pct": 32.88,
+      "mean_tied_versions": 13.16,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       78.79,
+       78.79
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       83.87,
+       83.87
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 5.48,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       91.43,
+       86.67,
+       81.9
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.37,
+       88.27,
+       83.16
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 10.78,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=0, anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.38,
+     86.52,
+     82.3
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.46,
+     87.71,
+     84.11
+    ],
+    "correct_and_unique_pct": 41.57,
+    "mean_tied_versions": 7.8,
+    "median_tied": 1.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.38,
+     86.52,
+     82.3
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.46,
+     87.71,
+     84.11
+    ],
+    "correct_and_unique_pct": 41.57,
+    "mean_tied_versions": 7.92,
+    "median_tied": 1
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       89.47,
+       87.37
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       89.47,
+       87.37
+      ],
+      "correct_and_unique_pct": 55.79,
+      "mean_tied_versions": 8.77,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       88.0,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       86.36,
+       80.68
+      ],
+      "correct_and_unique_pct": 46.0,
+      "mean_tied_versions": 6.26,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       93.15,
+       90.41,
+       84.93
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.28,
+       90.3,
+       87.31
+      ],
+      "correct_and_unique_pct": 32.88,
+      "mean_tied_versions": 7.58,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       75.76,
+       75.76
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       80.65,
+       80.65
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 4.94,
+      "median_tied": 1
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       89.52,
+       83.81,
+       79.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.33,
+       85.2,
+       80.1
+      ],
+      "correct_and_unique_pct": 35.24,
+      "mean_tied_versions": 8.7,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=20, anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.94,
+     87.64,
+     84.27
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.96,
+     88.21,
+     85.27
+    ],
+    "correct_and_unique_pct": 40.17,
+    "mean_tied_versions": 9.97,
+    "median_tied": 1.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.94,
+     87.64,
+     84.27
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.96,
+     88.21,
+     85.27
+    ],
+    "correct_and_unique_pct": 40.17,
+    "mean_tied_versions": 10.09,
+    "median_tied": 1
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       89.47,
+       87.37
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       89.47,
+       87.37
+      ],
+      "correct_and_unique_pct": 53.68,
+      "mean_tied_versions": 9.52,
+      "median_tied": 1
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       96.0,
+       90.0,
+       82.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.45,
+       88.64,
+       82.95
+      ],
+      "correct_and_unique_pct": 44.0,
+      "mean_tied_versions": 7.48,
+      "median_tied": 1.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       94.52,
+       90.41,
+       87.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.03,
+       89.55,
+       88.06
+      ],
+      "correct_and_unique_pct": 32.88,
+      "mean_tied_versions": 13.16,
+      "median_tied": 2
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       78.79,
+       78.79
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       83.87,
+       83.87
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 5.48,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       91.43,
+       85.71,
+       81.9
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.37,
+       87.24,
+       83.16
+      ],
+      "correct_and_unique_pct": 34.29,
+      "mean_tied_versions": 10.76,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-intersection, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     88.2,
+     76.4,
+     68.26
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.12,
+     77.55,
+     70.04
+    ],
+    "correct_and_unique_pct": 16.85,
+    "mean_tied_versions": 10.69,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     88.2,
+     76.4,
+     68.26
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.12,
+     77.55,
+     70.04
+    ],
+    "correct_and_unique_pct": 16.85,
+    "mean_tied_versions": 10.78,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       93.68,
+       76.84,
+       68.42
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.68,
+       76.84,
+       68.42
+      ],
+      "correct_and_unique_pct": 31.58,
+      "mean_tied_versions": 10.66,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       82.0,
+       74.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       87.5,
+       78.41,
+       75.0
+      ],
+      "correct_and_unique_pct": 16.0,
+      "mean_tied_versions": 9.18,
+      "median_tied": 3.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       86.3,
+       83.56,
+       75.34
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.82,
+       82.84,
+       77.61
+      ],
+      "correct_and_unique_pct": 10.96,
+      "mean_tied_versions": 11.07,
+      "median_tied": 4
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       69.7,
+       63.64
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       67.74,
+       61.29
+      ],
+      "correct_and_unique_pct": 12.12,
+      "mean_tied_versions": 7.21,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       83.81,
+       74.29,
+       63.81
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       84.69,
+       75.51,
+       64.8
+      ],
+      "correct_and_unique_pct": 9.52,
+      "mean_tied_versions": 12.25,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-intersection, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     89.61,
+     77.25,
+     69.1
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.61,
+     78.82,
+     71.82
+    ],
+    "correct_and_unique_pct": 14.61,
+    "mean_tied_versions": 14.23,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     89.61,
+     77.25,
+     69.1
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.61,
+     78.82,
+     71.82
+    ],
+    "correct_and_unique_pct": 14.61,
+    "mean_tied_versions": 14.32,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       92.63,
+       75.79,
+       65.26
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.63,
+       75.79,
+       65.26
+      ],
+      "correct_and_unique_pct": 29.47,
+      "mean_tied_versions": 13.6,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       78.0,
+       70.0,
+       66.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       84.09,
+       75.0,
+       71.59
+      ],
+      "correct_and_unique_pct": 14.0,
+      "mean_tied_versions": 11.06,
+      "median_tied": 3.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       91.78,
+       89.04,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.04,
+       88.06,
+       80.6
+      ],
+      "correct_and_unique_pct": 8.22,
+      "mean_tied_versions": 19.49,
+      "median_tied": 5
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       60.61
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       64.52,
+       58.06
+      ],
+      "correct_and_unique_pct": 9.09,
+      "mean_tied_versions": 8.3,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       87.62,
+       77.14,
+       69.52
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.27,
+       78.57,
+       70.92
+      ],
+      "correct_and_unique_pct": 7.62,
+      "mean_tied_versions": 14.52,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     86.8,
+     78.65
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.26,
+     87.18,
+     79.68
+    ],
+    "correct_and_unique_pct": 20.79,
+    "mean_tied_versions": 10.82,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     86.8,
+     78.65
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.26,
+     87.18,
+     79.68
+    ],
+    "correct_and_unique_pct": 20.79,
+    "mean_tied_versions": 10.91,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       85.26,
+       77.89
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       85.26,
+       77.89
+      ],
+      "correct_and_unique_pct": 34.74,
+      "mean_tied_versions": 11.18,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       90.0,
+       86.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       88.64,
+       85.23
+      ],
+      "correct_and_unique_pct": 20.0,
+      "mean_tied_versions": 10.06,
+      "median_tied": 3.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       97.26,
+       95.89,
+       86.3
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.76,
+       96.27,
+       89.55
+      ],
+      "correct_and_unique_pct": 17.81,
+      "mean_tied_versions": 10.9,
+      "median_tied": 3
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       81.82,
+       78.79
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       80.65,
+       77.42
+      ],
+      "correct_and_unique_pct": 15.15,
+      "mean_tied_versions": 6.52,
+      "median_tied": 5
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       89.52,
+       81.9,
+       70.48
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.82,
+       83.67,
+       71.94
+      ],
+      "correct_and_unique_pct": 12.38,
+      "mean_tied_versions": 12.14,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     96.07,
+     86.8,
+     78.65
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.76,
+     87.4,
+     80.23
+    ],
+    "correct_and_unique_pct": 17.7,
+    "mean_tied_versions": 14.29,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     96.07,
+     86.8,
+     78.65
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.76,
+     87.4,
+     80.23
+    ],
+    "correct_and_unique_pct": 17.7,
+    "mean_tied_versions": 14.38,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       86.32,
+       76.84
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       86.32,
+       76.84
+      ],
+      "correct_and_unique_pct": 32.63,
+      "mean_tied_versions": 13.99,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       86.0,
+       82.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       84.09,
+       80.68
+      ],
+      "correct_and_unique_pct": 20.0,
+      "mean_tied_versions": 11.8,
+      "median_tied": 3.0
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       100.0,
+       97.26,
+       87.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       97.01,
+       89.55
+      ],
+      "correct_and_unique_pct": 12.33,
+      "mean_tied_versions": 19.36,
+      "median_tied": 4
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       78.79,
+       72.73
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       77.42,
+       70.97
+      ],
+      "correct_and_unique_pct": 9.09,
+      "mean_tied_versions": 7.52,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       91.43,
+       82.86,
+       74.29
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.86,
+       85.2,
+       76.53
+      ],
+      "correct_and_unique_pct": 9.52,
+      "mean_tied_versions": 14.37,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-anchor, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.94,
+     89.04,
+     82.87
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.37,
+     89.78,
+     84.36
+    ],
+    "correct_and_unique_pct": 23.6,
+    "mean_tied_versions": 10.65,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.94,
+     89.04,
+     82.87
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.37,
+     89.78,
+     84.36
+    ],
+    "correct_and_unique_pct": 23.6,
+    "mean_tied_versions": 10.75,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       88.42,
+       84.21
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       88.42,
+       84.21
+      ],
+      "correct_and_unique_pct": 36.84,
+      "mean_tied_versions": 11.28,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       90.0,
+       86.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       88.64,
+       85.23
+      ],
+      "correct_and_unique_pct": 24.0,
+      "mean_tied_versions": 9.9,
+      "median_tied": 2.5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       94.52,
+       94.52,
+       86.3
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.78,
+       94.78,
+       89.55
+      ],
+      "correct_and_unique_pct": 17.81,
+      "mean_tied_versions": 10.92,
+      "median_tied": 3
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       87.88,
+       84.85
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       87.1,
+       83.87
+      ],
+      "correct_and_unique_pct": 15.15,
+      "mean_tied_versions": 7.06,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       90.48,
+       85.71,
+       77.14
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.35,
+       87.24,
+       78.57
+      ],
+      "correct_and_unique_pct": 18.1,
+      "mean_tied_versions": 11.38,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-anchor, birth off": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     89.61,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.87,
+     90.06,
+     84.88
+    ],
+    "correct_and_unique_pct": 21.07,
+    "mean_tied_versions": 14.15,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.51,
+     89.61,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.87,
+     90.06,
+     84.88
+    ],
+    "correct_and_unique_pct": 21.07,
+    "mean_tied_versions": 14.24,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       88.42,
+       81.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       88.42,
+       81.05
+      ],
+      "correct_and_unique_pct": 33.68,
+      "mean_tied_versions": 14.17,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       86.36,
+       82.95
+      ],
+      "correct_and_unique_pct": 24.0,
+      "mean_tied_versions": 11.16,
+      "median_tied": 2.5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       97.26,
+       95.89,
+       87.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.01,
+       95.52,
+       89.55
+      ],
+      "correct_and_unique_pct": 13.7,
+      "mean_tied_versions": 19.34,
+      "median_tied": 4
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       87.88,
+       81.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       87.1,
+       80.65
+      ],
+      "correct_and_unique_pct": 12.12,
+      "mean_tied_versions": 8.12,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       92.38,
+       87.62,
+       81.9
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.39,
+       89.29,
+       83.67
+      ],
+      "correct_and_unique_pct": 16.19,
+      "mean_tied_versions": 13.84,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     89.04,
+     82.87
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.71,
+     89.78,
+     84.52
+    ],
+    "correct_and_unique_pct": 23.03,
+    "mean_tied_versions": 10.61,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     89.04,
+     82.87
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.71,
+     89.78,
+     84.52
+    ],
+    "correct_and_unique_pct": 23.03,
+    "mean_tied_versions": 10.71,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       97.89,
+       88.42,
+       84.21
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.89,
+       88.42,
+       84.21
+      ],
+      "correct_and_unique_pct": 36.84,
+      "mean_tied_versions": 11.27,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       98.0,
+       88.0,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.73,
+       86.36,
+       80.68
+      ],
+      "correct_and_unique_pct": 18.0,
+      "mean_tied_versions": 9.9,
+      "median_tied": 2.5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       94.52,
+       94.52,
+       86.3
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.78,
+       94.78,
+       89.55
+      ],
+      "correct_and_unique_pct": 17.81,
+      "mean_tied_versions": 10.92,
+      "median_tied": 3
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       87.88,
+       87.88
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       87.1,
+       87.1
+      ],
+      "correct_and_unique_pct": 15.15,
+      "mean_tied_versions": 6.79,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       91.43,
+       86.67,
+       79.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.37,
+       88.27,
+       80.1
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 11.34,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.53,
+    "median_tied": 3.0
+   },
+   "embeddings_common": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     89.61,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.54,
+     90.06,
+     84.8
+    ],
+    "correct_and_unique_pct": 20.79,
+    "mean_tied_versions": 14.11,
+    "median_tied": 3.5
+   },
+   "aletheia_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     95.22,
+     89.61,
+     83.15
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.54,
+     90.06,
+     84.8
+    ],
+    "correct_and_unique_pct": 20.79,
+    "mean_tied_versions": 14.2,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 95,
+     "aletheia": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.79,
+       88.42,
+       83.16
+      ],
+      "correct_and_unique_pct": 38.95,
+      "mean_tied_versions": 15.76,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 95,
+      "packages": 95,
+      "correct_major_minor_patch": [
+       96.84,
+       88.42,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.84,
+       88.42,
+       80.0
+      ],
+      "correct_and_unique_pct": 32.63,
+      "mean_tied_versions": 14.15,
+      "median_tied": 2
+     }
+    },
+    "2-3": {
+     "bundles": 24,
+     "aletheia": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       84.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       88.64,
+       84.09
+      ],
+      "correct_and_unique_pct": 32.0,
+      "mean_tied_versions": 10.36,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 50,
+      "packages": 44,
+      "correct_major_minor_patch": [
+       94.0,
+       88.0,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.18,
+       86.36,
+       80.68
+      ],
+      "correct_and_unique_pct": 20.0,
+      "mean_tied_versions": 11.16,
+      "median_tied": 2.5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       89.04,
+       79.45,
+       79.45
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.06,
+       80.6,
+       80.6
+      ],
+      "correct_and_unique_pct": 23.29,
+      "mean_tied_versions": 18.89,
+      "median_tied": 5
+     },
+     "embeddings": {
+      "instances": 73,
+      "packages": 67,
+      "correct_major_minor_patch": [
+       97.26,
+       95.89,
+       87.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.01,
+       95.52,
+       89.55
+      ],
+      "correct_and_unique_pct": 13.7,
+      "mean_tied_versions": 19.29,
+      "median_tied": 4
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       100.0,
+       93.94,
+       93.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       93.55,
+       93.55
+      ],
+      "correct_and_unique_pct": 30.3,
+      "mean_tied_versions": 49.91,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "instances": 33,
+      "packages": 31,
+      "correct_major_minor_patch": [
+       96.97,
+       87.88,
+       87.88
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.77,
+       87.1,
+       87.1
+      ],
+      "correct_and_unique_pct": 12.12,
+      "mean_tied_versions": 7.94,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       88.57,
+       83.81,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.8,
+       85.71,
+       82.14
+      ],
+      "correct_and_unique_pct": 19.05,
+      "mean_tied_versions": 14.83,
+      "median_tied": 3
+     },
+     "embeddings": {
+      "instances": 105,
+      "packages": 98,
+      "correct_major_minor_patch": [
+       92.38,
+       87.62,
+       82.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.39,
+       89.29,
+       84.18
+      ],
+      "correct_and_unique_pct": 18.1,
+      "mean_tied_versions": 13.82,
+      "median_tied": 4
+     }
+    }
+   }
+  }
+ },
+ "no-compartments": {
+  "functions >=0, intersection, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     82.49,
+     69.82,
+     61.75
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     83.21,
+     69.89,
+     64.1
+    ],
+    "correct_and_unique_pct": 25.12,
+    "mean_tied_versions": 8.71,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     82.49,
+     69.82,
+     61.75
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     83.21,
+     69.89,
+     64.1
+    ],
+    "correct_and_unique_pct": 25.12,
+    "mean_tied_versions": 8.81,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       92.16,
+       81.37,
+       73.53
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.16,
+       81.37,
+       73.53
+      ],
+      "correct_and_unique_pct": 46.08,
+      "mean_tied_versions": 5.9,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       81.36,
+       71.19,
+       64.41
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       87.67,
+       75.67,
+       69.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 21.03,
+      "median_tied": 1
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       82.05,
+       74.36,
+       64.1
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.56,
+       72.22,
+       64.58
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 6.88,
+      "median_tied": 2.5
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       68.66,
+       52.24
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       65.56,
+       54.44
+      ],
+      "correct_and_unique_pct": 20.9,
+      "mean_tied_versions": 8.6,
+      "median_tied": 1
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       71.09,
+       57.81,
+       54.69
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.9,
+       58.68,
+       55.37
+      ],
+      "correct_and_unique_pct": 13.28,
+      "mean_tied_versions": 6.42,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=20, intersection, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     88.71,
+     76.96,
+     68.66
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.16,
+     77.85,
+     71.63
+    ],
+    "correct_and_unique_pct": 26.27,
+    "mean_tied_versions": 10.72,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     88.71,
+     76.96,
+     68.66
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.16,
+     77.85,
+     71.63
+    ],
+    "correct_and_unique_pct": 26.27,
+    "mean_tied_versions": 10.81,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       92.16,
+       81.37,
+       75.49
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.16,
+       81.37,
+       75.49
+      ],
+      "correct_and_unique_pct": 46.08,
+      "mean_tied_versions": 6.64,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       84.75,
+       76.27,
+       69.49
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.33,
+       80.33,
+       74.33
+      ],
+      "correct_and_unique_pct": 28.81,
+      "mean_tied_versions": 25.95,
+      "median_tied": 2
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       91.03,
+       83.33,
+       74.36
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.28,
+       81.94,
+       75.69
+      ],
+      "correct_and_unique_pct": 19.23,
+      "mean_tied_versions": 9.53,
+      "median_tied": 3.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       92.54,
+       71.64,
+       56.72
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.44,
+       68.89,
+       60.0
+      ],
+      "correct_and_unique_pct": 19.4,
+      "mean_tied_versions": 12.75,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       84.38,
+       72.66,
+       65.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.54,
+       74.79,
+       67.36
+      ],
+      "correct_and_unique_pct": 17.19,
+      "mean_tied_versions": 6.62,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=0, intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     91.71,
+     84.1,
+     76.04
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.14,
+     84.86,
+     78.7
+    ],
+    "correct_and_unique_pct": 30.88,
+    "mean_tied_versions": 8.75,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     91.71,
+     84.1,
+     76.04
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.14,
+     84.86,
+     78.7
+    ],
+    "correct_and_unique_pct": 30.88,
+    "mean_tied_versions": 8.86,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       88.24,
+       83.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       88.24,
+       83.33
+      ],
+      "correct_and_unique_pct": 49.02,
+      "mean_tied_versions": 5.97,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       91.53,
+       83.05,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.33,
+       82.33,
+       76.33
+      ],
+      "correct_and_unique_pct": 28.81,
+      "mean_tied_versions": 21.25,
+      "median_tied": 2
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       94.87,
+       91.03,
+       82.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.44,
+       90.28,
+       84.03
+      ],
+      "correct_and_unique_pct": 26.92,
+      "mean_tied_versions": 6.71,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       88.06,
+       79.1,
+       62.69
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       81.11,
+       70.0
+      ],
+      "correct_and_unique_pct": 22.39,
+      "mean_tied_versions": 8.63,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       86.72,
+       79.69,
+       73.44
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.02,
+       80.58,
+       73.97
+      ],
+      "correct_and_unique_pct": 24.22,
+      "mean_tied_versions": 6.52,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=20, intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     86.64,
+     79.03
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.13,
+     87.02,
+     81.23
+    ],
+    "correct_and_unique_pct": 29.72,
+    "mean_tied_versions": 10.74,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     86.64,
+     79.03
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.13,
+     87.02,
+     81.23
+    ],
+    "correct_and_unique_pct": 29.72,
+    "mean_tied_versions": 10.84,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       91.18,
+       86.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       91.18,
+       86.27
+      ],
+      "correct_and_unique_pct": 49.02,
+      "mean_tied_versions": 6.72,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       86.44,
+       79.66
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.0,
+       85.0,
+       79.0
+      ],
+      "correct_and_unique_pct": 27.12,
+      "mean_tied_versions": 26,
+      "median_tied": 2
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       98.72,
+       93.59,
+       84.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.61,
+       93.06,
+       86.81
+      ],
+      "correct_and_unique_pct": 28.21,
+      "mean_tied_versions": 9.24,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       94.03,
+       86.57,
+       71.64
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.56,
+       88.15,
+       79.26
+      ],
+      "correct_and_unique_pct": 22.39,
+      "mean_tied_versions": 12.66,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       86.72,
+       78.91,
+       73.44
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.02,
+       80.58,
+       75.21
+      ],
+      "correct_and_unique_pct": 20.31,
+      "mean_tied_versions": 6.83,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=0, anchor, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.86,
+     86.18,
+     80.41
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.24,
+     87.35,
+     83.42
+    ],
+    "correct_and_unique_pct": 37.1,
+    "mean_tied_versions": 9.08,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.86,
+     86.18,
+     80.41
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.24,
+     87.35,
+     83.42
+    ],
+    "correct_and_unique_pct": 37.1,
+    "mean_tied_versions": 9.19,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       90.2,
+       87.25
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       90.2,
+       87.25
+      ],
+      "correct_and_unique_pct": 54.9,
+      "mean_tied_versions": 8.13,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       86.44,
+       79.66
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.33,
+       86.33,
+       81.33
+      ],
+      "correct_and_unique_pct": 38.98,
+      "mean_tied_versions": 20.86,
+      "median_tied": 1
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       93.59,
+       87.18,
+       78.21
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.06,
+       86.11,
+       81.25
+      ],
+      "correct_and_unique_pct": 28.21,
+      "mean_tied_versions": 5.96,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       80.6,
+       70.15
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       82.22,
+       75.56
+      ],
+      "correct_and_unique_pct": 23.88,
+      "mean_tied_versions": 8.69,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.06,
+       85.16,
+       82.03
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.5,
+       86.36,
+       83.06
+      ],
+      "correct_and_unique_pct": 34.38,
+      "mean_tied_versions": 6.52,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=20, anchor, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.78,
+     87.1,
+     81.8
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.16,
+     88.27,
+     84.63
+    ],
+    "correct_and_unique_pct": 35.48,
+    "mean_tied_versions": 11.08,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.78,
+     87.1,
+     81.8
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.16,
+     88.27,
+     84.63
+    ],
+    "correct_and_unique_pct": 35.48,
+    "mean_tied_versions": 11.17,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       99.02,
+       91.18,
+       88.24
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       99.02,
+       91.18,
+       88.24
+      ],
+      "correct_and_unique_pct": 53.92,
+      "mean_tied_versions": 8.81,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       88.14,
+       81.36
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.0,
+       87.0,
+       82.0
+      ],
+      "correct_and_unique_pct": 35.59,
+      "mean_tied_versions": 25.75,
+      "median_tied": 2
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       96.15,
+       89.74,
+       83.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.83,
+       88.89,
+       85.42
+      ],
+      "correct_and_unique_pct": 29.49,
+      "mean_tied_versions": 8.88,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       92.54,
+       82.09,
+       73.13
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.33,
+       84.81,
+       80.37
+      ],
+      "correct_and_unique_pct": 22.39,
+      "mean_tied_versions": 12.67,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.06,
+       84.38,
+       80.47
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.5,
+       85.54,
+       81.82
+      ],
+      "correct_and_unique_pct": 31.25,
+      "mean_tied_versions": 6.63,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=0, anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.32,
+     86.41,
+     80.88
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.63,
+     87.44,
+     83.59
+    ],
+    "correct_and_unique_pct": 37.33,
+    "mean_tied_versions": 9.1,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.32,
+     86.41,
+     80.88
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.63,
+     87.44,
+     83.59
+    ],
+    "correct_and_unique_pct": 37.33,
+    "mean_tied_versions": 9.21,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       90.2,
+       88.24
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       90.2,
+       88.24
+      ],
+      "correct_and_unique_pct": 55.88,
+      "mean_tied_versions": 8.13,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       86.44,
+       79.66
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.33,
+       86.33,
+       81.33
+      ],
+      "correct_and_unique_pct": 38.98,
+      "mean_tied_versions": 20.8,
+      "median_tied": 1
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       93.59,
+       87.18,
+       78.21
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.06,
+       86.11,
+       81.25
+      ],
+      "correct_and_unique_pct": 28.21,
+      "mean_tied_versions": 5.96,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       92.54,
+       82.09,
+       71.64
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.33,
+       83.33,
+       76.67
+      ],
+      "correct_and_unique_pct": 23.88,
+      "mean_tied_versions": 8.9,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.84,
+       85.16,
+       82.03
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.32,
+       86.36,
+       83.06
+      ],
+      "correct_and_unique_pct": 34.38,
+      "mean_tied_versions": 6.51,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=20, anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     86.64,
+     81.8
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.88,
+     87.69,
+     84.41
+    ],
+    "correct_and_unique_pct": 35.48,
+    "mean_tied_versions": 11.09,
+    "median_tied": 2.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     86.64,
+     81.8
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.88,
+     87.69,
+     84.41
+    ],
+    "correct_and_unique_pct": 35.48,
+    "mean_tied_versions": 11.18,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       90.2,
+       88.24
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       90.2,
+       88.24
+      ],
+      "correct_and_unique_pct": 53.92,
+      "mean_tied_versions": 8.82,
+      "median_tied": 1.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       88.14,
+       81.36
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.0,
+       87.0,
+       82.0
+      ],
+      "correct_and_unique_pct": 35.59,
+      "mean_tied_versions": 25.75,
+      "median_tied": 2
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       96.15,
+       89.74,
+       83.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       95.83,
+       88.89,
+       85.42
+      ],
+      "correct_and_unique_pct": 29.49,
+      "mean_tied_versions": 8.88,
+      "median_tied": 2.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       92.54,
+       82.09,
+       73.13
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.33,
+       84.81,
+       80.37
+      ],
+      "correct_and_unique_pct": 22.39,
+      "mean_tied_versions": 12.67,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.06,
+       83.59,
+       80.47
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.5,
+       84.71,
+       81.82
+      ],
+      "correct_and_unique_pct": 31.25,
+      "mean_tied_versions": 6.64,
+      "median_tied": 2.0
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-intersection, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     82.95,
+     70.51,
+     64.29
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     83.87,
+     71.03,
+     66.1
+    ],
+    "correct_and_unique_pct": 14.29,
+    "mean_tied_versions": 11.33,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     82.95,
+     70.51,
+     64.29
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     83.87,
+     71.03,
+     66.1
+    ],
+    "correct_and_unique_pct": 14.29,
+    "mean_tied_versions": 11.43,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       93.14,
+       77.45,
+       69.61
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       93.14,
+       77.45,
+       69.61
+      ],
+      "correct_and_unique_pct": 30.39,
+      "mean_tied_versions": 11.2,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       81.36,
+       76.27,
+       72.88
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       87.67,
+       82.67,
+       79.67
+      ],
+      "correct_and_unique_pct": 18.64,
+      "mean_tied_versions": 23.54,
+      "median_tied": 4
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       82.05,
+       75.64,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.56,
+       73.61,
+       63.89
+      ],
+      "correct_and_unique_pct": 8.97,
+      "mean_tied_versions": 9.6,
+      "median_tied": 4.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       71.64,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       70.0,
+       67.78
+      ],
+      "correct_and_unique_pct": 7.46,
+      "mean_tied_versions": 9.79,
+      "median_tied": 2
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       71.88,
+       58.59,
+       55.47
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       72.73,
+       59.5,
+       56.2
+      ],
+      "correct_and_unique_pct": 6.25,
+      "mean_tied_versions": 7.68,
+      "median_tied": 3.0
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-intersection, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     88.02,
+     76.04,
+     69.35
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     89.24,
+     76.93,
+     71.57
+    ],
+    "correct_and_unique_pct": 11.98,
+    "mean_tied_versions": 14.79,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     88.02,
+     76.04,
+     69.35
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     89.24,
+     76.93,
+     71.57
+    ],
+    "correct_and_unique_pct": 11.98,
+    "mean_tied_versions": 14.85,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       92.16,
+       76.47,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.16,
+       76.47,
+       66.67
+      ],
+      "correct_and_unique_pct": 27.45,
+      "mean_tied_versions": 14.15,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       83.05,
+       79.66,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.33,
+       84.33,
+       81.33
+      ],
+      "correct_and_unique_pct": 16.95,
+      "mean_tied_versions": 29.37,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       89.74,
+       83.33,
+       75.64
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.89,
+       81.94,
+       76.39
+      ],
+      "correct_and_unique_pct": 6.41,
+      "mean_tied_versions": 13.41,
+      "median_tied": 5.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       97.01,
+       74.63,
+       68.66
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.67,
+       68.89,
+       64.44
+      ],
+      "correct_and_unique_pct": 4.48,
+      "mean_tied_versions": 15.72,
+      "median_tied": 6
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       81.25,
+       70.31,
+       64.84
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.82,
+       71.49,
+       66.12
+      ],
+      "correct_and_unique_pct": 4.69,
+      "mean_tied_versions": 8.92,
+      "median_tied": 4.0
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     91.94,
+     82.72,
+     75.81
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.48,
+     83.75,
+     78.24
+    ],
+    "correct_and_unique_pct": 17.51,
+    "mean_tied_versions": 11.67,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     91.94,
+     82.72,
+     75.81
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.48,
+     83.75,
+     78.24
+    ],
+    "correct_and_unique_pct": 17.51,
+    "mean_tied_versions": 11.76,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       86.27,
+       79.41
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       86.27,
+       79.41
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 11.69,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       91.53,
+       86.44,
+       83.05
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.33,
+       87.33,
+       84.33
+      ],
+      "correct_and_unique_pct": 18.64,
+      "mean_tied_versions": 24.27,
+      "median_tied": 4
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       94.87,
+       89.74,
+       78.21
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.44,
+       88.89,
+       80.56
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 9.74,
+      "median_tied": 3.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       88.06,
+       76.12,
+       70.15
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       76.67,
+       72.22
+      ],
+      "correct_and_unique_pct": 7.46,
+      "mean_tied_versions": 9.87,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       87.5,
+       77.34,
+       71.09
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.84,
+       78.93,
+       72.73
+      ],
+      "correct_and_unique_pct": 10.16,
+      "mean_tied_versions": 7.95,
+      "median_tied": 4.0
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-intersection, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     85.25,
+     78.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.75,
+     85.78,
+     79.84
+    ],
+    "correct_and_unique_pct": 13.82,
+    "mean_tied_versions": 15.08,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.55,
+     85.25,
+     78.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.75,
+     85.78,
+     79.84
+    ],
+    "correct_and_unique_pct": 13.82,
+    "mean_tied_versions": 15.14,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       87.25,
+       78.43
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       87.25,
+       78.43
+      ],
+      "correct_and_unique_pct": 30.39,
+      "mean_tied_versions": 14.53,
+      "median_tied": 3.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       91.53,
+       88.14,
+       84.75
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.0,
+       87.0,
+       84.0
+      ],
+      "correct_and_unique_pct": 16.95,
+      "mean_tied_versions": 30.12,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       100.0,
+       94.87,
+       84.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       94.44,
+       86.11
+      ],
+      "correct_and_unique_pct": 8.97,
+      "mean_tied_versions": 13.38,
+      "median_tied": 5.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       97.01,
+       85.07,
+       77.61
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.67,
+       84.44,
+       77.78
+      ],
+      "correct_and_unique_pct": 5.97,
+      "mean_tied_versions": 15.6,
+      "median_tied": 5
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       85.16,
+       76.56,
+       71.09
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.95,
+       78.1,
+       72.73
+      ],
+      "correct_and_unique_pct": 6.25,
+      "mean_tied_versions": 9.34,
+      "median_tied": 4.0
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-anchor, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.09,
+     86.41,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.53,
+     87.24,
+     83.31
+    ],
+    "correct_and_unique_pct": 19.59,
+    "mean_tied_versions": 11.45,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.09,
+     86.41,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.53,
+     87.24,
+     83.31
+    ],
+    "correct_and_unique_pct": 19.59,
+    "mean_tied_versions": 11.54,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       89.22,
+       85.29
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       89.22,
+       85.29
+      ],
+      "correct_and_unique_pct": 35.29,
+      "mean_tied_versions": 11.25,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       88.14,
+       84.75
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.33,
+       89.33,
+       86.33
+      ],
+      "correct_and_unique_pct": 20.34,
+      "mean_tied_versions": 24.17,
+      "median_tied": 4
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       94.87,
+       91.03,
+       80.77
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.44,
+       90.28,
+       83.33
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 9.49,
+      "median_tied": 3.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       82.09,
+       77.61
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       80.0,
+       77.78
+      ],
+      "correct_and_unique_pct": 8.96,
+      "mean_tied_versions": 9.96,
+      "median_tied": 3
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.06,
+       82.81,
+       78.12
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       90.5,
+       83.88,
+       79.34
+      ],
+      "correct_and_unique_pct": 14.06,
+      "mean_tied_versions": 7.73,
+      "median_tied": 3.5
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-anchor, birth off": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.63,
+     87.1,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.99,
+     87.74,
+     83.24
+    ],
+    "correct_and_unique_pct": 16.59,
+    "mean_tied_versions": 14.75,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.63,
+     87.1,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.99,
+     87.74,
+     83.24
+    ],
+    "correct_and_unique_pct": 16.59,
+    "mean_tied_versions": 14.82,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       89.22,
+       82.35
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       89.22,
+       82.35
+      ],
+      "correct_and_unique_pct": 31.37,
+      "mean_tied_versions": 13.99,
+      "median_tied": 2.5
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       91.53,
+       88.14,
+       84.75
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.0,
+       87.0,
+       84.0
+      ],
+      "correct_and_unique_pct": 20.34,
+      "mean_tied_versions": 29.37,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       97.44,
+       93.59,
+       84.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.22,
+       93.06,
+       86.11
+      ],
+      "correct_and_unique_pct": 12.82,
+      "mean_tied_versions": 13.21,
+      "median_tied": 5.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       86.57,
+       79.1
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       85.56,
+       78.89
+      ],
+      "correct_and_unique_pct": 5.97,
+      "mean_tied_versions": 15.46,
+      "median_tied": 5
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       86.72,
+       81.25,
+       77.34
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       87.6,
+       82.23,
+       78.51
+      ],
+      "correct_and_unique_pct": 10.94,
+      "mean_tied_versions": 9.18,
+      "median_tied": 4.0
+     }
+    }
+   }
+  },
+  "functions >=0, lineage-anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.32,
+     86.87,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.82,
+     87.82,
+     83.46
+    ],
+    "correct_and_unique_pct": 19.12,
+    "mean_tied_versions": 11.46,
+    "median_tied": 3.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     93.32,
+     86.87,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.82,
+     87.82,
+     83.46
+    ],
+    "correct_and_unique_pct": 19.12,
+    "mean_tied_versions": 11.55,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       98.04,
+       89.22,
+       85.29
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       98.04,
+       89.22,
+       85.29
+      ],
+      "correct_and_unique_pct": 35.29,
+      "mean_tied_versions": 11.25,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       93.22,
+       86.44,
+       79.66
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.33,
+       87.33,
+       82.33
+      ],
+      "correct_and_unique_pct": 15.25,
+      "mean_tied_versions": 24.15,
+      "median_tied": 4
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       94.87,
+       91.03,
+       80.77
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       94.44,
+       90.28,
+       83.33
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 9.49,
+      "median_tied": 3.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       85.07,
+       80.6
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       84.44,
+       82.22
+      ],
+      "correct_and_unique_pct": 8.96,
+      "mean_tied_versions": 10.07,
+      "median_tied": 4
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       89.84,
+       83.59,
+       78.91
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.32,
+       84.71,
+       79.75
+      ],
+      "correct_and_unique_pct": 14.84,
+      "mean_tied_versions": 7.71,
+      "median_tied": 3.0
+     }
+    }
+   }
+  },
+  "functions >=20, lineage-anchor, birth 0.9": {
+   "aletheia_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.34,
+    "median_tied": 2.0
+   },
+   "embeddings_common": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.63,
+     87.33,
+     80.88
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.99,
+     88.03,
+     83.02
+    ],
+    "correct_and_unique_pct": 16.36,
+    "mean_tied_versions": 14.72,
+    "median_tied": 4.0
+   },
+   "aletheia_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.63,
+     87.33,
+     80.88
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.99,
+     88.03,
+     83.02
+    ],
+    "correct_and_unique_pct": 16.36,
+    "mean_tied_versions": 14.79,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 102,
+     "aletheia": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       96.08,
+       88.24,
+       84.31
+      ],
+      "correct_and_unique_pct": 41.18,
+      "mean_tied_versions": 12.41,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 102,
+      "packages": 102,
+      "correct_major_minor_patch": [
+       97.06,
+       89.22,
+       81.37
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.06,
+       89.22,
+       81.37
+      ],
+      "correct_and_unique_pct": 31.37,
+      "mean_tied_versions": 13.93,
+      "median_tied": 2.0
+     }
+    },
+    "2-3": {
+     "bundles": 26,
+     "aletheia": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       88.14,
+       81.36,
+       76.27
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       89.67,
+       83.67,
+       77.67
+      ],
+      "correct_and_unique_pct": 30.51,
+      "mean_tied_versions": 15.42,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "instances": 59,
+      "packages": 50,
+      "correct_major_minor_patch": [
+       91.53,
+       88.14,
+       81.36
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.0,
+       87.0,
+       82.0
+      ],
+      "correct_and_unique_pct": 16.95,
+      "mean_tied_versions": 29.37,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 13,
+     "aletheia": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       83.33,
+       65.38,
+       62.82
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       81.94,
+       65.28,
+       63.19
+      ],
+      "correct_and_unique_pct": 25.64,
+      "mean_tied_versions": 8.91,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "instances": 78,
+      "packages": 72,
+      "correct_major_minor_patch": [
+       97.44,
+       93.59,
+       84.62
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       97.22,
+       93.06,
+       86.11
+      ],
+      "correct_and_unique_pct": 12.82,
+      "mean_tied_versions": 13.15,
+      "median_tied": 5.0
+     }
+    },
+    "10-23": {
+     "bundles": 6,
+     "aletheia": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       86.57,
+       68.66,
+       67.16
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       91.11,
+       66.67,
+       65.93
+      ],
+      "correct_and_unique_pct": 31.34,
+      "mean_tied_versions": 10.97,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "instances": 67,
+      "packages": 45,
+      "correct_major_minor_patch": [
+       91.04,
+       86.57,
+       80.6
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       92.22,
+       85.56,
+       81.11
+      ],
+      "correct_and_unique_pct": 7.46,
+      "mean_tied_versions": 15.4,
+      "median_tied": 5
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       78.91,
+       67.97,
+       60.94
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       80.58,
+       69.42,
+       62.81
+      ],
+      "correct_and_unique_pct": 17.97,
+      "mean_tied_versions": 3.49,
+      "median_tied": 2.0
+     },
+     "embeddings": {
+      "instances": 128,
+      "packages": 121,
+      "correct_major_minor_patch": [
+       87.5,
+       82.03,
+       78.12
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       88.43,
+       83.06,
+       79.34
+      ],
+      "correct_and_unique_pct": 10.94,
+      "mean_tied_versions": 9.19,
+      "median_tied": 4.0
+     }
+    }
+   }
+  }
+ }
+}

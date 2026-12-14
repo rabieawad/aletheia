@@ -18,7 +18,8 @@
 //   <out>/<id>.summary.json      counts, and "groundTruth": the bundle's package@version list from meta.json
 // - Version strings: every string literal that looks like a version (1.2.3, v1.2.3-beta) -> "⟨version⟩".
 //
-// usage: node extract_bundle_units.mjs --bundles <work/bundles> --out <dir> [--units <work/units>] [--ids a,b]
+// usage: node extract_bundle_units.mjs --bundles <work/bundles> --out <dir> [--units <work/units>] [--ids a,b] [--kinds function,...]
+// --kinds: write only units of these kinds (default all); "index" stays the unit's position among all units.
 import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
@@ -181,7 +182,8 @@ const unitId = (kind, text) => KIND_LETTER[kind] + crypto.createHash("sha256").u
 function lineStarts(code) { const s = [0]; for (let i = 0; i < code.length; i++) if (code.charCodeAt(i) === 10) s.push(i + 1); return s; }
 function lineCol(starts, pos) { let lo = 0, hi = starts.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (starts[m] <= pos) lo = m; else hi = m - 1; } return [lo + 1, pos - starts[lo]]; }
 
-export function extractBundle(bundleDir, bid, outDir, packageUnits, groundTruth = []) {
+export function extractBundle(bundleDir, bid, outDir, packageUnits, groundTruth = [], opts = {}) {
+    const keepKind = opts.kinds?.length ? new Set(opts.kinds) : null; // --kinds: write only these kinds
     const code = fs.readFileSync(path.join(bundleDir, "bundle.js"), "utf8");
     const mapFile = path.join(bundleDir, "bundle.js.map");
     const smc = fs.existsSync(mapFile) ? new SourceMapConsumer(JSON.parse(fs.readFileSync(mapFile, "utf8"))) : null;
@@ -259,6 +261,7 @@ export function extractBundle(bundleDir, bid, outDir, packageUnits, groundTruth 
                 }
             }
         }
+        if (keepKind && !keepKind.has(r.kind)) continue; // "index" stays the position among ALL units
         rows.push({ id: `${bid}#${i}`, kind: r.kind, index: i, name: r.name, text: r.text, bytes: Buffer.byteLength(r.text),
             textId, line, column: col, path: r.path, parent: r.parent ? (index.get(r.parentRec) ?? null) : null, source, original });
         stats.occurrences++;
@@ -272,7 +275,7 @@ export function extractBundle(bundleDir, bid, outDir, packageUnits, groundTruth 
     fs.closeSync(fd);
     fs.renameSync(tmp, path.join(outDir, `${fsName}.bundle.jsonl`));
     fs.writeFileSync(path.join(outDir, `${fsName}.originals.jsonl`), [...originals.values()].map((u) => JSON.stringify(u)).join("\n") + (originals.size ? "\n" : ""));
-    Object.assign(stats, { units: rows.length, originals: originals.size, bundleBytes: Buffer.byteLength(code), groundTruth });
+    Object.assign(stats, { kinds: keepKind ? [...keepKind] : "all", units: rows.length, originals: originals.size, bundleBytes: Buffer.byteLength(code), groundTruth });
     fs.writeFileSync(path.join(outDir, `${fsName}.summary.json`), JSON.stringify(stats, null, 1));
     return stats;
 }
@@ -281,6 +284,8 @@ export function extractBundle(bundleDir, bid, outDir, packageUnits, groundTruth 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
     const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
     const bundlesDir = arg("--bundles"), out = arg("--out"), unitsDir = arg("--units"), only = arg("--ids");
+    const kinds = arg("--kinds")?.split(",").map((k) => k.trim()).filter(Boolean);
+    for (const k of kinds ?? []) if (!(k in KIND_LETTER)) { console.error(`unknown unit kind ${k}`); process.exit(2); }
     if (!bundlesDir || !out) { console.error("usage: --bundles DIR --out DIR [--units DIR] [--ids a,b]"); process.exit(2); }
     let ids = fs.readdirSync(bundlesDir).filter((d) => fs.existsSync(path.join(bundlesDir, d, "bundle.js"))).sort();
     if (only) { const keep = new Set(only.split(",")); ids = ids.filter((d) => keep.has(d)); }
@@ -294,7 +299,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
             const pv = new Map();
             for (const gt of meta.groundTruth ?? []) { const i = gt.lastIndexOf("@"); if (i > 0) pv.set(gt.slice(0, i), gt.slice(i + 1)); }
             const packageUnits = unitsDir ? await loadPackageUnits(unitsDir, pv) : null;
-            const s = extractBundle(path.join(bundlesDir, id), id, out, packageUnits, meta.groundTruth ?? []);
+            const s = extractBundle(path.join(bundlesDir, id), id, out, packageUnits, meta.groundTruth ?? [], { kinds });
             for (const k in tot) tot[k] += s[k];
             console.log(`bundle-units ${id}: ${s.units} units ${JSON.stringify(s.byKind)}; ${s.inGroundTruthPackage} from a known package version, ` +
                 `${s.withOriginal} with their original, ${s.originalInPackageVersion} of those in the package units of that version`);

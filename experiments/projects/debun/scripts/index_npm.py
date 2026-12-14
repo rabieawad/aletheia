@@ -1,0 +1,52 @@
+"""Download (our downloader), build pseudo-bundles, fingerprint (dolospy) and extract function units for the npm
+packages in input/npm-packages.txt, one package at a time (a failure stops only that package).
+
+Everything goes through the pipeline's own index step (aletheia_pipeline.steps.ensure_index) with this project's
+config.yaml: download_source mirror -> work/download/, index -> work/index/, selections -> work/selected-files/,
+pseudo-bundles -> work/pseudobundles/, units -> work/dataset/. A package already in work/index/_manifest.json is
+skipped, so the script can be rerun after an interruption. Progress: work/logs/pipeline.log, work/index_npm.json.
+
+Usage (from the repository root):  .venv/bin/python projects/debun/scripts/index_npm.py
+"""
+import datetime
+import json
+import os
+import sys
+import time
+import traceback
+from pathlib import Path
+
+PROJ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJ.parents[1] / "pipeline"))
+# the preprocessor and the unit extractor run node: use the repository's own copy
+os.environ["PATH"] = str(PROJ.parents[1] / ".deps/node/bin") + os.pathsep + os.environ.get("PATH", "")
+from aletheia_pipeline import steps  # noqa: E402
+from aletheia_pipeline.config import load_config  # noqa: E402
+from aletheia_pipeline.util import log, setup_logging  # noqa: E402
+
+cfg = load_config(str(PROJ / "config.yaml"))
+cfg.ensure_dirs()
+setup_logging(cfg)
+pkgs = [l.strip() for l in cfg.input.read_text().splitlines() if l.strip()]
+status_file = cfg.work / "index_npm.json"
+status = json.loads(status_file.read_text()) if status_file.exists() else {}
+pre = steps.Preprocessor(cfg)
+try:
+    for i, pkg in enumerate(pkgs, 1):
+        if pkg in steps.load_manifest(cfg)["packages"]:
+            log.info("[%d/%d] %s: already indexed, skipped", i, len(pkgs), pkg)
+            continue
+        t0 = time.time()
+        log.info("[%d/%d] %s: start", i, len(pkgs), pkg)
+        try:
+            steps.ensure_index(cfg, {pkg: set()}, pre)
+            e = steps.load_manifest(cfg)["packages"].get(pkg, {})
+            status[pkg] = {"state": "ok", "indexed_versions": len(e.get("versions", [])), "seconds": round(time.time() - t0)}
+        except Exception as ex:  # noqa: BLE001
+            status[pkg] = {"state": "failed", "error": str(ex), "trace": traceback.format_exc()[-2000:]}
+            log.error("%s failed: %s", pkg, ex)
+        status[pkg]["at"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+        status_file.write_text(json.dumps(status, indent=1))
+        log.info("[%d/%d] %s: %s", i, len(pkgs), pkg, status[pkg])
+finally:
+    pre.stop()

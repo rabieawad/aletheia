@@ -18,5 +18,14 @@ export async function resolve(specifier, context, nextResolve) {
     ) {
         return { url: new URL("./bun-serve-capture.mjs", import.meta.url).href, shortCircuit: true };
     }
+    // The preprocessor's file selection: wrapped so the pipeline can record which files each pseudo-bundle is made of
+    // (pipeline/js/file-selector-capture.mjs; it behaves like the original unless ALETHEIA_SELECTION_DIR is set).
+    if (
+        specifier === "../file-selector.mjs" &&
+        context.parentURL &&
+        context.parentURL.endsWith("/aletheia-preprocessor.mjs")
+    ) {
+        return { url: new URL("./file-selector-capture.mjs", import.meta.url).href, shortCircuit: true };
+    }
     return nextResolve(specifier, context);
 }

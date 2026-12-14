@@ -28,6 +28,44 @@ from aletheia_pipeline.util import dir_size, read_json  # noqa: E402
 
 RUN_PY = PIPELINE / "run.py"
 
+DOWNLOAD_SOURCES = {
+    "original": "Original (Aletheia's npm_mirror.py)",
+    "mirror": "Fixed (download.py: retried, resumable, kept)",
+}
+DOWNLOAD_EXPLAINER = """
+**Step 1, the version list, is the same in both modes:** Aletheia's original `local_version_fetcher.py` lists every
+plain `x.y.z` version of each package (pre-releases such as `-beta` are left out).
+
+**Step 2, downloading the tarballs, has two implementations:**
+
+| | Original | Fixed |
+|---|---|---|
+| code | Aletheia's `npm_mirror.py`, unchanged | the pipeline's `download.py` |
+| a failed version (429, 5xx, network error, broken archive) | dropped **without retry**; network errors without even a warning | retried at once, then in up to 3 later rounds; what still fails is listed in `missing.txt` and retried by the next run |
+| files | temporary staging folder, downloaded again on every run | kept in the download folder; versions already there are not downloaded again |
+| unpacking | only `*.js` / `*.json`, `package/` stripped | the same rules |
+
+**Why it was changed:** with the original downloader a version that fails once is silently absent from the index,
+so Aletheia cannot detect it and names a neighbouring version instead. In the top-50 project the original run missed
+434 versions in 54 of 358 packages; the fixed one missed 3 of 35,341 (2 no longer on npm, 1 broken archive).
+
+**What stays the same:** the fingerprints come from Aletheia's original preprocessor and dolospy in both modes, so a
+version that both modes download is fingerprinted identically. Choose *Original* to reproduce Aletheia as published,
+*Fixed* for a complete index.
+
+**Records of what had to be downloaded and what did not arrive** (both modes):
+
+| | Original | Fixed |
+|---|---|---|
+| folder | `<work>/download-original/` (written by the pipeline; `npm_mirror.py` keeps no list) | `<download folder>/` |
+| to download | `plan.json` | `plan.json` |
+| every attempt | `state.jsonl` | `state.jsonl` |
+| not downloaded | `missing.txt`, `report.md` / `report.json` | `missing.txt`, `report.md` / `report.json` |
+| reasons | `http_<code>` when `npm_mirror.py` logged one, otherwise `not_downloaded` (it gives no reason for network errors, broken archives or packages without *.js / *.json) | the exact reason (429, 5xx, 404, connection error, broken archive, no .js files, ...) |
+
+Note: the embedding-unit backfill always uses the original `npm_mirror.py` and is not recorded.
+"""
+
 ap = argparse.ArgumentParser()
 ap.add_argument("--config", default=str(PIPELINE / "config.yaml"))
 ARGS, _ = ap.parse_known_args()
@@ -192,12 +230,42 @@ with st.sidebar.form("cfg"):
     keep_mirror = st.checkbox("Keep downloaded package sources (batch)", cfg.keep_mirror)
     save_pb = st.checkbox("Save pseudo-bundles while indexing", cfg.save_pseudobundles,
                           help="work/pseudobundles/<package>/<version>.js.gz (gzipped), one per indexed version")
+
+    st.caption("Package downloads (for the index)")
+    dl_source = st.radio(
+        "Download", list(DOWNLOAD_SOURCES), index=list(DOWNLOAD_SOURCES).index(cfg.download_source),
+        format_func=DOWNLOAD_SOURCES.get,
+        help="Both use Aletheia's original local_version_fetcher.py for the version list, and the files are unpacked "
+             "the same way (only *.js / *.json, 'package/' stripped), so a version that both download gets the same "
+             "fingerprints. They differ only in which versions actually arrive. See 'Why two download modes?' below.")
+    with st.expander("Why two download modes?"):
+        st.markdown(DOWNLOAD_EXPLAINER)
+        for label, root in (("Original", cfg.original_download_root), ("Fixed", cfg.download_root)):
+            rep = root / "report.json"
+            if rep.exists():
+                t = (read_json(rep) or {}).get("totals", {})
+                st.caption(f"{label} mode, this project so far: {t.get('ok', '?')} of {t.get('wanted', '?')} "
+                           f"versions downloaded, {t.get('missing', '?')} not (list: {root / 'missing.txt'})")
+    mirror_on = dl_source == "mirror"
+    dl_dir = st.text_input("Download folder (fixed mode)", cfg.download_dir, disabled=not mirror_on,
+                           help="Empty = <work directory>/download. Several projects may share one folder.")
+    c1, c2 = st.columns(2)
+    redl = c1.selectbox("Re-download (fixed mode)", ["none", "local", "online"],
+                        index=["none", "local", "online"].index(cfg.redownload), disabled=not mirror_on,
+                        help="none: reuse what is there. local: check finished versions against their manifests and "
+                             "re-download damaged ones. online: download every version again and replace those that differ.")
+    dl_workers = c2.number_input("Parallel downloads", 1, 64, cfg.download_workers, disabled=not mirror_on)
+    keep_dl = st.checkbox("Keep downloads after indexing (fixed mode)", cfg.keep_downloads, disabled=not mirror_on,
+                          help="Off: delete a package's versions from the download folder once it is indexed.")
+
     if st.form_submit_button("Save settings"):
         for key, val in dict(input_type=input_type, input_path=input_path, work_dir=work_dir, modes=modes or list(MODES),
                              query_transpile=query_transpile, k=int(k), w=int(w), workers=int(workers),
                              preprocessor_port=int(port), npm_registry=registry, webpack_version=webpack,
                              max_versions_per_package=int(maxv), evaluate_every=int(evaluate_every),
-                             keep_mirror=keep_mirror, save_pseudobundles=save_pb).items():
+                             keep_mirror=keep_mirror, save_pseudobundles=save_pb,
+                             download_source=dl_source, download_dir=dl_dir.strip(), redownload=redl,
+                             download_workers=int(dl_workers), keep_downloads=keep_dl).items():
             setattr(cfg, key, val)
         save_config(cfg, cfg.config_path)
         st.sidebar.success("Saved")
@@ -379,6 +447,10 @@ with tab_top:
 
     if CUR_PROJECT is None:
         st.info("Create or import a project, or pick one in the sidebar (Project).")
+    elif cfg.input_type == "bundles":  # e.g. a dataset of existing bundles: no jsDelivr ranking to manage here
+        st.markdown(f"### {CUR_PROJECT}")
+        st.info(f"This project works on existing bundles (`{cfg.input}`), not on a jsDelivr package ranking. "
+                "See the Input tab for its bundles and the Run tab to run it.")
     else:
         slug = CUR_PROJECT
         proj = P.load_project(slug)

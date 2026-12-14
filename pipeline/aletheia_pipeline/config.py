@@ -53,8 +53,24 @@ class Config:
     # --- indexing ---
     max_versions_per_package: int = 0  # 0 = all versions (paper). >0 keeps the newest N plus any version a bundle needs.
 
+    # --- downloads (extension; "original" = Aletheia's behaviour) ---
+    download_source: str = "original"  # where the index step gets package versions from:
+                                       # "original": Aletheia's npm_mirror.py into tmp/staging (skips failed versions
+                                       #             silently, nothing kept unless keep_mirror)
+                                       # "mirror":   download.py into the persistent mirror <download_dir>/mirror
+                                       #             (resumable, retried, missing.txt); versions already there are
+                                       #             NOT downloaded again; staging gets hard links to them
+                                       # Both use the original local_version_fetcher.py for the version list.
+    download_dir: str = ""  # "mirror" source: default <work_dir>/download
+    redownload: str = "none"  # "mirror" source, before downloading what is missing: "none" = reuse what is there,
+                              # "local" = check finished versions against their manifests, re-download damaged ones,
+                              # "online" = download every version again and replace folders that differ
+    download_workers: int = 8  # "mirror" source: tarballs downloaded at the same time
+    keep_downloads: bool = True  # "mirror" source: False = delete a package's versions from the mirror once it is
+                                 # indexed (a later run downloads them again if needed)
+
     # --- retention ---
-    keep_mirror: bool = False  # batch mode: keep downloaded package sources after indexing
+    keep_mirror: bool = False  # keep tmp/staging (the package sources the index step used) after indexing
     keep_compartments: bool = False  # keep extracted compartment code (comp.json)
     save_pseudobundles: bool = True  # save every pseudo-bundle the preprocessor builds while indexing
                                      # (work/pseudobundles/<pkg>/<version>.js.gz; pipeline/js/bun-serve-capture.mjs)
@@ -63,6 +79,28 @@ class Config:
     extract_units: bool = True  # while indexing, also extract each package's unique functions and useful
                                 # outside-function code into work/units/<pkg>.units.jsonl, and while
                                 # detecting, the same units of each bundle into work/bundle-units/
+    units_files: str = "preprocessor"  # which files of a package the units come from:
+                                   # "preprocessor": exactly the files the preprocessor put into each version's
+                                   #   pseudo-bundle, from the record of its fileSelector() call
+                                   #   (work/selected-files/, see record_file_selection); fileSelector() is not run
+                                   #   again; units are extracted after indexing, only for indexed versions
+                                   # "aletheia": the original fileSelector() called again by the unit extractor (it is
+                                   #   not deterministic, so it can pick other files than the preprocessor did)
+                                   # both -> js/extract_units_aletheia.mjs -> work/dataset/before-min/{packages,bundles}/
+                                   # "readable": src/ > lib/ > esm/ (js/extract_units.mjs -> work/units/,
+                                   #   work/bundle-units/); never overwrites the other two
+    unit_kinds: list = dataclasses.field(default_factory=list)  # unit kinds to extract: function, object, array, regex, class,
+                                                    # exports; empty = all. ["function"] = functions only (every
+                                                    # function, inner ones included; each unique text once per
+                                                    # package, with every occurrence in `where`)
+    record_file_selection: bool = True  # record the files of every pseudo-bundle the preprocessor builds
+                                        # (js/file-selector-capture.mjs -> work/selected-files/<pkg>/<version>.json:
+                                        # paths, sizes, sha256); needed by units_files "preprocessor"
+    minify_units: bool = True  # also write minified copies of the units (js/minify_units.mjs, Aletheia's swc
+                               # settings; what gets embedded) to work/dataset/after-min/ (units_files aletheia) or
+                               # work/units-min/, work/bundle-units-min/ (readable), right after each extraction
+    units_overwrite: bool = False  # False = keep a package's existing units file (skip it); True = extract again
+                                   # (index step and the `units` command; `units --force` = True)
 
     # --- streaming ---
     evaluate_every: int = 10  # re-compute metrics every N bundles in stream mode (0 = only at the end)
@@ -111,11 +149,32 @@ class Config:
 
     @property
     def units_dir(self) -> Path:  # extension: embedding units per package
-        return self.work / "units"
+        # Aletheia's file selection: the unified dataset (work/dataset/README.md), not minified
+        return self.work / ("dataset/before-min/packages" if self.units_files in ("aletheia", "preprocessor") else "units")
 
     @property
     def bundle_units_dir(self) -> Path:  # extension: embedding units per bundle (+ their originals)
-        return self.work / "bundle-units"
+        return self.work / ("dataset/before-min/bundles" if self.units_files in ("aletheia", "preprocessor") else "bundle-units")
+
+    @property
+    def units_min_dir(self) -> Path:  # extension: minified package units (embedded)
+        return self.work / ("dataset/after-min/packages" if self.units_files in ("aletheia", "preprocessor") else "units-min")
+
+    @property
+    def bundle_units_min_dir(self) -> Path:  # extension: minified bundle units
+        return self.work / ("dataset/after-min/bundles" if self.units_files in ("aletheia", "preprocessor") else "bundle-units-min")
+
+    @property
+    def selection_dir(self) -> Path:  # extension: record of the preprocessor's file selection per version
+        return self.work / "selected-files"
+
+    @property
+    def original_download_root(self) -> Path:  # extension: record of the original npm_mirror.py downloads
+        return self.work / "download-original"
+
+    @property
+    def download_root(self) -> Path:  # extension: persistent download (download.py): mirror/, state.jsonl, ...
+        return self._abs(self.download_dir) if self.download_dir else self.work / "download"
 
     @property
     def logs_dir(self) -> Path:
@@ -144,6 +203,17 @@ def load_config(path: str | None) -> Config:
     bad = set(cfg.modes) - set(MODES)
     if bad or not cfg.modes:
         raise ValueError(f"modes must be a non-empty subset of {MODES}, got {cfg.modes}")
+    if cfg.download_source not in ("original", "mirror"):
+        raise ValueError("download_source must be 'original' or 'mirror'")
+    if cfg.units_files not in ("preprocessor", "aletheia", "readable"):
+        raise ValueError("units_files must be 'preprocessor', 'aletheia' or 'readable'")
+    bad = [k for k in (cfg.unit_kinds or []) if k not in ("function", "object", "array", "regex", "class", "exports")]
+    if bad:
+        raise ValueError(f"unit_kinds: unknown kind(s) {bad}")
+    if cfg.units_files == "preprocessor" and cfg.extract_units and not cfg.record_file_selection:
+        raise ValueError("units_files 'preprocessor' needs record_file_selection: true")
+    if cfg.redownload not in ("none", "local", "online"):
+        raise ValueError("redownload must be 'none', 'local' or 'online'")
     if cfg.input_type not in ("packages", "bundles"):
         raise ValueError("input_type must be 'packages' or 'bundles'")
     return cfg

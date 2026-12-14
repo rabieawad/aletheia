@@ -83,7 +83,7 @@ logs/              pipeline.log, preprocessor.log
 | `aletheia_pipeline/detect.py` | **new (thin glue)**: implements the matching step described in §3 with dolospy's `matchExternal`/`matchTokens`, writing the notebooks' result format |
 | `aletheia_pipeline/evaluate.py` | executes the original notebook functions; adds "correct & unique" and "mean tied versions" |
 | `bin/pnpm`, `py/run_with_registry.py` | runtime shims (webpack version pin, registry host) |
-| `js/extract_units.mjs`, `js/extract_bundle_units.mjs`, `aletheia_pipeline/units.py` | **extension, not Aletheia**: embedding units per package (below). Reads the downloaded package files only; the index and results are unchanged |
+| `js/extract_units.mjs`, `js/extract_units_aletheia.mjs`, `js/extract_bundle_units.mjs`, `aletheia_pipeline/units.py` | **extension, not Aletheia**: embedding units per package (below). Reads the downloaded package files only; the index and results are unchanged |
 
 ## Extension: embedding units per package
 
@@ -111,6 +111,49 @@ one line per **unique** unit of that package (exact string match after normalisa
   `dist/` (`dist/` only if nothing else); tests, examples, docs, locales, coverage and build-config files skipped.
   Only `.js` files exist in the mirror (the original `npm_mirror.py` keeps `*.js` / `*.json`).
 
+**Variant with Aletheia's file selection: `js/extract_units_aletheia.mjs`.** The same units, ids and output
+format, but from exactly the files Aletheia packs into its pseudo-bundle: it calls the ORIGINAL `fileSelector()`
+of `aletheia-code/scripts/file-selector.mjs` (unpkg/jsdelivr > browser > exports > main/module/index, then every
+relative import followed; not re-implemented). A selected `.json` file is read as `module.exports = <json>`. Why:
+on 17 bundled packages, the readable-code selection above covered 40% of the bundled code (webpack mostly bundles
+the built `dist/` entry), Aletheia's selection 67%, both together 83%. Same CLI as `extract_units.mjs`:
+`node pipeline/js/extract_units_aletheia.mjs --mirror <NPM_DIR> --out <dir> --packages <json> [--versions <json>]`
+(write to a different `--out` than `work/units/`). Tests, `pipeline/js/test/extract_units_aletheia.test.mjs`:
+```bash
+node --test pipeline/js/test/*.test.mjs                          # fixtures, one per fileSelector() branch
+ALETHEIA_NET_TESTS=1 node --test pipeline/js/test/*.test.mjs     # + every package with a saved pseudo-bundle:
+#   rebuilt like npm_mirror.py, the selected files = the modules of the indexed pseudo-bundle, and readDirOrFile()
+#   rebuilds that pseudo-bundle byte for byte
+```
+
+**Default since 2026-12-12: `units_files: preprocessor`, the preprocessor's own selection, recorded.**
+`fileSelector()` is not deterministic (the order in which it reads a version's `package.json` files depends on
+timing, and decides the "main" one on ties), so calling it a second time in the unit extractor could pick other
+files than the ones that were fingerprinted (htm, tippy.js, ...: fingerprints but no units). Now nothing selects
+twice:
+- While indexing, `js/alias-loader.mjs` redirects the preprocessor's import of `../file-selector.mjs` to
+  `js/file-selector-capture.mjs`, which calls the ORIGINAL `fileSelector()`, passes its result on unchanged and
+  writes it down (`record_file_selection: true`, the default):
+  `work/selected-files/<pkg>/<version>.json` = `{package, version, selected_at, fallback, files: [{path, exists,
+  bytes, sha256}]}`, paths relative to the version folder, in pseudo-bundle order. If a package is indexed again
+  and a version's selection differs, the old record is kept as `<version>.replaced-<time>.json`.
+- After dolospy has indexed the packages (before the staging folder is deleted), the units are extracted from
+  exactly those files, only for the versions that are in the index (`extract_units_aletheia.mjs --selection
+  work/selected-files`). Every file's sha256 is checked against the record; a version without a record, or with a
+  file that differs, gets no units (`versionsWithoutSelection`, `versionsSelectionMismatch` in the package's
+  `.summary.json`). Fingerprints and units therefore cover the same versions and the same bytes.
+- **Failures are recorded too.** If `fileSelector()` throws, `file-selector-capture.mjs` writes
+  `work/selected-files/<pkg>/<version>.error.json` (`stage: "fileSelector"`, the error and its stack) and rethrows.
+  If the selection worked but the pseudo-bundle could not be built (e.g. a selected file that does not exist),
+  `bun-serve-capture.mjs` writes the same file with `stage: "preprocess"`, the HTTP status and the preprocessor's
+  error text. Before, such a version was only a stack trace in `logs/preprocessor.log` and a "Preprocessor
+  returned error" line from dolospy. After every indexing run the pipeline writes
+  `work/selected-files/failures.csv` (package, version, stage, status, error) and `report.md` (counts per stage and
+  per error), so a later variation of the file selector can be run on exactly those versions.
+- The `units` backfill command uses the records too (it downloads the versions again and checks the sha256), so it
+  only works for versions indexed with recording on. Projects indexed before (top-50) have no records: use
+  `units_files: aletheia` for them (their configs say so).
+
 For packages indexed before this existed: `python pipeline/run.py units --config <config>` downloads them again
 (original version fetcher and npm mirror, limited to the versions in the index) into a temporary folder, a few
 packages at a time, extracts their units and deletes the download.
@@ -131,6 +174,90 @@ packages at a time, extracts their units and deletes the download.
   literal in the source file the bundler consumed (the map's `sourcesContent`), extracted exactly like the
   package units. `original` in the occurrence is its id; `inPackageVersion` says whether that text is also in
   the package units of that version (it is not when the bundler used e.g. `dist/` and the package side `src/`).
+
+- `work/units-min/`, `work/bundle-units-min/`: minified copies of the files above (`js/minify_units.mjs`, same
+  swc settings as Aletheia's index), for embedding less text. See `embeddings/README.md`.
+
+**Current unit data (2026-12-10):** the units of the first round (our own "readable" file selection: `work/units/`,
+`work/units-min/`, `embed_input_min/`) were deleted. The units made with Aletheia's file selection (all rounds,
+completed index) are unified in `work/dataset/`: `before-min/{packages,bundles}/` and `after-min/{packages,bundles}/`
+(see `work/dataset/README.md`). With `units_files: aletheia`, the `units` and `bundle-units` commands write to
+`work/dataset/before-min/`.
+
+### Download, retry, repair (`download`) and the three ways to get the files (`units --mode`)
+
+The `units` backfill used to download with the original `npm_mirror.py`, which **silently drops** a version when
+npm answers with an error (e.g. 429 too many requests) or the connection breaks, and deletes its mirror afterwards.
+In the first re-extraction with Aletheia's file selection this lost 727 of the 32,930 indexed versions (e.g.
+`bitmovin-player` 335 of 455, `mermaid` 100 of 183, `jquery-ui` 2 of 11), and nothing reported it.
+`aletheia_pipeline/download.py` downloads the same files, but resumably, with retries and repair:
+
+```bash
+python pipeline/run.py download --config projects/top-50/config.yaml               # every indexed version, kept
+python pipeline/run.py download --config ... --packages mermaid,htm --workers 8     # some packages
+python pipeline/run.py download --config ... --repair local                         # check folders, fix damaged
+python pipeline/run.py download --config ... --repair online                        # compare with npm, fix
+python pipeline/run.py download --config ... --report-only                          # only the report
+python pipeline/run.py units --config ... --units-files aletheia --mode download --force   # download all, then extract
+python pipeline/run.py units --config ... --units-files aletheia --mode stream --force     # per batch, deleted after
+python pipeline/run.py units --config ... --units-files aletheia --mode original --force   # Aletheia's npm_mirror.py
+python pipeline/run.py units --config ... --units-files aletheia --mirror DIR --force      # extract only
+```
+
+- **metadata**: each package's registry document (versions, tarball URLs, hashes) is saved to
+  `work/download/meta/<pkg>.json.gz` (`--refresh-meta`: fetch again). Failed fetches are retried in later rounds.
+- **versions**: those in Aletheia's index (`index/_manifest.json`); `--all-versions`: every plain version npm has.
+- **download**: checked against npm's sha512 / sha1, unpacked exactly like `npm_mirror.py` (names ending in `js` /
+  `json`, `package/` stripped; tested to give the same files as the original) into
+  `work/download/mirror/<pkg>@<version>/`, atomically. Each version's files and sha256 go to
+  `work/download/manifests/<pkg>@<version>.json`.
+- **retries**: every request is retried at once a few times (429 / 5xx / broken connection, honouring
+  `Retry-After`); what still failed is retried **later in the same run**, in up to `--passes` rounds (default 3)
+  with growing pauses.
+- **progress**: every attempt is appended at once to `work/download/state.jsonl`. Stop it any time (Ctrl-C,
+  crash, reboot) and run the same command again: it skips what is done and retries what is missing.
+- **what was NOT downloaded**: `work/download/missing.txt` (one `package@version reason` per line) and
+  `report.md` / `report.json` (per package: wanted, downloaded, missing with reasons), after every run; exit code
+  1 while anything is missing. The next run retries all of it, except what npm does not have (404, version not in
+  the registry); `--retry-all` tries those too.
+- **repair**: `--repair local` checks every finished folder against its manifest without network (changed,
+  missing or extra file, deleted folder) and downloads the damaged ones again; `--repair online` downloads every
+  finished version again, compares, replaces what differs and writes missing manifests (a version it cannot
+  download stays as it is). A folder that was unpacked but not recorded (a stop at that moment) is redone. The
+  result is in `work/download/repair.json` and in the report.
+- **units modes**: `download` (default) downloads everything first into `work/download` and keeps it, then
+  extracts; `stream` downloads one batch of packages at a time into `work/tmp`, extracts and deletes it (what was
+  not downloaded: `work/download-stream/missing.txt`); `original` is the old behaviour with Aletheia's own scripts.
+- Tests: `.venv/bin/python -m unittest discover -s pipeline/tests -v` (`ALETHEIA_NET_TESTS=1`: also a real npm
+  download compared with the original `npm_mirror.py`).
+
+### Downloads inside the Aletheia workflow (`batch` / `stream`, index step)
+
+By default the index step does what Aletheia does: `local_version_fetcher.py` lists the versions, `npm_mirror.py`
+downloads them into `work/tmp/staging`, and the folder is deleted after indexing. These config keys (or the flags,
+for one run) switch it to the persistent mirror above and control what is kept:
+
+| Config key | Flag | Values (default first) | Effect |
+|---|---|---|---|
+| `download_source` | `--download-source` | `original`, `mirror` | `mirror`: download.py into `<download_dir>/mirror` (resumable, retried, `missing.txt`); versions already there are not downloaded again; staging gets hard links to them |
+| `download_dir` | `--download-dir` | `<work_dir>/download` | where the mirror, manifests, state and report live (shared by `download`, `units`, `complete-index`) |
+| `redownload` | `--redownload` | `none`, `local`, `online` | before downloading what is missing: reuse / re-download damaged folders (manifest check) / re-download everything and replace what differs |
+| `download_workers` | `--workers` | `8` | tarballs at the same time |
+| `keep_downloads` | `--[no-]keep-downloads` | `true` | `false`: delete a package's versions from the mirror once it is indexed (downloaded again if a later run needs them) |
+| `keep_mirror` | `--[no-]keep-mirror` | `false` | keep `work/tmp/staging` after indexing |
+| `extract_units` | `--[no-]units` | `true` | extract embedding units while indexing / detecting |
+| `units_overwrite` | `--overwrite-units` / `--keep-units` | `false` | `false`: a package that already has a units file keeps it; `true`: extracted again (also for `units`, like `--force`) |
+
+```bash
+python pipeline/run.py batch --config projects/top-50/config.yaml --download-source mirror              # reuse + keep
+python pipeline/run.py batch --config ... --download-source mirror --redownload local                   # fix damaged first
+python pipeline/run.py batch --config ... --download-source mirror --redownload online --overwrite-units  # fresh files + units
+python pipeline/run.py stream --config ... --download-source mirror --no-keep-downloads --no-units      # nothing kept
+```
+
+The `mirror` source gives the same index as `npm_mirror.py` (checked on `is-number`, 15 versions: identical index
+file and units), except that versions `npm_mirror.py` would drop silently are retried and listed in `missing.txt`.
+The project configs keep `download_source: original`, so earlier results are unchanged.
 
 ## Deviations and caveats (read before reporting numbers)
 

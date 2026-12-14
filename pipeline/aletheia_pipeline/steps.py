@@ -240,6 +240,8 @@ class Preprocessor:
             "LOAD": str(self.cfg.preprocessor_load),
             "ALETHEIA_DEFINE_WRAPJSON": "1" if self.cfg.define_wrapjson else "0",
             "ALETHEIA_PSEUDOBUNDLE_DIR": str(self.cfg.pseudobundles_dir) if self.cfg.save_pseudobundles else "",
+            # (extension) record each pseudo-bundle's files (js/file-selector-capture.mjs)
+            "ALETHEIA_SELECTION_DIR": str(self.cfg.selection_dir) if self.cfg.record_file_selection else "",
             "NODE_OPTIONS": f"--import {JS_DIR / 'alias-hook.mjs'} --max-old-space-size=16000 "
                             + env.get("NODE_OPTIONS", ""),
         })
@@ -315,15 +317,27 @@ def ensure_index(cfg: Config, req: dict[str, set], pre: Preprocessor) -> list[st
         if cfg.max_versions_per_package > 0:
             _limit_versions(versions_gz, req, cfg.max_versions_per_package)
 
-        # 2) original npm_mirror.py (extracts *.js / *.json of each version into NPM_DIR)
-        env_m = dict(env, NPM_DIR=str(cfg.staging_dir))
-        run([sys.executable, "npm_mirror.py", versions_gz], cwd=ORIG_SCRIPTS, env=env_m, check=False,
-            name="npm_mirror")
+        # 2) package files into NPM_DIR (staging)
+        if cfg.download_source == "mirror":
+            # (extension) download.py into the persistent mirror, then hard links into staging
+            _stage_from_mirror(cfg, versions_gz)
+        else:
+            # original npm_mirror.py (extracts *.js / *.json of each version into NPM_DIR)
+            env_m = dict(env, NPM_DIR=str(cfg.staging_dir))
+            cp = run([sys.executable, "npm_mirror.py", versions_gz], cwd=ORIG_SCRIPTS, env=env_m, check=False,
+                     name="npm_mirror", collect="Response code")
+            # (extension) keep what had to be downloaded and what did not arrive; npm_mirror.py itself keeps no list
+            record_original_download(cfg, versions_gz, cfg.staging_dir, cp.collected)
 
-        # (extension) embedding units from the same downloaded files; never affects the index
-        if cfg.extract_units:
-            from .units import extract as extract_units
-            extract_units(cfg, cfg.staging_dir, todo)
+        # (extension) embedding units from the same downloaded files; never affects the index.
+        # units_files "preprocessor": after indexing instead (below), from the files the preprocessor selected.
+        if cfg.extract_units and cfg.units_files != "preprocessor":
+            from .units import extract as extract_units, units_file
+            unit_pkgs = todo if cfg.units_overwrite else [p for p in todo if not units_file(cfg, p).exists()]
+            if len(unit_pkgs) < len(todo):
+                log.info("Units: keeping the existing units of %d package(s) (units_overwrite: false)",
+                         len(todo) - len(unit_pkgs))
+            extract_units(cfg, cfg.staging_dir, unit_pkgs)
 
         # 3) original preprocessor server + 4) dolospy preindexer
         pre.start()
@@ -350,11 +364,225 @@ def ensure_index(cfg: Config, req: dict[str, set], pre: Preprocessor) -> list[st
             if missing:
                 log.warning("%s: version(s) %s could not be indexed", pkg, ", ".join(missing))
         write_json(manifest_path(cfg), man)
+        if cfg.record_file_selection:
+            selection_report(cfg)
+
+        # (extension) units_files "preprocessor": units from exactly the files each indexed version's pseudo-bundle
+        # was made of (recorded by js/file-selector-capture.mjs), only for the versions now in the index
+        if cfg.extract_units and cfg.units_files == "preprocessor":
+            from .units import extract as extract_units, units_file
+            unit_pkgs = todo if cfg.units_overwrite else [p for p in todo if not units_file(cfg, p).exists()]
+            if len(unit_pkgs) < len(todo):
+                log.info("Units: keeping the existing units of %d package(s) (units_overwrite: false)",
+                         len(todo) - len(unit_pkgs))
+            indexed = {p: man["packages"][p]["versions"] for p in unit_pkgs if man["packages"][p]["versions"]}
+            extract_units(cfg, cfg.staging_dir, sorted(indexed), indexed)
+
+        if cfg.download_source == "mirror" and not cfg.keep_downloads:
+            _drop_from_mirror(cfg, todo)
     finally:
         if not cfg.keep_mirror:
-            clear_dir(cfg.staging_dir)
+            clear_dir(cfg.staging_dir)  # with the "mirror" source these are only hard links
         clear_dir(reqdir)
     return todo
+
+
+def _stage_from_mirror(cfg: Config, versions_gz: Path):
+    """(extension) download_source "mirror": download the versions listed by local_version_fetcher.py into the
+    persistent mirror (download.py; what is already there is reused, see `redownload`), then hard-link each
+    version folder into staging, so the preprocessor and dolospy see exactly these versions, as with npm_mirror.py.
+    The unpacking rules are npm_mirror.py's (only *.js / *.json, "package/" stripped)."""
+    from .download import Downloader
+    with gzip.open(versions_gz) as f:
+        libs = json.load(f)
+    wanted = {pkg: sorted({m["version"] for m in metas}) for pkg, metas in libs.items()}
+    dl = Downloader(cfg.download_root, registry=cfg.npm_registry, workers=cfg.download_workers, log=log.info)
+    rep = dl.run(wanted, repair=None if cfg.redownload == "none" else cfg.redownload)
+    if rep["totals"]["missing"]:
+        log.warning("%d version(s) NOT downloaded (%s); they are left out of the index, as npm_mirror.py would",
+                    rep["totals"]["missing"], dl.root / "missing.txt")
+    linked = 0
+    for pkg, vers in wanted.items():
+        for v in vers:
+            src = dl.folder(pkg, v)
+            if src.is_dir():
+                shutil.copytree(src, cfg.staging_dir / src.name, copy_function=_link_or_copy)
+                linked += 1
+    log.info("Staging: %d version folder(s) from the mirror %s", linked, dl.mirror)
+
+
+ORIGINAL_RECORD_HELP = """\
+Record of the ORIGINAL download mode (Aletheia's npm_mirror.py), written by the pipeline; npm_mirror.py itself
+keeps no list. Every indexing run adds to it:
+
+  plan.json      {package: [versions]} every version local_version_fetcher.py listed for download (all runs)
+  state.jsonl    one line per version per run: {"t", "package", "version", "status", "reason"}
+  missing.txt    "package@version reason" for each version whose LATEST attempt did not arrive
+  report.md/json totals per package and per reason (latest attempt of each version)
+
+status "ok": the version folder exists in staging after npm_mirror.py. "missing" reasons:
+  http_<code>          npm_mirror.py logged "Response code <code>, skipping <url>"
+  not_downloaded       no folder and no logged reason: a network error or broken archive (npm_mirror.py
+                       drops these without a message), or a tarball without any *.js / *.json file
+npm_mirror.py does not retry; a later run retries a version only if that package is indexed again.
+"""
+
+
+def record_original_download(cfg: Config, versions_gz: Path, staging: Path, warnings: list[str]) -> dict:
+    """(extension) After npm_mirror.py: compare the version list with the version folders that arrived and add the
+    result to <work>/download-original (see ORIGINAL_RECORD_HELP)."""
+    import re
+    root = cfg.original_download_root
+    root.mkdir(parents=True, exist_ok=True)
+    with gzip.open(versions_gz) as f:
+        libs = json.load(f)
+    http = {}
+    for line in warnings:
+        m = re.search(r"Response code (\d+), skipping (\S+)", line)
+        if m:
+            http[m.group(2)] = f"http_{m.group(1)}"
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    plan = read_json(root / "plan.json", {}) or {}
+    with open(root / "state.jsonl", "a") as st:
+        for pkg, metas in libs.items():
+            plan[pkg] = sorted(set(plan.get(pkg, [])) | {m["version"] for m in metas})
+            for m in metas:
+                folder = staging / f"{(m.get('name') or pkg).replace('/', '+')}@{m['version']}"
+                ok = folder.is_dir()
+                st.write(json.dumps({"t": now, "package": pkg, "version": m["version"],
+                                     "status": "ok" if ok else "missing",
+                                     "reason": None if ok else http.get(m.get("tarball"), "not_downloaded")}) + "\n")
+    write_json(root / "plan.json", plan)
+    (root / "README.txt").write_text(ORIGINAL_RECORD_HELP)
+    rep = original_download_report(root)
+    t = rep["totals"]
+    if t["missing"]:
+        log.warning("Original download: %d of %d version(s) did not arrive (%s)", t["missing"], t["wanted"],
+                    root / "missing.txt")
+    return rep
+
+
+def original_download_report(root: Path) -> dict:
+    """Rebuild missing.txt and report.md/json from state.jsonl (latest attempt per version)."""
+    latest = {}
+    if (root / "state.jsonl").exists():
+        with open(root / "state.jsonl") as f:
+            for line in f:
+                if line.strip():
+                    r = json.loads(line)
+                    latest[(r["package"], r["version"])] = r
+    plan = read_json(root / "plan.json", {}) or {}
+    per_pkg, by_reason, missing = {}, {}, []
+    for pkg, vers in sorted(plan.items()):
+        d = per_pkg.setdefault(pkg, {"wanted": len(vers), "ok": 0, "missing": {}})
+        for v in vers:
+            r = latest.get((pkg, v))
+            if r and r["status"] == "ok":
+                d["ok"] += 1
+            else:
+                why = r["reason"] if r else "not_attempted"
+                d["missing"].setdefault(why, []).append(v)
+                by_reason[why] = by_reason.get(why, 0) + 1
+                missing.append(f"{pkg}@{v} {why}")
+    totals = {"packages": len(plan), "wanted": sum(d["wanted"] for d in per_pkg.values()),
+              "ok": sum(d["ok"] for d in per_pkg.values()), "missing": len(missing)}
+    rep = {"created": datetime.datetime.now().isoformat(timespec="seconds"), "mode": "original (npm_mirror.py)",
+           "totals": totals, "missing_by_reason": by_reason,
+           "packages_incomplete": sorted(p for p, d in per_pkg.items() if d["missing"]), "packages": per_pkg}
+    (root / "missing.txt").write_text("".join(x + "\n" for x in missing))
+    (root / "report.json").write_text(json.dumps(rep, indent=1))
+    md = [f"# Download report, original mode (npm_mirror.py) ({rep['created']})", "",
+          f"- packages: {totals['packages']}", f"- versions wanted: {totals['wanted']}",
+          f"- downloaded: {totals['ok']}", f"- **NOT downloaded: {totals['missing']}** (list: `missing.txt`)", ""]
+    if by_reason:
+        md += ["| reason | versions |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(by_reason.items())] + [""]
+        md += ["## Not downloaded, per package", "", "| package | wanted | downloaded | missing (reason: versions) |",
+               "|---|---|---|---|"]
+        for p in rep["packages_incomplete"]:
+            d = per_pkg[p]
+            miss = "; ".join(f"{k}: {', '.join(v[:10])}{' ...' if len(v) > 10 else ''} ({len(v)})"
+                             for k, v in d["missing"].items())
+            md.append(f"| {p} | {d['wanted']} | {d['ok']} | {miss} |")
+        md.append("")
+    md.append("`not_downloaded`: npm_mirror.py gives no reason (network error, broken archive, or no *.js / *.json "
+              "files). npm_mirror.py does not retry. See README.txt.")
+    (root / "report.md").write_text("\n".join(md) + "\n")
+    return rep
+
+
+def selection_report(cfg: Config) -> dict:
+    """(extension) Summarise work/selected-files (js/file-selector-capture.mjs, js/bun-serve-capture.mjs) against the
+    index manifest: which versions were selected and indexed, which crashed in fileSelector(), which failed later in
+    the preprocessor. Writes selected-files/failures.csv (one line per failed version) and selected-files/report.md,
+    for a later variation of the file selector to retry exactly those versions."""
+    root = cfg.selection_dir
+    if not root.is_dir():
+        return {}
+    man = load_manifest(cfg).get("packages", {})
+    indexed = {(p, v) for p, e in man.items() for v in e.get("versions", [])}
+    fails, fallback, selected = [], 0, 0
+    for f in sorted(root.glob("*/*.json")):
+        if ".replaced-" in f.name:
+            continue
+        try:
+            r = json.loads(f.read_text())
+        except (OSError, json.JSONDecodeError):
+            continue
+        if f.name.endswith(".error.json"):
+            first = (r.get("error") or "").strip().splitlines()[:1]
+            fails.append([r.get("package"), r.get("version"), r.get("stage"), r.get("status", ""),
+                          first[0][:300] if first else "", r.get("at")])
+        else:
+            selected += 1
+            fallback += bool(r.get("fallback"))
+    by_stage, by_error = {}, {}
+    for row in fails:
+        by_stage[row[2]] = by_stage.get(row[2], 0) + 1
+        by_error[row[4]] = by_error.get(row[4], 0) + 1
+    with open(root / "failures.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["package", "version", "stage", "http_status", "error", "at"])
+        w.writerows(sorted(fails, key=lambda r: (str(r[0]), str(r[1]))))
+    rep = {"selected": selected, "fallback": fallback, "indexed": len(indexed), "failed": len(fails),
+           "failed_by_stage": by_stage}
+    md = [f"# File selection report ({datetime.datetime.now().isoformat(timespec='seconds')})", "",
+          "Written by the pipeline from the records of js/file-selector-capture.mjs (one JSON per version) and",
+          "js/bun-serve-capture.mjs (failed /preprocess requests). Aletheia's code is unchanged.", "",
+          f"- versions with a recorded selection: {selected} (of which Aletheia's fallback rule: {fallback})",
+          f"- versions in the index: {len(indexed)}",
+          f"- **versions that could not be indexed: {len(fails)}** (list: `failures.csv`)", ""]
+    if fails:
+        md += ["| stage | versions |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(by_stage.items())] + [""]
+        md += ["| error (first line) | versions |", "|---|---|"]
+        md += [f"| {k.replace('|', '/')} | {v} |" for k, v in sorted(by_error.items(), key=lambda x: -x[1])[:30]] + [""]
+    md += ["stage `fileSelector`: Aletheia's fileSelector() threw (stack in `<pkg>/<version>.error.json`).",
+           "stage `preprocess`: the files were selected, but building the pseudo-bundle failed (e.g. a selected file",
+           "that does not exist, a parse error in rewriteImports); the selection is in `<pkg>/<version>.json`.",
+           "A record replaced by a later run is kept as `*.replaced-<time>.json`."]
+    (root / "report.md").write_text("\n".join(md) + "\n")
+    if fails:
+        log.warning("File selection: %d version(s) could not be indexed (%s)", len(fails), root / "failures.csv")
+    return rep
+
+
+def _link_or_copy(src, dst):
+    try:
+        os.link(src, dst)
+    except OSError:  # another file system
+        shutil.copy2(src, dst)
+
+
+def _drop_from_mirror(cfg: Config, pkgs: list[str]):
+    """(extension) keep_downloads: false: delete the indexed packages' version folders from the mirror.
+    download.py then sees them as not downloaded and fetches them again if a later run needs them."""
+    mirror = cfg.download_root / "mirror"
+    n = 0
+    for pkg in pkgs:
+        for d in mirror.glob(f"{fs_name(pkg)}@*"):
+            if d.is_dir() and d.name.rpartition("@")[0] == fs_name(pkg):
+                shutil.rmtree(d, ignore_errors=True)
+                n += 1
+    log.info("Mirror: deleted %d version folder(s) of %d indexed package(s) (keep_downloads: false)", n, len(pkgs))
 
 
 def _index_versions(idx: Path) -> list[str]:

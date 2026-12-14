@@ -63,6 +63,38 @@ python check_outputs.py <folder with *.units.jsonl / *.bundle.jsonl> <folder wit
 Try the whole chain without a GPU or a model download first: `--model hash-ngram-test` (hashed character
 3-grams, for testing only) with `embed.py run` and then `match.py --run <that run> --device cpu`.
 
+## Minified units (less text to embed; the originals stay)
+
+`pipeline/js/minify_units.mjs` writes minified **copies** of the unit files; `work/units/` and
+`work/bundle-units/` are never changed. Every unit is minified with Aletheia's own index `minify()`
+(`aletheia-preprocessor.mjs`: swc, `compress.unsafe`, es5 target), wrapped in `module(...)` as the index does, so the
+package side and the bundle side go through the same transformation as Aletheia's index database.
+
+(First round, kept as history: these folders and `embed_input_min/` were deleted on 2026-12-10. The current units
+are in `projects/top-50/work/dataset/`.)
+
+```bash
+node pipeline/js/minify_units.mjs --dir projects/top-50/work/bundle-units projects/top-50/work/bundle-units-min
+node pipeline/js/minify_units.mjs --dir projects/top-50/work/units        projects/top-50/work/units-min
+python embeddings/pack_units.py projects/top-50/work/units-min embed_input_min/ --part-mb 500
+python embeddings/pack_units.py projects/top-50/work/bundle-units-min embed_input_min/ --name bundle-units
+scp embed_input_min/*.tgz marvin:~/embed_runs_min/input/
+# on Marvin: a separate root, so the original run is untouched
+EMBED_ROOT=~/embed_runs_min bash slurm/run_all.sh
+```
+
+- Same file names and row ids as the originals (a vector still traces back through `id` to the original unit's
+  `where`). `textId` = kind letter + sha256 of the **minified** text is the embedding key, so units that only
+  differ in formatting or local style are embedded once. Package copies drop `where` (it is in the original line).
+- Fields added: `origBytes`, `minified` (wrapper used: `expr`, `member`, `class-member`, `decl`,
+  `export-default`, or `false` = kept as it is: did not parse alone, larger than 4 MB, or crashed swc).
+- Wrappers: `module((x))` for expressions/functions/classes/assignments, `module({x})` for object members,
+  `module(class{x})` for class members, `var a=…` and `export default …` are minified without the keyword and
+  printed back with it. `⟨fn⟩` holes are swapped for a call swc keeps and restored. swc's es5 helpers
+  (`_type_of`, …) printed before the module are dropped, the calls to them stay.
+- swc panics on a few inputs (Rust abort); minifying runs in child processes and such a unit keeps its text.
+- Resumable: finished output files are skipped, a run writes `<file>.tmp` and renames it at the end.
+
 ## Matching and evaluation (`match.py`, on the cluster)
 
 Results go to `$EMBED_ROOT/match/<name>/`; read `eval/report.md` first. Every intermediate step is kept so it can
@@ -93,6 +125,16 @@ be looked at more closely, or re-scored without searching again (`--neighbors-fr
    by kind and by whether the unit's original text is in the package units (`units_by_kind.csv`), per bundle
    (`bundles.csv`), per unit (`units/<bid>.csv`), per bundle package/version scores (`packages/<bid>.json`).
 
+**Threshold sweep** (`--sweep`, the default of `run_all.sh`): every combination of `--sweep-tau`, `--sweep-delta`,
+`--sweep-window`, `--sweep-lone` (scoring) and `--sweep-min-score`, `--sweep-min-units` (which packages are
+reported) is scored on the saved neighbours, without searching again (1,728 settings by default). Results in
+`sweep/`: `grid.csv` (precision, recall, F1, macro F1, AP and unit credit accuracy of every setting),
+`sensitivity.csv` (best F1 per value of each setting), `report.md`. The settings are chosen by 5-fold
+cross-validation over bundles (`cv.csv`: for each fold the best setting on the other bundles, measured on the
+fold), which gives an honest estimate; then the full matching (versions, units, eval/) runs with the setting that
+is best on all bundles. Run a sweep later on an earlier search with
+`--name sweep --sweep --neighbors-from default`.
+
 `--queries originals` matches the unminified originals instead (what an ideal "un-minifier" would give): an upper
 bound that separates the cost of minification from the cost of the matching.
 
@@ -104,6 +146,7 @@ window or `--kinds`; use a new `--run` name for that.
 
 | Path | Changed? | What it does |
 | --- | --- | --- |
+| `../pipeline/js/minify_units.mjs` | new | minified copies of the unit files (Aletheia index minify) |
 | `pack_units.py` | new | packs `work/units/*.units.jsonl` / `work/bundle-units/*` into input archives |
 | `match.py`, `slurm/job_match.slurm`, `slurm/run_all.sh` | new | matching, version ranking, evaluation; one-command chain |
 | `models/hash_ngram.py` | new | `hash-ngram-test`: CPU test model, not for results |
@@ -116,3 +159,47 @@ window or `--kinds`; use a new `--run` name for that.
 
 Result file: `embedding` is float16, L2-normalised, 896 dims (jina-code-0.5b). `n_chunks` > 1 means the text was
 longer than the window and its vector is the token-weighted mean of overlapping chunks.
+
+## Known packages: versions only (Aletheia's setting)
+
+Aletheia's no-compartments mode is GIVEN each bundle's packages (the pnpm ground truth) and only finds their
+versions. `match.py --known-packages` does the same with the embeddings, without the search over all packages:
+
+```bash
+sbatch slurm/job_match.slurm --run jina-code-0.5b --name known --known-packages --tau 0.8
+```
+
+Per bundle and given package: every bundle unit against every version of that package (best similarity of the
+unit to a unit of that version); each unit is credited to the given package it matches best (>= `--tau`), weighted
+by specificity among the given packages and size; version score = weighted sum over the credited units; detected =
+every version tied for the top score. Evaluated per instance (bundle, true package) like Aletheia's
+`real_version_detection`: correct (true version among the detected), correct and unique, top-1 exact, correct
+major/minor, tied versions. Results: `match/<name>/eval/report.md`, `eval/instances.csv`, `packages/<bundle>.json`.
+A version without any unit in the unit files is not in the index (e.g. hls.js 1.7.4 with the readable-file units).
+
+## Adding a new set of units without embedding everything again (delta)
+
+For units re-extracted differently (e.g. with Aletheia's file selection, `pipeline/js/extract_units_aletheia.mjs`),
+only texts never embedded before are embedded; every vector is keyed by the textId of its minified text, so an
+identical text reuses the existing vector. On your machine (no embeddings needed there, only the unit files that
+were uploaded before):
+
+```bash
+python embeddings/delta_units.py --tag af --out embed_input_af \
+    --new      projects/top-50/work/dataset/after-min/packages projects/top-50/work/dataset/before-min/bundles \
+    --embedded embed_input_af/*.tgz
+scp embed_input_af/*.tgz <marvin>:~/embed_runs_min/input/
+```
+
+It writes `delta-af-partNNN.tgz` (only the new texts, once each), `units-af-partNNN.tgz` and
+`bundle-units-af-partNNN.tgz` (the whole new set WITHOUT text: `"text": null, "textCached": true`) and
+`delta-af.json` (counts). On Marvin:
+
+```bash
+cd ~/aletheia/embeddings && EMBED_ROOT=~/embed_runs_min TAG=af bash slurm/run_delta.sh
+```
+
+GPU shard jobs embed only `delta-af` into the run's cache (`_cache/shard-af-I-of-N/`; the earlier shards are not
+touched), one job writes the outputs of the new set from the cache (it stops with an error if a text-free unit has
+no vector), then matching runs on `--pkg-prefix units-af --bundle-prefix bundle-units-af` (default
+`--known-packages`). The earlier archives, outputs and matchings stay as they are.

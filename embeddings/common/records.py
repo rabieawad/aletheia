@@ -10,6 +10,10 @@ The same text in two packages has the same id and is embedded once.
 A <bundle>.bundle.jsonl has one line per OCCURRENCE (no deduplication), id "<bundle>#<n>", and "textId": the id a
 package unit with that exact text would have. Its vector is looked up by textId (each text is embedded once), and
 its output row keeps the occurrence id.
+
+A line with "textCached": true has no text ("text": null) and only its "textId": its vector must already be in the
+run's cache (delta_units.py writes such text-free copies for texts that were embedded before). Its vector is
+looked up like any other; embed.py stops with an error if it is not in the cache.
 """
 from __future__ import annotations
 
@@ -39,10 +43,11 @@ class Corpus:
     texts: dict[str, str]          # unit id -> text
     bad_files: dict[str, str]      # file name -> reason it was skipped
     total_functions: int           # all units read
+    cached_only: set[str] = field(default_factory=set)  # keys of "textCached" lines: vector must be in the cache
 
 
 def load_corpus(paths: list[Path], kinds: tuple[str, ...] = KINDS) -> Corpus:
-    files, texts, bad = [], {}, {}
+    files, texts, bad, cached_only = [], {}, {}, set()
     total = 0
     wanted = set(kinds)
     for p in paths:
@@ -55,6 +60,12 @@ def load_corpus(paths: list[Path], kinds: tuple[str, ...] = KINDS) -> Corpus:
                     rec = json.loads(line)
                     total += 1
                     text = rec.get("text")
+                    if rec.get("textCached") and rec.get("kind") in wanted and rec.get("textId"):
+                        cached_only.add(rec["textId"])
+                        ff.keys.append(rec["textId"])
+                        ff.ids.append(rec["id"])
+                        ff.kinds.append(rec["kind"])
+                        continue
                     if rec.get("kind") not in wanted or not isinstance(text, str) or not text.strip():
                         ff.skipped += 1
                         continue
@@ -72,5 +83,7 @@ def load_corpus(paths: list[Path], kinds: tuple[str, ...] = KINDS) -> Corpus:
             bad[p.name] = "no units"
             continue
         files.append(ff)
-    log.info("read %d files (%d skipped), %d units, %d unique texts", len(files), len(bad), total, len(texts))
-    return Corpus(files=files, texts=texts, bad_files=bad, total_functions=total)
+    cached_only -= texts.keys()
+    log.info("read %d files (%d skipped), %d units, %d unique texts%s", len(files), len(bad), total, len(texts),
+             f", {len(cached_only)} more without text (vectors from the cache)" if cached_only else "")
+    return Corpus(files=files, texts=texts, bad_files=bad, total_functions=total, cached_only=cached_only)

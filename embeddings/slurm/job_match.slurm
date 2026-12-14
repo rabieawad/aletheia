@@ -7,6 +7,7 @@
 #   sbatch slurm/job_match.slurm --run jina-code-0.5b
 #   sbatch slurm/job_match.slurm --run jina-code-0.5b --name oracle --queries originals
 #   sbatch slurm/job_match.slurm --run jina-code-0.5b --name t90 --tau 0.90 --neighbors-from default
+#   sbatch slurm/job_match.slurm --run jina-code-0.5b --name sweep --sweep --neighbors-from default   # many thresholds
 #
 # Needs: $EMBED_ROOT/input/units-part*.tgz + bundle-units-part*.tgz and their *.embeddings.tgz in
 # $EMBED_ROOT/output/<run>/ (all archives "done" in: python embed.py status --run <run>).
@@ -19,7 +20,7 @@
 #SBATCH --gpus=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=128G
-#SBATCH --time=08:00:00
+#SBATCH --time=01:00:00
 #SBATCH --output=match_%j.log
 #SBATCH --error=match_%j.log
 

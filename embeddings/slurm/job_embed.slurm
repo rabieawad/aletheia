@@ -25,7 +25,7 @@
 #SBATCH --gpus=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G
-#SBATCH --time=08:00:00
+#SBATCH --time=01:00:00
 #SBATCH --signal=B:USR1@300
 #SBATCH --output=embed_%j.log
 #SBATCH --error=embed_%j.log
@@ -80,6 +80,9 @@ if [[ $STATUS -eq 3 ]]; then
     fi
 elif [[ $STATUS -ne 0 ]]; then
     echo ">>> embed.py failed with exit code $STATUS"
+elif [[ "${THEN_SIMCACHE:-0}" == "1" ]]; then     # set by slurm/run_all.sh: all archives embedded -> similarities
+    echo ">>> Embedding done: submitting index + similarity jobs (slurm/run_simcache.sh)"
+    (cd "$CODE_DIR" && bash slurm/run_simcache.sh)
 elif [[ -n "${THEN_MATCH:-}" ]]; then             # set by slurm/run_all.sh: all archives embedded -> match
     echo ">>> Embedding done: submitting the matching job: $THEN_MATCH"
     # shellcheck disable=SC2086

@@ -7,7 +7,7 @@ that folder is deleted, pipeline/js/extract_units.mjs reads the same files and w
                                      regexes, class outlines, export lists), each with every place it occurs
     <work>/units/<pkg>.summary.json  counts and sizes
 
-While detecting, pipeline/js/extract_bundle_units.mjs writes the same units for each bundle:
+While detecting, pipeline/js/extract_bundle_units.mjs writes the same units for each bundle (and, with minify_units, minified copies of both: js/minify_units.mjs):
 
     <work>/bundle-units/<id>.bundle.jsonl     every unit of the bundle (all kinds, no deduplication); each carries its ground truth from
                                               the source map (package, version, original file and line) and the
@@ -28,6 +28,7 @@ import os
 import shutil
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -40,6 +41,13 @@ def units_file(cfg: Config, pkg: str) -> Path:
     return cfg.units_dir / f"{fs_name(pkg)}.units.jsonl"
 
 
+def units_script(cfg: Config) -> str:
+    """extract_units.mjs (readable sources) or extract_units_aletheia.mjs (Aletheia's file selection)."""
+    if cfg.units_files not in ("readable", "aletheia", "preprocessor"):
+        raise ValueError(f"units_files must be 'preprocessor', 'aletheia' or 'readable', not {cfg.units_files!r}")
+    return "extract_units.mjs" if cfg.units_files == "readable" else "extract_units_aletheia.mjs"
+
+
 def extract(cfg: Config, mirror: Path, pkgs: list[str], versions: dict[str, list[str]] | None = None,
             tmp: Path | None = None) -> bool:
     """Extract units for `pkgs` from a mirror folder. Never raises: a failure here must not stop indexing."""
@@ -50,16 +58,49 @@ def extract(cfg: Config, mirror: Path, pkgs: list[str], versions: dict[str, list
     pf, vf = tmp / "units-packages.json", tmp / "units-versions.json"
     pf.write_text(json.dumps(pkgs))
     heap = os.environ.get("ALETHEIA_UNITS_HEAP_MB", "6000")  # big packages (lodash, simple-icons) need more
-    cmd = ["node", f"--max-old-space-size={heap}", "--stack-size=20000", JS_DIR / "extract_units.mjs",
+    cmd = ["node", f"--max-old-space-size={heap}", "--stack-size=20000", JS_DIR / units_script(cfg),
            "--mirror", mirror, "--out", cfg.units_dir, "--packages", pf]
     if versions:
         vf.write_text(json.dumps(versions))
         cmd += ["--versions", vf]
+    if cfg.units_files == "preprocessor":
+        # the files the preprocessor selected while indexing (js/file-selector-capture.mjs); no new selection
+        cmd += ["--selection", cfg.selection_dir]
+    if cfg.unit_kinds:
+        cmd += ["--kinds", ",".join(cfg.unit_kinds)]
     try:
         cp = run(cmd, env=base_env(cfg), check=False, name="units")
-        return cp.returncode == 0
+        ok = cp.returncode == 0
     except Exception as e:  # noqa: BLE001
         log.warning("Unit extraction failed for %s: %s", ", ".join(pkgs[:5]), e)
+        return False
+    if cfg.minify_units:  # the units were just (re)written: minify exactly these again
+        minify(cfg, [fs_name(p) for p in pkgs], bundles=False, force=True, tmp=tmp)
+    return ok
+
+
+def minify(cfg: Config, names: list[str] | None = None, bundles: bool = False, force: bool = False,
+           tmp: Path | None = None) -> bool:
+    """Minified copies of unit files (js/minify_units.mjs: Aletheia's swc minify, what gets embedded):
+    <units_dir> -> <units_min_dir>, or the bundle dirs with bundles=True. names: package fs names / bundle ids
+    (None = all). Without force, outputs that exist are skipped (resumable). Never raises."""
+    src, dst = (cfg.bundle_units_dir, cfg.bundle_units_min_dir) if bundles else (cfg.units_dir, cfg.units_min_dir)
+    if not src.exists() or names == []:
+        return True
+    cmd = ["node", f"--max-old-space-size={os.environ.get('ALETHEIA_UNITS_HEAP_MB', '6000')}",
+           JS_DIR / "minify_units.mjs", "--dir", src, dst]
+    if names is not None:
+        tmp = tmp or cfg.tmp_dir
+        tmp.mkdir(parents=True, exist_ok=True)
+        nf = tmp / f"minify-{'bundles' if bundles else 'packages'}-{os.getpid()}-{threading.get_ident()}.json"
+        nf.write_text(json.dumps(names))
+        cmd += ["--only", nf]
+    if force:
+        cmd.append("--force")
+    try:
+        return run(cmd, env=base_env(cfg), check=False, name="minify-units").returncode == 0
+    except Exception as e:  # noqa: BLE001
+        log.warning("Minifying units failed (%s): %s", ", ".join((names or ["all"])[:5]), e)
         return False
 
 
@@ -71,34 +112,98 @@ def extract_bundles(cfg: Config, bids: list[str] | None = None) -> bool:
     if bids:
         cmd += ["--ids", ",".join(bids)]
     try:
-        return run(cmd, env=base_env(cfg), check=False, name="bundle-units").returncode == 0
+        ok = run(cmd, env=base_env(cfg), check=False, name="bundle-units").returncode == 0
     except Exception as e:  # noqa: BLE001
         log.warning("Bundle unit extraction failed: %s", e)
         return False
+    if cfg.minify_units:
+        minify(cfg, bids, bundles=True, force=True)
+    return ok
 
 
 def _manifest(cfg: Config) -> dict:
     return read_json(cfg.index_dir / "_manifest.json", {"packages": {}}).get("packages", {})
 
 
-def backfill(cfg: Config, packages: list[str] | None = None, force: bool = False, batch: int = 4, parallel: int = 3):
-    """Extract units for indexed packages that have none yet (all of them with force=True)."""
+UNITS_MODES = ("download", "stream", "original")
+
+
+def _missing_pkg(line: str) -> str:
+    """The package of a missing.txt line ("pkg@version reason" or "pkg reason"; pkg may be "@scope/name")."""
+    tok = line.split(" ")[0]
+    return tok.rsplit("@", 1)[0] if "@" in tok[1:] else tok
+
+
+def backfill(cfg: Config, packages: list[str] | None = None, force: bool = False, batch: int = 4, parallel: int = 3,
+             mirror: Path | None = None, mode: str = "download", dl_opts: dict | None = None):
+    """Extract units for indexed packages that have none yet (all of them with force=True), for the versions in
+    the index. Where the files come from:
+      mode "download": first download EVERYTHING into the persistent mirror <work>/download (download.py:
+                       resumable, retries, report of what is missing), keep it, then extract from it
+      mode "stream":   per batch of packages: download.py into a temporary folder, extract, delete; what could not
+                       be downloaded is collected in <work>/download-stream/missing.txt
+      mode "original": per batch: the ORIGINAL local_version_fetcher.py + npm_mirror.py (as Aletheia), extract,
+                       delete (npm_mirror.py skips failed versions silently)
+      mirror=<dir>:    extract only, from that existing mirror
+    dl_opts: options of Downloader / Downloader.run (workers, passes, repair, retry_all, refresh_meta)."""
+    if mode not in UNITS_MODES:
+        raise ValueError(f"units mode must be one of {UNITS_MODES}, not {mode!r}")
+    from .download import Downloader
+    dl_opts = dict(dl_opts or {})
+    run_opts = {k: dl_opts.pop(k) for k in ("repair", "retry_all", "refresh_meta") if k in dl_opts}
     man = _manifest(cfg)
     todo = [p for p in (packages or sorted(man)) if p in man and man[p].get("versions")]
     if not force:
         todo = [p for p in todo if not units_file(cfg, p).exists()]
-    log.info("Units backfill: %d package(s) to extract (%d indexed)", len(todo), len(man))
+    log.info("Units backfill (%s): %d package(s) to extract (%d indexed)", "mirror" if mirror else mode, len(todo), len(man))
     cfg.units_dir.mkdir(parents=True, exist_ok=True)
+    if mirror is None and mode == "download" and todo:
+        dl = Downloader(cfg.download_root, registry=cfg.npm_registry, log=log.info, **dl_opts)
+        rep = dl.run({p: sorted(man[p]["versions"]) for p in todo}, **run_opts)
+        log.info("Units: download done, %d version(s) NOT downloaded (%s); extracting from %s",
+                 rep["totals"]["missing"], dl.root / "missing.txt", dl.mirror)
+        mirror = dl.mirror
     batches = [todo[i:i + batch] for i in range(0, len(todo), batch)]
     done = [0]
     t0 = time.time()
+    stream_dir = cfg.work / "download-stream"
+    stream_lock = threading.Lock()
 
     def one(i_batch):
         i, pkgs = i_batch
         work = cfg.tmp_dir / f"units-{i}"
-        mirror = work / "mirror"
+        want = {p: sorted(man[p]["versions"]) for p in pkgs}
+        if mirror is not None:  # already downloaded: extract only
+            clear_dir(work)
+            try:
+                extract(cfg, mirror, pkgs, want, tmp=work)
+            finally:
+                shutil.rmtree(work, ignore_errors=True)
+                done[0] += len(pkgs)
+                log.info("Units: %d/%d packages (%.0f min)", done[0], len(todo), (time.time() - t0) / 60)
+            return
+        if mode == "stream":  # download.py into a temporary folder, extract, delete
+            clear_dir(work)
+            try:
+                dl = Downloader(work / "dl", registry=cfg.npm_registry, log=log.info, **dl_opts)
+                rep = dl.run(want, **{k: v for k, v in run_opts.items() if k != "repair"})
+                extract(cfg, dl.mirror, pkgs, want, tmp=work)
+                with stream_lock:
+                    stream_dir.mkdir(parents=True, exist_ok=True)
+                    lines = (dl.root / "missing.txt").read_text()
+                    old = (stream_dir / "missing.txt").read_text() if (stream_dir / "missing.txt").exists() else ""
+                    keep = [x for x in old.splitlines() if _missing_pkg(x) not in pkgs]  # this batch: replaced
+                    (stream_dir / "missing.txt").write_text("".join(x + "\n" for x in keep) + lines)
+                    for p in pkgs:
+                        (stream_dir / f"{fs_name(p)}.report.json").write_text(json.dumps(rep["packages"].get(p), indent=1))
+            finally:
+                shutil.rmtree(work, ignore_errors=True)
+                done[0] += len(pkgs)
+                log.info("Units (stream): %d/%d packages (%.0f min)", done[0], len(todo), (time.time() - t0) / 60)
+            return
+        mdir = work / "mirror"
         clear_dir(work)
-        clear_dir(mirror)
+        clear_dir(mdir)
         try:
             env = base_env(cfg)
             (work / "pkgs.json").write_text(json.dumps(pkgs))
@@ -109,16 +214,16 @@ def backfill(cfg: Config, packages: list[str] | None = None, force: bool = False
             if not gz.exists():
                 log.warning("Units: no version list for %s", ", ".join(pkgs))
                 return
-            want = {p: set(man[p]["versions"]) for p in pkgs}
+            wset = {p: set(v) for p, v in want.items()}
             with gzip.open(gz) as f:
                 libs = json.load(f)
-            libs = {p: [m for m in metas if m["version"] in want.get(p, ())] for p, metas in libs.items()}
+            libs = {p: [m for m in metas if m["version"] in wset.get(p, ())] for p, metas in libs.items()}
             with gzip.open(gz, "wb") as f:
                 f.write(json.dumps(libs).encode())
             # original npm mirror (only *.js / *.json, as for indexing)
-            run([sys.executable, "npm_mirror.py", gz], cwd=ORIG_SCRIPTS, env=dict(env, NPM_DIR=str(mirror)),
+            run([sys.executable, "npm_mirror.py", gz], cwd=ORIG_SCRIPTS, env=dict(env, NPM_DIR=str(mdir)),
                 check=False, name="units-mirror")
-            extract(cfg, mirror, pkgs, {p: sorted(v) for p, v in want.items()}, tmp=work)
+            extract(cfg, mdir, pkgs, want, tmp=work)
         finally:
             shutil.rmtree(work, ignore_errors=True)
             done[0] += len(pkgs)

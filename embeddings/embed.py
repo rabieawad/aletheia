@@ -18,11 +18,13 @@ Row i of a .npz belongs to the unit whose "id" is id[i] in <pkg>.units.jsonl.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import logging
 import os
 import platform
 import random
+import re
 import shutil
 import signal
 import socket
@@ -81,6 +83,12 @@ def parse_args(argv=None):
     r.add_argument("--sample", type=float, default=None,
                    help="embed this fraction of unique texts, print throughput and projected time; writes no results")
     r.add_argument("--seed", type=int, default=0)
+    r.add_argument("--shard", default=None, metavar="I/N",
+                   help="parallel jobs: embed only the texts of shard I of N (0-based) into the run's cache, write no "
+                        "outputs; afterwards one normal run (without --shard) writes the outputs from the cache")
+    r.add_argument("--shard-tag", default="", metavar="TAG",
+                   help="name of a later set of shard jobs (e.g. 'af' for delta archives): its folders are "
+                        "_cache/shard-TAG-I-of-N/, so the DONE folders of an earlier set do not count")
     r.add_argument("--keep-extracted", action="store_true", help="do not delete extracted input files")
     r.add_argument("--force-settings", action="store_true", help="resume even if settings differ (mixes vectors!)")
 
@@ -119,6 +127,9 @@ def cmd_run(args) -> int:
         setup_logging(run.logs_dir / f"sample_{time.strftime('%Y%m%d-%H%M%S')}_{os.environ.get('SLURM_JOB_ID', 'local')}.log")
         embedder.load()
         return run_sample(args, run, inputs, embedder, cfg, workdir)
+
+    if args.shard:
+        return run_shard(args, run, inputs, embedder, cfg, workdir)
 
     redo = {archive_stem(Path(n)) for n in args.redo}
     pending = [a for a in inputs if archive_stem(a) in redo or not run.is_done(a)]
@@ -164,9 +175,16 @@ def process_archive(run: Run, archive: Path, embedder, cache: VectorCache, cfg: 
     extracted = extract_archive(archive, workdir / archive_stem(archive))
     corpus = load_corpus(list_function_files(extracted), _kinds(args))
 
+    missing = sorted(k for k in corpus.cached_only if k not in cache)
+    if missing:  # text-free lines (delta_units.py) whose vector was never embedded: cannot be written
+        run.mark(archive, "failed", note=f"{len(missing)} text-free units have no cached vector")
+        raise SystemExit(f"{archive.name}: {len(missing)} of {len(corpus.cached_only)} text-free units have no vector "
+                         f"in the cache of run '{run.name}' (e.g. {', '.join(missing[:5])}). Embed the delta archives "
+                         "of delta_units.py first, into this same run.")
     todo = {k: t for k, t in corpus.texts.items() if k not in cache}
-    log.info("%d unique texts, %d already in the run's cache, %d to embed",
-             len(corpus.texts), len(corpus.texts) - len(todo), len(todo))
+    log.info("%d unique texts, %d already in the run's cache, %d to embed%s",
+             len(corpus.texts), len(corpus.texts) - len(todo), len(todo),
+             f"; {len(corpus.cached_only)} text-free units, all cached" if corpus.cached_only else "")
     stats = embed_unique(embedder, todo, cache, cfg, should_stop=lambda: _stop["requested"])
     if stats.get("stopped"):
         run.mark(archive, "in_progress", note="stopped before all texts were embedded")
@@ -201,6 +219,62 @@ def process_archive(run: Run, archive: Path, embedder, cache: VectorCache, cfg: 
     log.info("%s done: %d packages (%d written, %d from an earlier job) -> %s in %.1f min",
              archive.name, len(corpus.files), written, existing, packed.name, (time.time() - t0) / 60)
     return False
+
+
+def shard_of(key: str, n: int) -> int:
+    """Stable shard of a text key (same in every job and every Python process)."""
+    return int(hashlib.md5(key.encode()).hexdigest()[:8], 16) % n
+
+
+def run_shard(args, run: Run, inputs, embedder, cfg, workdir) -> int:
+    """One of N parallel jobs: embed the texts with shard_of(key) == I of every selected archive into
+    <run>/_cache/shard-I-of-N/ (its own folder, so jobs never write the same file). Resumable. When it is done it
+    writes DONE there; once all N are DONE, a normal run reads every shard's vectors and only writes the outputs."""
+    i, n = (int(x) for x in args.shard.split("/"))
+    if not 0 <= i < n:
+        raise SystemExit(f"--shard {args.shard}: need 0 <= I < N")
+    tag = f"{args.shard_tag}-" if args.shard_tag else ""
+    if tag and not re.fullmatch(r"[a-z][a-z0-9]*-", tag):
+        raise SystemExit(f"--shard-tag {args.shard_tag!r}: use lowercase letters and digits, starting with a letter")
+    sdir = run.cache_dir / f"shard-{tag}{i:03d}-of-{n:03d}"
+    if (sdir / "DONE").exists():
+        setup_logging()
+        log.info("shard %d/%d is already done (%s)", i, n, sdir)
+        return 0
+    embedder.load()
+    settings = {**embedder.describe(), "model": embedder.name, "kinds": ",".join(_kinds(args)),
+                "window": cfg.window, "overlap": cfg.overlap}
+    run.open(settings, force=args.force_settings)
+    setup_logging(run.logs_dir / f"shard{tag}{i:03d}of{n:03d}_{time.strftime('%Y%m%d-%H%M%S')}_{os.environ.get('SLURM_JOB_ID', 'local')}.log")
+    signal.signal(signal.SIGUSR1, _request_stop)
+    signal.signal(signal.SIGTERM, _request_stop)
+    cache = VectorCache(sdir, embedder.dim)
+    done_file = sdir / "archives_done.json"
+    done = set(json.loads(done_file.read_text())) if done_file.exists() else set()
+    log.info("shard %d/%d: %d archives, %d already done, %d vectors cached", i, n, len(inputs), len(done), len(cache))
+    for k, archive in enumerate(inputs, 1):
+        if archive_stem(archive) in done:
+            continue
+        if _stop["requested"]:
+            return EXIT_STOPPED
+        t0 = time.time()
+        extracted = extract_archive(archive, workdir / f"shard{i}" / archive_stem(archive))
+        corpus = load_corpus(list_function_files(extracted), _kinds(args))
+        todo = {key: t for key, t in corpus.texts.items() if shard_of(key, n) == i and key not in cache}
+        log.info("=== [%d/%d] %s: %d unique texts, %d in this shard to embed", k, len(inputs), archive.name,
+                 len(corpus.texts), len(todo))
+        stats = embed_unique(embedder, todo, cache, cfg, should_stop=lambda: _stop["requested"])
+        if not args.keep_extracted:
+            shutil.rmtree(extracted, ignore_errors=True)
+        if stats.get("stopped"):
+            log.warning("stopped early; submit the same command again to continue shard %d/%d", i, n)
+            return EXIT_STOPPED
+        done.add(archive_stem(archive))
+        done_file.write_text(json.dumps(sorted(done)))
+        log.info("%s done for shard %d/%d in %.1f min", archive.name, i, n, (time.time() - t0) / 60)
+    (sdir / "DONE").write_text(time.strftime("%Y-%m-%dT%H:%M:%S"))
+    log.info("shard %d/%d finished: %d vectors in %s", i, n, len(cache), sdir)
+    return 0
 
 
 def run_sample(args, run: Run, inputs, embedder, cfg, workdir) -> int:

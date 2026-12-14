@@ -27,7 +27,9 @@
 //   <pkg>.summary.json  counts and sizes
 //
 // usage: node extract_units.mjs --mirror <NPM_DIR> --out <units dir> --packages <json file: ["name", ...]>
-//                               [--versions <json file: {name: [versions]}>]
+//                               [--versions <json file: {name: [versions]}>] [--kinds function,object,...]
+// --kinds (opts.kinds): keep only units of these kinds (default: all). The others are not written; a function's
+// `parentId` still names its parent function (functions only nest in functions).
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -227,7 +229,10 @@ export const KIND_LETTER = { function: "f", object: "o", array: "a", regex: "r",
 const vkey = (v) => v.split(".").map(Number);
 const vcmp = (a, b) => { const x = vkey(a), y = vkey(b); for (let i = 0; i < Math.max(x.length, y.length); i++) { const d = (x[i] ?? 0) - (y[i] ?? 0); if (d) return d; } return 0; };
 
-export function extractPackage(mirror, pkg, onlyVersions, outDir) {
+// opts.kinds: array of unit kinds to keep (default all, see --kinds)
+// opts.filesFor(version, dir) -> relative file list (default: readableFiles(dir)); a ".json" file is read as
+// `module.exports = <json>`, as Aletheia's pseudo-bundle wraps JSON (extract_units_aletheia.mjs uses both)
+export function extractPackage(mirror, pkg, onlyVersions, outDir, opts = {}) {
     const fsName = pkg.replace("/", "+");
     const prefix = fsName + "@";
     let versions = fs.readdirSync(mirror).filter((d) => d.startsWith(prefix) && /^\d+(\.\d+)*$/.test(d.slice(prefix.length)))
@@ -244,6 +249,7 @@ export function extractPackage(mirror, pkg, onlyVersions, outDir) {
     let tpos = 0;
     let byKind = {}, uniqueBytes = 0, perVersionBytes = 0;
     const units = new Map(); // kind + sha256(text) -> unit
+    const keepKind = opts.kinds?.length ? new Set(opts.kinds) : null;
     const stats = { package: pkg, versions: versions.length, versionsWithoutFiles: 0, files: 0, filesSkippedTooLarge: 0,
         parseFailures: 0, inputBytes: 0, occurrences: 0 };
     const unitFor = (kind, name, text) => {
@@ -265,18 +271,19 @@ export function extractPackage(mirror, pkg, onlyVersions, outDir) {
     try {
         for (const v of versions) {
             const dir = path.join(mirror, prefix + v);
-            const files = readableFiles(dir);
+            const files = opts.filesFor ? opts.filesFor(v, dir) : readableFiles(dir);
             if (!files.length) stats.versionsWithoutFiles++;
             for (const rel of files) {
                 const full = path.join(dir, rel);
                 const size = fs.statSync(full).size;
                 if (size > MAX_FILE_BYTES) { stats.filesSkippedTooLarge++; continue; }
-                const code = fs.readFileSync(full, "utf8");
+                let code = fs.readFileSync(full, "utf8");
+                if (rel.endsWith(".json")) code = "module.exports = " + code;
                 stats.files++; stats.inputBytes += size;
                 let recs;
                 try { recs = fileUnits(code, v); } catch { stats.parseFailures++; continue; }
                 // ids first (parents need them)
-                for (const r of recs) r.unit = r.text ? unitFor(r.kind, r.name, r.text) : null;
+                for (const r of recs) r.unit = r.text && (!keepKind || keepKind.has(r.kind)) ? unitFor(r.kind, r.name, r.text) : null;
                 for (const r of recs) {
                     if (!r.unit) continue;
                     const u = r.unit; // versions are visited in order, so this list stays sorted and unique
@@ -314,7 +321,7 @@ export function extractPackage(mirror, pkg, onlyVersions, outDir) {
         fs.closeSync(tfd);
         fs.rmSync(textsTmp, { force: true });
     }
-    Object.assign(stats, { unique: units.size, uniqueBytes, perVersionBytes, byKind, versionList: versions,
+    Object.assign(stats, { kinds: keepKind ? [...keepKind] : "all", unique: units.size, uniqueBytes, perVersionBytes, byKind, versionList: versions,
         extractedAt: new Date().toISOString() });
     fs.writeFileSync(path.join(outDir, `${fsName}.summary.json`), JSON.stringify(stats, null, 1));
     return stats;
@@ -324,6 +331,8 @@ export function extractPackage(mirror, pkg, onlyVersions, outDir) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
     const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
     const mirror = arg("--mirror"), out = arg("--out"), pkgsFile = arg("--packages"), versFile = arg("--versions");
+    const kinds = arg("--kinds")?.split(",").map((k) => k.trim()).filter(Boolean);
+    for (const k of kinds ?? []) if (!(k in KIND_LETTER)) { console.error(`unknown unit kind ${k}`); process.exit(2); }
     if (!mirror || !out || !pkgsFile) { console.error("usage: --mirror DIR --out DIR --packages FILE [--versions FILE]"); process.exit(2); }
     const pkgs = JSON.parse(fs.readFileSync(pkgsFile, "utf8"));
     const vers = versFile ? JSON.parse(fs.readFileSync(versFile, "utf8")) : {};
@@ -331,7 +340,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     for (const p of pkgs) {
         const t0 = Date.now();
         try {
-            const s = extractPackage(mirror, p, vers[p], out);
+            const s = extractPackage(mirror, p, vers[p], out, { kinds });
             console.log(`units ${p}: ${s.versions} versions, ${s.files} files, ${s.occurrences} occurrences -> ${s.unique} unique ` +
                 `(${(s.perVersionBytes / 1e6).toFixed(2)} MB -> ${(s.uniqueBytes / 1e6).toFixed(2)} MB) in ${((Date.now() - t0) / 1000).toFixed(1)} s`);
         } catch (e) {

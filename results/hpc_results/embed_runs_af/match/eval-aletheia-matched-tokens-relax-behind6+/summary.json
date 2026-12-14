@@ -1,0 +1,3800 @@
+{
+ "compartments": {
+  "functions >=10, weight, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 9\n  Major Error: 0\n  Minor Error: 3\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.46153846153846156/3\n  Patch Error (min/median/mean/max): 0/0/0.6923076923076923/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 7/10\nCount perfect patch: 6/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     76.92,
+     69.23
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     70.0,
+     65.0
+    ],
+    "correct_and_unique_pct": 38.46,
+    "mean_tied_versions": 7.08,
+    "median_tied": 2
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 252\n  Major Error: 38\n  Minor Error: 79\n  Patch Error: 104\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16853932584269662/4\n  Minor Error (min/median/mean/max): 0/0.0/1.1825842696629214/106\n  Patch Error (min/median/mean/max): 0/0.0/0.7556179775280899/47\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   104\nDistribution of package errors:\nCount perfect major: 271/301\nCount perfect minor: 234/301\nCount perfect patch: 213/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     89.33,
+     77.81,
+     70.79
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.03,
+     78.63,
+     72.23
+    ],
+    "correct_and_unique_pct": 36.52,
+    "mean_tied_versions": 9.19,
+    "median_tied": 1
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 3/3/3/3\n  Patch Error (min/median/mean/max): 3/3/3/3\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 0/1\nCount perfect patch: 0/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       0.0,
+       0.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       0.0,
+       0.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 7.5,
+      "median_tied": 7.5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.5/2\n  Patch Error (min/median/mean/max): 0/0.0/0.8333333333333334/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 11.33,
+      "median_tied": 5.0
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.001, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 9\n  Major Error: 0\n  Minor Error: 3\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.46153846153846156/3\n  Patch Error (min/median/mean/max): 0/0/0.6923076923076923/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 7/10\nCount perfect patch: 6/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     76.92,
+     69.23
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     70.0,
+     65.0
+    ],
+    "correct_and_unique_pct": 30.77,
+    "mean_tied_versions": 7.54,
+    "median_tied": 4
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 277\n  Major Error: 35\n  Minor Error: 65\n  Patch Error: 79\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.15730337078651685/4\n  Minor Error (min/median/mean/max): 0/0.0/1.0730337078651686/106\n  Patch Error (min/median/mean/max): 0/0.0/0.6039325842696629/47\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    79\nDistribution of package errors:\nCount perfect major: 274/301\nCount perfect minor: 247/301\nCount perfect patch: 235/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     90.17,
+     81.74,
+     77.81
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     91.69,
+     82.78,
+     79.13
+    ],
+    "correct_and_unique_pct": 24.72,
+    "mean_tied_versions": 10.56,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 3/3/3/3\n  Patch Error (min/median/mean/max): 3/3/3/3\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 0/1\nCount perfect patch: 0/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       0.0,
+       0.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       0.0,
+       0.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5,
+      "median_tied": 5
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 10,
+      "median_tied": 10.0
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.5/2\n  Patch Error (min/median/mean/max): 0/0.0/0.8333333333333334/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 11.5,
+      "median_tied": 5.0
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.0025, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.23076923076923078/2\n  Patch Error (min/median/mean/max): 0/0/0.46153846153846156/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 8/10\nCount perfect patch: 7/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     84.62,
+     76.92
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     80.0,
+     75.0
+    ],
+    "correct_and_unique_pct": 7.69,
+    "mean_tied_versions": 10.15,
+    "median_tied": 6
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 289\n  Major Error: 33\n  Minor Error: 58\n  Patch Error: 67\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.14887640449438203/4\n  Minor Error (min/median/mean/max): 0/0.0/1.0140449438202248/106\n  Patch Error (min/median/mean/max): 0/0.0/0.49157303370786515/47\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    67\nDistribution of package errors:\nCount perfect major: 276/301\nCount perfect minor: 251/301\nCount perfect patch: 243/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     90.73,
+     83.71,
+     81.18
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.19,
+     84.27,
+     81.95
+    ],
+    "correct_and_unique_pct": 19.38,
+    "mean_tied_versions": 11.56,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 23,
+      "median_tied": 23
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 10.5,
+      "median_tied": 10.5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 25.0,
+      "mean_tied_versions": 1.75,
+      "median_tied": 2.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.5/2\n  Patch Error (min/median/mean/max): 0/0.0/0.8333333333333334/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 13.5,
+      "median_tied": 7.5
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.005, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.23076923076923078/2\n  Patch Error (min/median/mean/max): 0/0/0.46153846153846156/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 8/10\nCount perfect patch: 7/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     84.62,
+     76.92
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     80.0,
+     75.0
+    ],
+    "correct_and_unique_pct": 7.69,
+    "mean_tied_versions": 11.62,
+    "median_tied": 6
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 302\n  Major Error: 29\n  Minor Error: 45\n  Patch Error: 54\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.12921348314606743/3\n  Minor Error (min/median/mean/max): 0/0.0/0.9044943820224719/106\n  Patch Error (min/median/mean/max): 0/0.0/0.4297752808988764/47\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    54\nDistribution of package errors:\nCount perfect major: 280/301\nCount perfect minor: 264/301\nCount perfect patch: 256/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     91.85,
+     87.36,
+     84.83
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.52,
+     88.37,
+     85.88
+    ],
+    "correct_and_unique_pct": 14.89,
+    "mean_tied_versions": 12.86,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 23,
+      "median_tied": 23
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 10.5,
+      "median_tied": 10.5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 25.0,
+      "mean_tied_versions": 2.5,
+      "median_tied": 3.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.5/2\n  Patch Error (min/median/mean/max): 0/0.0/0.8333333333333334/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 16.17,
+      "median_tied": 13.5
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.01, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.15384615384615385/2\n  Patch Error (min/median/mean/max): 0/0/0.15384615384615385/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 9/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     92.31,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     90.0,
+     85.0
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 12.46,
+    "median_tied": 6
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 313\n  Major Error: 25\n  Minor Error: 39\n  Patch Error: 43\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.11797752808988764/3\n  Minor Error (min/median/mean/max): 0/0.0/0.5561797752808989/43\n  Patch Error (min/median/mean/max): 0/0.0/0.34831460674157305/45\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    43\nDistribution of package errors:\nCount perfect major: 284/301\nCount perfect minor: 270/301\nCount perfect patch: 266/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.98,
+     89.04,
+     87.92
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     94.85,
+     90.37,
+     89.37
+    ],
+    "correct_and_unique_pct": 8.71,
+    "mean_tied_versions": 15.12,
+    "median_tied": 6
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 23,
+      "median_tied": 23
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 12.5,
+      "median_tied": 12.5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 3,
+      "median_tied": 3.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 5\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.3333333333333333/2\n  Patch Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 5/6\nCount perfect patch: 5/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       83.33,
+       83.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       83.33,
+       83.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 17,
+      "median_tied": 13.5
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.02, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.15384615384615385/2\n  Patch Error (min/median/mean/max): 0/0/0.15384615384615385/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 9/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     92.31,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     90.0,
+     85.0
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 19.77,
+    "median_tied": 19
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 317\n  Major Error: 23\n  Minor Error: 35\n  Patch Error: 39\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.10955056179775281/3\n  Minor Error (min/median/mean/max): 0/0.0/0.4887640449438202/43\n  Patch Error (min/median/mean/max): 0/0.0/0.29775280898876405/45\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    39\nDistribution of package errors:\nCount perfect major: 286/301\nCount perfect minor: 274/301\nCount perfect patch: 270/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     93.54,
+     90.17,
+     89.04
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     95.35,
+     91.69,
+     90.53
+    ],
+    "correct_and_unique_pct": 4.21,
+    "mean_tied_versions": 18.74,
+    "median_tied": 8
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 26,
+      "median_tied": 26
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 25.5,
+      "median_tied": 25.5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 14.75,
+      "median_tied": 19.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 5\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.3333333333333333/2\n  Patch Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 5/6\nCount perfect patch: 5/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       83.33,
+       83.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       83.33,
+       83.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 20.17,
+      "median_tied": 17.5
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.05, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 11\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.07692307692307693/1\n  Minor Error (min/median/mean/max): 0/0/2.3846153846153846/28\n  Patch Error (min/median/mean/max): 0/0/0.9230769230769231/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 9/10\nCount perfect minor: 8/10\nCount perfect patch: 8/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     92.31,
+     84.62,
+     84.62
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.0,
+     80.0,
+     80.0
+    ],
+    "correct_and_unique_pct": 46.15,
+    "mean_tied_versions": 16.31,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 13\n\nMetric 1:\n  No Error: 12\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0.07692307692307693/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 10/10\nCount perfect minor: 10/10\nCount perfect patch: 9/10\n",
+    "instances": 13,
+    "packages": 10,
+    "correct_major_minor_patch": [
+     100.0,
+     100.0,
+     92.31
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     100.0,
+     100.0,
+     95.0
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 32.85,
+    "median_tied": 38
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 294\n  Major Error: 27\n  Minor Error: 51\n  Patch Error: 62\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.19382022471910113/11\n  Minor Error (min/median/mean/max): 0/0.0/1.0449438202247192/82\n  Patch Error (min/median/mean/max): 0/0.0/0.8792134831460674/38\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    62\nDistribution of package errors:\nCount perfect major: 275/301\nCount perfect minor: 255/301\nCount perfect patch: 245/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     92.42,
+     85.67,
+     82.58
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     92.03,
+     85.63,
+     82.14
+    ],
+    "correct_and_unique_pct": 28.09,
+    "mean_tied_versions": 18.58,
+    "median_tied": 3
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 356\n\nMetric 1:\n  No Error: 325\n  Major Error: 20\n  Minor Error: 29\n  Patch Error: 31\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.09550561797752809/3\n  Minor Error (min/median/mean/max): 0/0.0/0.4353932584269663/43\n  Patch Error (min/median/mean/max): 0/0.0/0.2443820224719101/45\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    31\nDistribution of package errors:\nCount perfect major: 289/301\nCount perfect minor: 280/301\nCount perfect patch: 278/301\n",
+    "instances": 356,
+    "packages": 301,
+    "correct_major_minor_patch": [
+     94.38,
+     91.85,
+     91.29
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     96.35,
+     93.52,
+     93.02
+    ],
+    "correct_and_unique_pct": 2.25,
+    "mean_tied_versions": 28.55,
+    "median_tied": 12
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 1,
+     "aletheia": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 1\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 1/1\nCount perfect minor: 1/1\nCount perfect patch: 1/1\n",
+      "instances": 1,
+      "packages": 1,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 38,
+      "median_tied": 38
+     }
+    },
+    "4-9": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 50.0,
+      "mean_tied_versions": 4.5,
+      "median_tied": 4.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 2\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.5/0.5/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 1/2\n",
+      "instances": 2,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       50.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 46,
+      "median_tied": 46.0
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 100.0,
+      "mean_tied_versions": 1,
+      "median_tied": 1.0
+     },
+     "embeddings": {
+      "notebook": "Total results: 4\n\nMetric 1:\n  No Error: 4\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 2/2\nCount perfect minor: 2/2\nCount perfect patch: 2/2\n",
+      "instances": 4,
+      "packages": 2,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 35,
+      "median_tied": 43.0
+     }
+    },
+    "24+": {
+     "bundles": 2,
+     "aletheia": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.16666666666666666/1\n  Minor Error (min/median/mean/max): 0/0.0/5.166666666666667/28\n  Patch Error (min/median/mean/max): 0/0.0/2/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 5/6\nCount perfect minor: 4/6\nCount perfect patch: 4/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       83.33,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 16.67,
+      "mean_tied_versions": 32.83,
+      "median_tied": 3.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 6\n\nMetric 1:\n  No Error: 6\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 6/6\nCount perfect minor: 6/6\nCount perfect patch: 6/6\n",
+      "instances": 6,
+      "packages": 6,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 26.17,
+      "median_tied": 28.0
+     }
+    }
+   }
+  }
+ },
+ "no-compartments": {
+  "functions >=10, weight, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 1\n  Minor Error: 9\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.08695652173913043/2\n  Minor Error (min/median/mean/max): 0/0/1.434782608695652/10\n  Patch Error (min/median/mean/max): 0/0/3.782608695652174/17\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 9/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     60.87,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     60.0,
+     56.67
+    ],
+    "correct_and_unique_pct": 21.74,
+    "mean_tied_versions": 25.65,
+    "median_tied": 4
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 284\n  Major Error: 58\n  Minor Error: 108\n  Patch Error: 150\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.24423963133640553/16\n  Minor Error (min/median/mean/max): 0/0.0/2.052995391705069/110\n  Patch Error (min/median/mean/max): 0/0.0/1.4884792626728112/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   150\nDistribution of package errors:\nCount perfect major: 300/348\nCount perfect minor: 261/348\nCount perfect patch: 233/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.64,
+     75.12,
+     65.44
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.38,
+     75.88,
+     68.36
+    ],
+    "correct_and_unique_pct": 30.18,
+    "mean_tied_versions": 8.49,
+    "median_tied": 1
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 164.67,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/3/9\n  Patch Error (min/median/mean/max): 0/1/0.6666666666666666/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 7.33,
+      "median_tied": 5
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 0\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.6/2\n  Patch Error (min/median/mean/max): 0/0.0/5.1/17\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 5.2,
+      "median_tied": 3.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 2\n  Major Error: 1\n  Minor Error: 5\n  Patch Error: 5\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/2\n  Minor Error (min/median/mean/max): 0/2/2.5714285714285716/10\n  Patch Error (min/median/mean/max): 0/1/4.857142857142857/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     5\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 2/7\nCount perfect patch: 2/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       28.57,
+       28.57
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       28.57,
+       28.57
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 3.14,
+      "median_tied": 2
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.001, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 1\n  Minor Error: 8\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.08695652173913043/2\n  Minor Error (min/median/mean/max): 0/0/1.3478260869565217/10\n  Patch Error (min/median/mean/max): 0/0/2.869565217391304/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 9/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     65.22,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     61.67,
+     56.67
+    ],
+    "correct_and_unique_pct": 17.39,
+    "mean_tied_versions": 29.13,
+    "median_tied": 6
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 313\n  Major Error: 56\n  Minor Error: 96\n  Patch Error: 121\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.23963133640552994/16\n  Minor Error (min/median/mean/max): 0/0.0/1.9539170506912442/110\n  Patch Error (min/median/mean/max): 0/0.0/1.292626728110599/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   121\nDistribution of package errors:\nCount perfect major: 302/348\nCount perfect minor: 270/348\nCount perfect patch: 253/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     87.1,
+     77.88,
+     72.12
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.95,
+     78.78,
+     74.42
+    ],
+    "correct_and_unique_pct": 21.43,
+    "mean_tied_versions": 9.76,
+    "median_tied": 2
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 169,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/3/9\n  Patch Error (min/median/mean/max): 0/1/0.6666666666666666/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 8,
+      "median_tied": 6
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 0\n  Minor Error: 2\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0.4/2\n  Patch Error (min/median/mean/max): 0/0.0/3/14\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       80.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       83.33,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 10.1,
+      "median_tied": 15.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 2\n  Major Error: 1\n  Minor Error: 5\n  Patch Error: 5\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/2\n  Minor Error (min/median/mean/max): 0/2/2.5714285714285716/10\n  Patch Error (min/median/mean/max): 0/1/4.857142857142857/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     5\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 2/7\nCount perfect patch: 2/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       28.57,
+       28.57
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       28.57,
+       28.57
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.43,
+      "median_tied": 4
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.0025, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 15\n  Major Error: 1\n  Minor Error: 5\n  Patch Error: 8\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.08695652173913043/2\n  Minor Error (min/median/mean/max): 0/0/0.7391304347826086/10\n  Patch Error (min/median/mean/max): 0/0/1.2173913043478262/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     8\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 10/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     78.26,
+     65.22
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     66.67,
+     60.0
+    ],
+    "correct_and_unique_pct": 4.35,
+    "mean_tied_versions": 32.78,
+    "median_tied": 13
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 332\n  Major Error: 54\n  Minor Error: 82\n  Patch Error: 102\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.23271889400921658/16\n  Minor Error (min/median/mean/max): 0/0.0/1.804147465437788/110\n  Patch Error (min/median/mean/max): 0/0.0/1.076036866359447/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   102\nDistribution of package errors:\nCount perfect major: 304/348\nCount perfect minor: 277/348\nCount perfect patch: 263/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     87.56,
+     81.11,
+     76.5
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     88.38,
+     81.15,
+     77.87
+    ],
+    "correct_and_unique_pct": 15.9,
+    "mean_tied_versions": 10.93,
+    "median_tied": 3
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 169,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0.3333333333333333/1\n  Patch Error (min/median/mean/max): 0/1/1.3333333333333333/3\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 16,
+      "median_tied": 13
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 8\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0.4/2\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 4/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       80.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       83.33
+      ],
+      "correct_and_unique_pct": 10.0,
+      "mean_tied_versions": 14.1,
+      "median_tied": 17.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 1\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/2\n  Minor Error (min/median/mean/max): 0/1/2.2857142857142856/10\n  Patch Error (min/median/mean/max): 0/0/2.857142857142857/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 8.29,
+      "median_tied": 5
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.005, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 19\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.043478260869565216/1\n  Minor Error (min/median/mean/max): 0/0/0.782608695652174/13\n  Patch Error (min/median/mean/max): 0/0/0.7391304347826086/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 12/15\nCount perfect patch: 11/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     86.96,
+     82.61
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     80.0,
+     76.67
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 35.04,
+    "median_tied": 17
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 352\n  Major Error: 50\n  Minor Error: 70\n  Patch Error: 82\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.21428571428571427/16\n  Minor Error (min/median/mean/max): 0/0.0/1.7188940092165899/110\n  Patch Error (min/median/mean/max): 0/0.0/0.9170506912442397/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    82\nDistribution of package errors:\nCount perfect major: 308/348\nCount perfect minor: 288/348\nCount perfect patch: 279/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     88.48,
+     83.87,
+     81.11
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     89.24,
+     84.26,
+     82.27
+    ],
+    "correct_and_unique_pct": 11.75,
+    "mean_tied_versions": 12.15,
+    "median_tied": 4
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 169,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0.3333333333333333/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 23.33,
+      "median_tied": 13
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 4/4\nCount perfect patch: 4/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 14.9,
+      "median_tied": 17.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.14285714285714285/1\n  Minor Error (min/median/mean/max): 0/0/2.5714285714285716/13\n  Patch Error (min/median/mean/max): 0/0/2.2857142857142856/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 4/7\nCount perfect patch: 4/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 11.43,
+      "median_tied": 6
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.01, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 19\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.043478260869565216/1\n  Minor Error (min/median/mean/max): 0/0/0.782608695652174/13\n  Patch Error (min/median/mean/max): 0/0/0.7391304347826086/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 12/15\nCount perfect patch: 11/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     86.96,
+     82.61
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     80.0,
+     76.67
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 37.61,
+    "median_tied": 23
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 361\n  Major Error: 46\n  Minor Error: 64\n  Patch Error: 73\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.20506912442396313/16\n  Minor Error (min/median/mean/max): 0/0.0/1.6751152073732718/110\n  Patch Error (min/median/mean/max): 0/0.0/0.8548387096774194/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    73\nDistribution of package errors:\nCount perfect major: 312/348\nCount perfect minor: 294/348\nCount perfect patch: 286/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     89.4,
+     85.25,
+     83.18
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.25,
+     85.7,
+     84.0
+    ],
+    "correct_and_unique_pct": 6.91,
+    "mean_tied_versions": 14.21,
+    "median_tied": 5
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 169,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0.3333333333333333/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 23.67,
+      "median_tied": 13
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 4/4\nCount perfect patch: 4/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 19.2,
+      "median_tied": 29.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.14285714285714285/1\n  Minor Error (min/median/mean/max): 0/0/2.5714285714285716/13\n  Patch Error (min/median/mean/max): 0/0/2.2857142857142856/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 4/7\nCount perfect patch: 4/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 13.57,
+      "median_tied": 6
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.02, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 19\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.043478260869565216/1\n  Minor Error (min/median/mean/max): 0/0/0.782608695652174/13\n  Patch Error (min/median/mean/max): 0/0/0.7391304347826086/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 12/15\nCount perfect patch: 11/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     86.96,
+     82.61
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     80.0,
+     76.67
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 42.78,
+    "median_tied": 27
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 366\n  Major Error: 46\n  Minor Error: 61\n  Patch Error: 68\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.20276497695852536/16\n  Minor Error (min/median/mean/max): 0/0.0/1.4285714285714286/106\n  Patch Error (min/median/mean/max): 0/0.0/0.8064516129032258/118\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    68\nDistribution of package errors:\nCount perfect major: 312/348\nCount perfect minor: 297/348\nCount perfect patch: 291/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     89.4,
+     85.94,
+     84.33
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     90.25,
+     86.56,
+     85.29
+    ],
+    "correct_and_unique_pct": 3.0,
+    "mean_tied_versions": 17.84,
+    "median_tied": 8
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 169,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0.3333333333333333/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 35.33,
+      "median_tied": 27
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 4/4\nCount perfect patch: 4/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 26,
+      "median_tied": 29.0
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 4\n  Major Error: 1\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.14285714285714285/1\n  Minor Error (min/median/mean/max): 0/0/2.5714285714285716/13\n  Patch Error (min/median/mean/max): 0/0/2.2857142857142856/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 4/7\nCount perfect patch: 4/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       57.14,
+       57.14
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 15.86,
+      "median_tied": 6
+     }
+    }
+   }
+  },
+  "functions >=10, weight~0.05, birth off": {
+   "aletheia_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 13\n  Major Error: 6\n  Minor Error: 10\n  Patch Error: 10\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.30434782608695654/2\n  Minor Error (min/median/mean/max): 0/0/6.043478260869565/29\n  Patch Error (min/median/mean/max): 0/0/2.9565217391304346/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    10\nDistribution of package errors:\nCount perfect major: 12/15\nCount perfect minor: 8/15\nCount perfect patch: 8/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     73.91,
+     56.52,
+     56.52
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     80.0,
+     53.33,
+     53.33
+    ],
+    "correct_and_unique_pct": 26.09,
+    "mean_tied_versions": 3.04,
+    "median_tied": 2
+   },
+   "embeddings_common": {
+    "notebook": "Total results: 23\n\nMetric 1:\n  No Error: 20\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.043478260869565216/1\n  Minor Error (min/median/mean/max): 0/0/0.6956521739130435/13\n  Patch Error (min/median/mean/max): 0/0/0.6956521739130435/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 14/15\nCount perfect minor: 13/15\nCount perfect patch: 12/15\n",
+    "instances": 23,
+    "packages": 15,
+    "correct_major_minor_patch": [
+     95.65,
+     91.3,
+     86.96
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.33,
+     86.67,
+     83.33
+    ],
+    "correct_and_unique_pct": 0.0,
+    "mean_tied_versions": 64.26,
+    "median_tied": 43
+   },
+   "aletheia_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 303\n  Major Error: 60\n  Minor Error: 112\n  Patch Error: 131\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.4216589861751152/19\n  Minor Error (min/median/mean/max): 0/0.0/2.4331797235023043/105\n  Patch Error (min/median/mean/max): 0/0.0/1.3156682027649769/85\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0   131\nDistribution of package errors:\nCount perfect major: 298/348\nCount perfect minor: 253/348\nCount perfect patch: 237/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     86.18,
+     74.19,
+     69.82
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     87.4,
+     74.85,
+     70.3
+    ],
+    "correct_and_unique_pct": 28.57,
+    "mean_tied_versions": 9.44,
+    "median_tied": 2
+   },
+   "embeddings_all": {
+    "notebook": "Total results: 434\n\nMetric 1:\n  No Error: 382\n  Major Error: 33\n  Minor Error: 46\n  Patch Error: 52\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.15207373271889402/16\n  Minor Error (min/median/mean/max): 0/0.0/0.7903225806451613/63\n  Patch Error (min/median/mean/max): 0/0.0/0.315668202764977/45\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0    52\nDistribution of package errors:\nCount perfect major: 324/348\nCount perfect minor: 311/348\nCount perfect patch: 306/348\n",
+    "instances": 434,
+    "packages": 348,
+    "correct_major_minor_patch": [
+     92.4,
+     89.4,
+     88.02
+    ],
+    "correct_by_pkg_major_minor_patch": [
+     93.61,
+     90.31,
+     89.32
+    ],
+    "correct_and_unique_pct": 1.38,
+    "mean_tied_versions": 27.75,
+    "median_tied": 13
+   },
+   "brackets": {
+    "1": {
+     "bundles": 0,
+     "aletheia": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     },
+     "embeddings": {
+      "notebook": "Total results: 0\n\nMetric 1:\n  No Error: 0\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n(no report: min() iterable argument is empty)\n",
+      "instances": 0,
+      "packages": 0,
+      "correct_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       null,
+       null,
+       null
+      ],
+      "correct_and_unique_pct": null,
+      "mean_tied_versions": null,
+      "median_tied": null
+     }
+    },
+    "2-3": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 1\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.6666666666666666/2\n  Minor Error (min/median/mean/max): 0/1/2.3333333333333335/6\n  Patch Error (min/median/mean/max): 0/1/1.6666666666666667/4\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 2/3\nCount perfect minor: 1/3\nCount perfect patch: 1/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       66.67,
+       33.33,
+       33.33
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 5.67,
+      "median_tied": 6
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 3\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 3/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 173.67,
+      "median_tied": 143
+     }
+    },
+    "4-9": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 1\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/4.666666666666667/14\n  Patch Error (min/median/mean/max): 0/0/1.6666666666666667/5\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 2/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       66.67,
+       66.67
+      ],
+      "correct_and_unique_pct": 33.33,
+      "mean_tied_versions": 3.33,
+      "median_tied": 1
+     },
+     "embeddings": {
+      "notebook": "Total results: 3\n\nMetric 1:\n  No Error: 2\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 1\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0/0\n  Minor Error (min/median/mean/max): 0/0/0/0\n  Patch Error (min/median/mean/max): 0/0/0.3333333333333333/1\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     1\nDistribution of package errors:\nCount perfect major: 3/3\nCount perfect minor: 3/3\nCount perfect patch: 2/3\n",
+      "instances": 3,
+      "packages": 3,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       66.67
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 104.67,
+      "median_tied": 67
+     }
+    },
+    "10-23": {
+     "bundles": 4,
+     "aletheia": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 7\n  Major Error: 3\n  Minor Error: 3\n  Patch Error: 3\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0.3/1\n  Minor Error (min/median/mean/max): 0/0.0/8.5/29\n  Patch Error (min/median/mean/max): 0/0.0/3.6/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     3\nDistribution of package errors:\nCount perfect major: 3/4\nCount perfect minor: 3/4\nCount perfect patch: 3/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       70.0,
+       70.0,
+       70.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "correct_and_unique_pct": 40.0,
+      "mean_tied_versions": 2.9,
+      "median_tied": 2.5
+     },
+     "embeddings": {
+      "notebook": "Total results: 10\n\nMetric 1:\n  No Error: 10\n  Major Error: 0\n  Minor Error: 0\n  Patch Error: 0\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0.0/0/0\n  Minor Error (min/median/mean/max): 0/0.0/0/0\n  Patch Error (min/median/mean/max): 0/0.0/0/0\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     0\nDistribution of package errors:\nCount perfect major: 4/4\nCount perfect minor: 4/4\nCount perfect patch: 4/4\n",
+      "instances": 10,
+      "packages": 4,
+      "correct_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       100.0,
+       100.0,
+       100.0
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 49.7,
+      "median_tied": 46.5
+     }
+    },
+    "24+": {
+     "bundles": 3,
+     "aletheia": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 3\n  Major Error: 2\n  Minor Error: 4\n  Patch Error: 4\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.2857142857142857/1\n  Minor Error (min/median/mean/max): 0/1/4.714285714285714/29\n  Patch Error (min/median/mean/max): 0/1/3.142857142857143/12\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     4\nDistribution of package errors:\nCount perfect major: 5/7\nCount perfect minor: 3/7\nCount perfect patch: 3/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       71.43,
+       42.86,
+       42.86
+      ],
+      "correct_and_unique_pct": 14.29,
+      "mean_tied_versions": 2,
+      "median_tied": 2
+     },
+     "embeddings": {
+      "notebook": "Total results: 7\n\nMetric 1:\n  No Error: 5\n  Major Error: 1\n  Minor Error: 2\n  Patch Error: 2\n\nMetric 2:\n  Major Error (min/median/mean/max): 0/0/0.14285714285714285/1\n  Minor Error (min/median/mean/max): 0/0/2.2857142857142856/13\n  Patch Error (min/median/mean/max): 0/0/2.142857142857143/15\n\nMetric 3:\n  TP / FN:    0     0\n  FP / TN:    0     2\nDistribution of package errors:\nCount perfect major: 6/7\nCount perfect minor: 5/7\nCount perfect patch: 5/7\n",
+      "instances": 7,
+      "packages": 7,
+      "correct_major_minor_patch": [
+       85.71,
+       71.43,
+       71.43
+      ],
+      "correct_by_pkg_major_minor_patch": [
+       85.71,
+       71.43,
+       71.43
+      ],
+      "correct_and_unique_pct": 0.0,
+      "mean_tied_versions": 20.86,
+      "median_tied": 14
+     }
+    }
+   }
+  }
+ }
+}

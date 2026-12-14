@@ -5,8 +5,8 @@ node_modules/
 /package.json
 /package-lock.json
 pipeline/config.yaml
-work/
-projects/
+/work/
+/projects/
 
 # authors' replication package, datasets and paper (kept locally, not in git)
 /repication code/
@@ -25,3 +25,37 @@ __pycache__/
 
 # personal notes with access tokens (never commit)
 /tokens and tasks.txt
+*token*.txt
+*secret*
+*password*
+*credential*
+.env
+.env.*
+*.env
+
+# SSH: keys, configs and notes
+ssh.txt
+*ssh*.txt
+.ssh/
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+known_hosts
+authorized_keys
+
+# embedding input archives (large, rebuilt with embeddings/pack_units.py)
+embed_input/
+embed_input_*/
+
+# embeddings and match results downloaded from Marvin (large, kept locally)
+/hpc_results/
+
+# papers by other authors (not ours to redistribute) and local app settings
+papers/
+.claude/

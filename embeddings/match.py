@@ -4,6 +4,8 @@ bundle, and evaluate against the ground truth. Runs on the cluster after embed.p
   python match.py --run jina-code-0.5b                          # bundles from bundle-units*.tgz vs units*.tgz
   python match.py --run jina-code-0.5b --name oracle --queries originals   # upper bound: unminified originals
   python match.py --run jina-code-0.5b --name t90 --tau 0.90 --neighbors-from default   # new scoring, same search
+  python match.py --run jina-code-0.5b --name sweep --sweep --neighbors-from default    # test many thresholds
+  python match.py --run jina-code-0.5b --name known --known-packages   # Aletheia's setting: packages given, versions only
 
 Inputs (all under <root> = $EMBED_ROOT or ~/embed_runs, as embed.py leaves them):
   input/<pkg-prefix>*.tgz                     package units (<pkg>.units.jsonl: versions of every unit)
@@ -34,6 +36,7 @@ Outputs: <root>/match/<name>/
   packages/<bid>.json   per bundle: every scored package with its evidence and its ranked versions
   eval/summary.json, eval/report.md, eval/bundles.csv, eval/packages_pr.csv, eval/units_by_kind.csv,
   eval/versions.csv
+  sweep/ (with --sweep): grid.csv, cv.csv, sensitivity.csv, summary.json, report.md (see sweep())
 """
 from __future__ import annotations
 
@@ -211,8 +214,11 @@ def build_index(root: Path, run: str, prefix: str, out: Path, work: Path, skip: 
         m = kind_meta[k]
         n = len(m["pkg"])
         kind_range[k] = (pos, pos + n)
-        if n:
-            emb_out[pos:pos + n] = np.fromfile(tmp / f"{k}.f16", dtype=np.float16).reshape(n, dim)
+        if n:  # copied in chunks: a whole kind block can be larger than the free memory
+            src = np.memmap(tmp / f"{k}.f16", dtype=np.float16, mode="r", shape=(n, dim))
+            for c0 in range(0, n, 200_000):
+                emb_out[pos + c0:pos + min(n, c0 + 200_000)] = src[c0:c0 + 200_000]
+            del src
         row_pkg += m["pkg"]
         row_kind += [KIND_ID[k]] * n
         row_id += m["id"]
@@ -253,7 +259,7 @@ def load_bundles(root: Path, run: str, prefix: str, queries: str, work: Path, ki
     npz_of, jsonl_of, summary_of = {}, {}, {}
     for a in emb_archives:
         for f in safe_extract(a, work / ("bemb_" + a.name), (".npz",)).rglob(f"*{suffix}.*.npz"):
-            npz_of[f.name.split(suffix + ".")[0]] = f
+            npz_of[f.name.rsplit(suffix + ".", 1)[0]] = f
     for a in unit_archives:
         d = safe_extract(a, work / ("bunits_" + a.name), (".jsonl", ".summary.json"))
         for f in d.rglob(f"*{suffix}.jsonl"):
@@ -409,6 +415,19 @@ def score_bundle(index: Index, b: Bundle, rows: np.ndarray, sims: np.ndarray, a)
 def version_scores(index: Index, b: Bundle, p: int, units: np.ndarray, w: np.ndarray, dims: int, cross_kind: bool,
                    torch, dev, budget: int = 200_000_000) -> np.ndarray | None:
     """M[q, v] = max similarity of unit q to a unit of version v of package p; returns sum_q w[q] * M[q, v]."""
+    M = unit_version_max(index, b, p, units, dims, cross_kind, torch, dev, budget)
+    if M is None:
+        return None
+    wt = torch.as_tensor(w[units], device=dev, dtype=torch.float32)
+    vs = (wt[:, None] * M).sum(0)
+    exact = (M >= 0.999).sum(0)
+    return np.stack([vs.cpu().numpy(), exact.cpu().numpy().astype(np.float32)])
+
+
+def unit_version_max(index: Index, b: Bundle, p: int, units: np.ndarray, dims: int, cross_kind: bool,
+                     torch, dev, budget: int = 200_000_000):
+    """Tensor M[q, v]: max cosine similarity of bundle unit units[q] to any unit (of the same kind) of version v of
+    package p (0 if none), or None if there is nothing to compare."""
     nv = index.n_versions(p)
     rows = index.rows_of_package(p)
     if not len(units) or not len(rows) or not nv:
@@ -440,10 +459,7 @@ def version_scores(index: Index, b: Bundle, p: int, units: np.ndarray, w: np.nda
             lr = torch.as_tensor(local_r[c0:c0 + step], device=dev)
             lv = torch.as_tensor(np.asarray(vidx[c0:c0 + step], np.int64), device=dev)
             M.scatter_reduce_(1, lv.expand(len(units), -1), S[:, lr], reduce="amax", include_self=True)
-    wt = torch.as_tensor(w[units], device=dev, dtype=torch.float32)
-    vs = (wt[:, None] * M).sum(0)
-    exact = (M >= 0.999).sum(0)
-    return np.stack([vs.cpu().numpy(), exact.cpu().numpy().astype(np.float32)])
+    return M
 
 
 # =========================================================================== per bundle: packages + versions + unit rows
@@ -647,6 +663,305 @@ def _report(s: dict, per_bundle: list[dict], path: Path, a) -> None:
     path.write_text("\n".join(lines) + "\n")
 
 
+def run_full(index: Index, bundles: list[Bundle], nb_dir: Path, a, out: Path) -> dict:
+    """Steps 3-7 with the settings in `a`: per bundle packages, versions and unit rows, then the evaluation."""
+    torch, dev = torch_device(a.device)
+    (out / "packages").mkdir(parents=True, exist_ok=True)
+    (out / "units").mkdir(exist_ok=True)
+    results = []
+    for i, b in enumerate(bundles, 1):
+        r = analyse_bundle(index, b, nb_dir, a, torch, dev)
+        (out / "packages" / f"{b.id}.json").write_text(json.dumps({k: v for k, v in r.items() if k != "units"}, indent=1))
+        _csv(out / "units" / f"{b.id}.csv", r["units"])
+        results.append(r)
+        if i % 20 == 0 or i == len(bundles):
+            log.info("scored %d/%d bundles", i, len(bundles))
+    return evaluate(results, a, out / "eval")
+
+
+# =========================================================================== known packages: versions only
+def _vkey(v: str) -> list:
+    return [int(x) if x.isdigit() else x for x in re.split(r"[.+-]", v)]
+
+
+def analyse_known(index: Index, b: Bundle, a, torch, dev) -> dict:
+    """Aletheia's setting: the bundle's packages are GIVEN (its ground truth, as Aletheia's no-compartments mode is
+    given the pnpm ground truth); only their versions are found. No search over all packages.
+      1 every bundle unit vs every version of every given package: M_p[q, v] = best similarity of unit q to a unit of
+        version v of package p (same kind)
+      2 each unit is credited to the given package it matches best, if that similarity is >= --tau; weight =
+        specificity among the given packages (idf over the packages within --delta of its best) x size
+      3 version score of p = sum over its credited units of weight x M_p[q, v]; detected = the versions tied for the
+        top score (as Aletheia reports every version with the top score)"""
+    known = [(t, v) for t, v in sorted(b.truth.items())]
+    pk = [(t, v, index.pkg_of[t]) for t, v in known if t in index.pkg_of]
+    nq = len(b.ids)
+    rows_out = []
+    for t, v in known:
+        if t not in index.pkg_of:
+            rows_out.append({"bundle": b.id, "package": t, "truth_version": v, "status": "package_not_indexed"})
+    if not pk or not nq:
+        for t, v, _ in pk:
+            rows_out.append({"bundle": b.id, "package": t, "truth_version": v, "status": "no_bundle_units"})
+        return {"bundle": b.id, "truth": b.truth, "instances": rows_out}
+    units = np.arange(nq)
+    Ms, best = [], np.full((len(pk), nq), -1.0, np.float32)
+    for j, (_, _, p) in enumerate(pk):
+        M = unit_version_max(index, b, p, units, a.dims, a.cross_kind, torch, dev)
+        Ms.append(None if M is None else M.to(torch.float16).cpu())
+        if M is not None:
+            best[j] = M.max(1).values.float().cpu().numpy()
+    top = best.max(0)
+    cand = (best >= a.tau) & (best >= top[None, :] - a.delta)
+    ncand = cand.sum(0)
+    K = len(pk)
+    idf = np.where(ncand > 0, np.log1p(K / np.maximum(ncand, 1)) / math.log1p(K), 0.0).astype(np.float32)
+    size = np.minimum(1.0, np.log2(1 + b.ntok.astype(np.float32)) / math.log2(1 + a.full_tokens))
+    w = idf * size
+    credited = np.where(top >= a.tau, best.argmax(0), -1)
+    for j, (t, tv, p) in enumerate(pk):
+        v0, nv = int(index.pkg_ver_start[p]), index.n_versions(p)
+        names = index.versions[v0:v0 + nv]
+        row = {"bundle": b.id, "package": t, "truth_version": tv, "n_versions": nv,
+               "truth_indexed": tv in names, "units_credited": int((credited == j).sum()),
+               "units_candidate": int(cand[j].sum())}
+        if Ms[j] is None:
+            rows_out.append(row | {"status": "no_vectors"})
+            continue
+        sel, ww, basis = credited == j, w, "credited"
+        if not sel.any():           # no unit is best for this package: its candidates, else every unit by size
+            sel, basis = cand[j], "candidates"
+        if not sel.any():
+            sel, ww, basis = np.ones(nq, bool), size, "all-units"
+        M = Ms[j][torch.as_tensor(np.flatnonzero(sel))].float()
+        sc = (torch.as_tensor(ww[sel])[:, None] * M).sum(0).numpy()
+        ex = (M >= 0.999).sum(0).numpy()
+        order = np.lexsort((-ex, -sc))
+        topv = sc[order[0]]
+        tied = [names[i] for i in order if sc[i] >= topv - 1e-6 * max(1.0, abs(topv)) and ex[i] == ex[order[0]]]
+        rank = int(np.flatnonzero(np.asarray(names)[order] == tv)[0]) + 1 if tv in names else None
+        maj = tv.split(".")[0]
+        minor = ".".join(tv.split(".")[:2])
+        row |= {"basis": basis, "top1": names[order[0]], "detected": " ".join(sorted(tied, key=_vkey)),
+                "n_detected": len(tied), "truth_rank": rank, "score": round(float(topv), 4),
+                "correct": tv in tied, "correct_unique": tied == [tv], "exact_top1": names[order[0]] == tv,
+                "correct_major": any(x.split(".")[0] == maj for x in tied),
+                "correct_minor": any(".".join(x.split(".")[:2]) == minor for x in tied),
+                "top": [[names[i], round(float(sc[i]), 4), int(ex[i])] for i in order[:a.top_versions]]}
+        row["status"] = ("correct" if row["correct"] else "wrong") if row["truth_indexed"] else "true_version_not_indexed"
+        rows_out.append(row)
+    return {"bundle": b.id, "truth": b.truth, "instances": rows_out}
+
+
+def run_known(index: Index, bundles: list[Bundle], a, out: Path) -> dict:
+    """--known-packages: versions of the given (ground-truth) packages of every bundle, evaluated per instance
+    (bundle, true package) as Aletheia's real_version_detection: correct = true version among the versions tied
+    for the top score; correct & unique = it is the only one."""
+    torch, dev = torch_device(a.device)
+    (out / "packages").mkdir(parents=True, exist_ok=True)
+    inst = []
+    t0 = time.time()
+    for i, b in enumerate(bundles, 1):
+        r = analyse_known(index, b, a, torch, dev)
+        (out / "packages" / f"{b.id}.json").write_text(json.dumps(r, indent=1))
+        inst += r["instances"]
+        if i % 10 == 0 or i == len(bundles):
+            log.info("known packages: %d/%d bundles (%.0f s)", i, len(bundles), time.time() - t0)
+    ev = out / "eval"
+    ev.mkdir(parents=True, exist_ok=True)
+    cols = ["bundle", "package", "truth_version", "status", "n_versions", "truth_indexed", "basis", "units_credited",
+            "units_candidate", "top1", "detected", "n_detected", "truth_rank", "score", "correct", "correct_unique",
+            "exact_top1", "correct_major", "correct_minor"]
+    _csv(ev / "instances.csv", [{c: x.get(c, "") for c in cols} for x in inst])
+    scored = [x for x in inst if x["status"] in ("correct", "wrong")]
+    st = defaultdict(int)
+    for x in inst:
+        st[x["status"]] += 1
+    n = len(scored)
+    pct = lambda k: round(100 * sum(bool(x[k]) for x in scored) / n, 2) if n else None  # noqa: E731
+    tied = sorted(x["n_detected"] for x in scored)
+    summary = {"mode": "known-packages", "bundles": len(bundles), "instances": len(inst), "status": dict(st),
+               "scored_instances": n, "correct_pct": pct("correct"), "correct_unique_pct": pct("correct_unique"),
+               "exact_top1_pct": pct("exact_top1"), "correct_major_pct": pct("correct_major"),
+               "correct_minor_pct": pct("correct_minor"),
+               "mean_tied_versions": round(sum(tied) / n, 2) if n else None,
+               "median_tied_versions": tied[n // 2] if n else None,
+               "settings": {k: getattr(a, k) for k in ("tau", "delta", "full_tokens", "dims", "cross_kind", "queries")}}
+    (ev / "summary.json").write_text(json.dumps(summary, indent=1))
+    lines = [f"# Version detection with known packages: {a.name}", "",
+             f"{len(bundles)} bundles, {len(inst)} instances (bundle, true package); {n} scored (package and its true "
+             f"version are indexed). Status: {dict(st)}.", "",
+             "As Aletheia's no-compartments mode: the bundle's packages are given, only the versions are found. "
+             "Detected = every version tied for the top score.", "",
+             "| measure | % of scored instances |", "|---|---|",
+             f"| correct (true version among the detected) | {summary['correct_pct']} |",
+             f"| correct and unique (only the true version detected) | {summary['correct_unique_pct']} |",
+             f"| top-1 version exact | {summary['exact_top1_pct']} |",
+             f"| correct major / minor | {summary['correct_major_pct']} / {summary['correct_minor_pct']} |",
+             f"| tied versions, mean / median | {summary['mean_tied_versions']} / {summary['median_tied_versions']} |",
+             "", "Per instance: instances.csv; per bundle with the ranked versions: ../packages/<bundle>.json", "",
+             "## Wrong instances (first 30)", "", "| bundle | package | true | detected | rank | credited units |",
+             "|---|---|---|---|---|---|"]
+    for x in [x for x in scored if not x["correct"]][:30]:
+        lines.append(f"| {x['bundle']} | {x['package']} | {x['truth_version']} | {x['detected'][:60]} | "
+                     f"{x['truth_rank']} | {x['units_credited']} |")
+    (ev / "report.md").write_text("\n".join(lines) + "\n")
+    return summary
+
+
+# =========================================================================== threshold sweep
+SCORING_GRID = ("tau", "delta", "window", "lone")      # change the evidence -> rescoring needed
+DECISION_GRID = ("min_score", "min_units")             # only change which packages are reported
+
+
+def _floats(text: str) -> list[float]:
+    return [float(x) for x in text.split(",") if x.strip()]
+
+
+def sweep(index: Index, bundles: list[Bundle], nb_dir: Path, a, out: Path) -> dict:
+    """Score every combination of the --sweep-* values on the saved neighbours (no new search) and measure package
+    detection for each. The settings are then chosen by k-fold cross-validation over bundles: for every fold the
+    best combination on the OTHER bundles is applied to the fold, so the cross-validated numbers are not tuned on
+    the bundles they are measured on. Returns the combination that is best on all bundles (used for the final run).
+
+    Writes: grid.csv (every combination: precision, recall, F1, macro F1, AP, unit credit accuracy),
+    cv.csv (per fold: chosen settings and held-out result), sensitivity.csv (best F1 per value of each setting),
+    summary.json, report.md."""
+    import itertools
+    out.mkdir(parents=True, exist_ok=True)
+    grids = {"tau": _floats(a.sweep_tau), "delta": _floats(a.sweep_delta), "window": [int(x) for x in _floats(a.sweep_window)],
+             "lone": _floats(a.sweep_lone), "min_score": _floats(a.sweep_min_score), "min_units": [int(x) for x in _floats(a.sweep_min_units)]}
+    nb = {b.id: np.load(nb_dir / f"{b.id}.npz") for b in bundles}
+    nb = {k: (v["rows"], v["sims"]) for k, v in nb.items()}
+    truth = [{index.pkg_of[t] for t in b.truth if t in index.pkg_of} for b in bundles]
+    unit_truth = [np.asarray([index.pkg_of.get(r["truth_pkg"], -1) if r["truth_pkg"] else -1 for r in b.recs]) for b in bundles]
+    folds = np.asarray([int(hashlib.sha256(b.id.encode()).hexdigest(), 16) % a.cv_folds for b in bundles])
+
+    # per scoring combination: per bundle the scored packages (score, credited units, is true)
+    combos = list(itertools.product(*(grids[g] for g in SCORING_GRID)))
+    log.info("sweep: %d scoring combinations x %d decision thresholds, %d bundles, %d folds",
+             len(combos), len(grids["min_score"]) * len(grids["min_units"]), len(bundles), a.cv_folds)
+    points: list[list[tuple[np.ndarray, np.ndarray, np.ndarray]]] = []
+    unit_ok = []
+    t0 = time.time()
+    for ci, combo in enumerate(combos):
+        ca = argparse.Namespace(**(vars(a) | dict(zip(SCORING_GRID, combo))))
+        per_b, ok, n_u = [], 0, 0
+        for bi, b in enumerate(bundles):
+            sc = score_bundle(index, b, *nb[b.id], ca)
+            ex = sc["exclusive"]
+            ncred = np.bincount(sc["cp"][sc["is_cred"]], minlength=len(ex))
+            ps = np.flatnonzero(ex > 0)
+            per_b.append((ex[ps], ncred[ps], np.asarray([p in truth[bi] for p in ps], bool)))
+            m = unit_truth[bi] >= 0
+            ok += int((sc["credited"][m] == unit_truth[bi][m]).sum())
+            n_u += int(m.sum())
+        points.append(per_b)
+        unit_ok.append(ok / max(1, n_u))
+        if (ci + 1) % 10 == 0 or ci + 1 == len(combos):
+            log.info("sweep: scored %d/%d combinations (%.0f s)", ci + 1, len(combos), time.time() - t0)
+
+    def counts(ci: int, ms: float, mu: int, sel: np.ndarray):
+        tp = pred = tru = 0
+        f1s = []
+        for bi in np.flatnonzero(sel):
+            sco, ncr, ist = points[ci][bi]
+            keep = (sco >= ms) & (ncr >= mu)
+            t_, p_, n_ = int((keep & ist).sum()), int(keep.sum()), len(truth[bi])
+            tp, pred, tru = tp + t_, pred + p_, tru + n_
+            pr = t_ / p_ if p_ else (1.0 if not n_ else 0.0)
+            rc = t_ / n_ if n_ else 1.0
+            f1s.append(2 * pr * rc / (pr + rc) if pr + rc else 0.0)
+        return tp, pred, tru, (sum(f1s) / len(f1s) if f1s else 0.0)
+
+    def prf(tp, pred, tru):
+        p_ = tp / pred if pred else 0.0
+        r_ = tp / tru if tru else 0.0
+        return p_, r_, (2 * p_ * r_ / (p_ + r_) if p_ + r_ else 0.0)
+
+    def ap(ci: int, mu: int, sel: np.ndarray) -> float:
+        sc_, is_ = [], []
+        for bi in np.flatnonzero(sel):
+            sco, ncr, ist = points[ci][bi]
+            k_ = ncr >= mu
+            sc_.append(sco[k_]); is_.append(ist[k_])
+        if not sc_:
+            return 0.0
+        sco, ist = np.concatenate(sc_), np.concatenate(is_)
+        tru = sum(len(truth[bi]) for bi in np.flatnonzero(sel))
+        o = np.argsort(-sco)
+        hits = np.cumsum(ist[o])
+        prec = hits / np.arange(1, len(o) + 1)
+        return float((prec * ist[o]).sum() / max(1, tru))
+
+    settings = [(ci, ms, mu) for ci in range(len(combos)) for ms in grids["min_score"] for mu in grids["min_units"]]
+    every = np.ones(len(bundles), bool)
+    rows, f1_all = [], {}
+    for ci, ms, mu in settings:
+        tp, pred, tru, macro = counts(ci, ms, mu, every)
+        p_, r_, f_ = prf(tp, pred, tru)
+        f1_all[(ci, ms, mu)] = f_
+        rows.append(dict(zip(SCORING_GRID, combos[ci])) | {"min_score": ms, "min_units": mu, "predicted": pred, "tp": tp,
+                    "truth": tru, "precision": round(p_, 4), "recall": round(r_, 4), "f1": round(f_, 4),
+                    "macro_f1": round(macro, 4), "ap": round(ap(ci, mu, every), 4), "units_credited_correct": round(unit_ok[ci], 4)})
+    rows.sort(key=lambda r: (-r["f1"], -r["precision"], -r["ap"], -r["units_credited_correct"]))  # ties: prefer precision
+    _csv(out / "grid.csv", rows)
+
+    # cross-validation: choose on the other folds, measure on this fold
+    cv_rows, TP = [], [0, 0, 0]
+    for f in range(a.cv_folds):
+        test = folds == f
+        if not test.any():
+            continue
+        train = ~test
+        best = max(settings, key=lambda s_: prf(*counts(*s_, train)[:3])[2::-2])  # F1, then precision
+        tp, pred, tru, macro = counts(*best, test)
+        p_, r_, f_ = prf(tp, pred, tru)
+        TP = [TP[0] + tp, TP[1] + pred, TP[2] + tru]
+        cv_rows.append({"fold": f, "bundles": int(test.sum())} | dict(zip(SCORING_GRID, combos[best[0]])) |
+                       {"min_score": best[1], "min_units": best[2], "precision": round(p_, 4), "recall": round(r_, 4), "f1": round(f_, 4)})
+    _csv(out / "cv.csv", cv_rows)
+    cvp, cvr, cvf = prf(*TP)
+
+    # sensitivity: best F1 for each value of each setting (all other settings at their best)
+    sens = []
+    for g in SCORING_GRID + DECISION_GRID:
+        for v in grids[g]:
+            sel = [r for r in rows if r[g] == v]
+            if sel:
+                r = sel[0]  # rows are sorted by F1
+                sens.append({"setting": g, "value": v, "best_f1": r["f1"], "precision": r["precision"], "recall": r["recall"]})
+    _csv(out / "sensitivity.csv", sens)
+
+    top = rows[0]
+    chosen = {g: top[g] for g in SCORING_GRID + DECISION_GRID}
+    summary = {"grids": grids, "combinations": len(settings), "folds": a.cv_folds,
+               "cross_validated": {"precision": round(cvp, 4), "recall": round(cvr, 4), "f1": round(cvf, 4),
+                                   "note": "settings chosen on the other folds: an honest estimate"},
+               "best_in_sample": top | {"note": "chosen and measured on the same bundles: optimistic"},
+               "chosen_for_final_run": chosen}
+    (out / "summary.json").write_text(json.dumps(summary, indent=1))
+    lines = [f"# Threshold sweep ({len(settings)} settings, {len(bundles)} bundles)", "",
+             f"**Cross-validated ({a.cv_folds} folds over bundles, settings chosen on the other folds):** precision "
+             f"{cvp:.4f}, recall {cvr:.4f}, F1 {cvf:.4f}.", "",
+             f"Best in sample (optimistic): F1 {top['f1']}, precision {top['precision']}, recall {top['recall']} with "
+             + ", ".join(f"{g}={top[g]}" for g in SCORING_GRID + DECISION_GRID) + ". The final run uses these settings.", "",
+             "## Top 15 settings", "", "| " + " | ".join(SCORING_GRID + DECISION_GRID) + " | P | R | F1 | macro F1 | AP |",
+             "|" + "---|" * (len(SCORING_GRID) + len(DECISION_GRID) + 5)]
+    for r in rows[:15]:
+        lines.append("| " + " | ".join(str(r[g]) for g in SCORING_GRID + DECISION_GRID) +
+                     f" | {r['precision']} | {r['recall']} | {r['f1']} | {r['macro_f1']} | {r['ap']} |")
+    lines += ["", "## Sensitivity (best F1 for each value, the other settings at their best)", "",
+              "| setting | value | best F1 | P | R |", "|---|---|---|---|---|"]
+    lines += [f"| {x['setting']} | {x['value']} | {x['best_f1']} | {x['precision']} | {x['recall']} |" for x in sens]
+    lines += ["", "## Folds", "", "| fold | bundles | settings | P | R | F1 |", "|---|---|---|---|---|---|"]
+    lines += [f"| {x['fold']} | {x['bundles']} | " + ", ".join(f"{g}={x[g]}" for g in SCORING_GRID + DECISION_GRID) +
+              f" | {x['precision']} | {x['recall']} | {x['f1']} |" for x in cv_rows]
+    (out / "report.md").write_text("\n".join(lines) + "\n")
+    log.info("sweep: cross-validated P %.4f R %.4f F1 %.4f; best in sample F1 %s with %s -> %s", cvp, cvr, cvf, top["f1"], chosen, out)
+    return chosen
+
+
 # =========================================================================== main
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -680,9 +995,24 @@ def parse_args(argv=None):
     p.add_argument("--version-packages", type=int, default=30, help="versions are ranked for this many top packages")
     p.add_argument("--top-versions", type=int, default=20)
     p.add_argument("--near", type=float, default=0.01, help="near set: versions within this fraction of the best")
+    p.add_argument("--known-packages", action="store_true",
+                   help="Aletheia's setting: each bundle's packages are given (its ground truth); only their versions "
+                        "are found and evaluated (no search over all packages; --tau, --delta apply)")
     p.add_argument("--rescore", action="store_true", help="reuse this matching's saved neighbours (same search settings)")
     p.add_argument("--neighbors-from", default=None, help="reuse the saved neighbours of matching NAME (same search settings)")
     p.add_argument("--rebuild-index", action="store_true")
+    # threshold sweep
+    p.add_argument("--sweep", action="store_true",
+                   help="try every combination of the --sweep-* values (saved neighbours, no new search), choose by "
+                        "cross-validation over bundles, then run the full matching with the choice (results in "
+                        "sweep/ and as usual)")
+    p.add_argument("--sweep-tau", default="0.70,0.75,0.80,0.85,0.90,0.95")
+    p.add_argument("--sweep-delta", default="0.01,0.03,0.05")
+    p.add_argument("--sweep-window", default="4,16")
+    p.add_argument("--sweep-lone", default="0.5,1.0", help="1.0 = no area factor")
+    p.add_argument("--sweep-min-score", default="0.5,1,2,3,5,8,13,20")
+    p.add_argument("--sweep-min-units", default="1,2,3")
+    p.add_argument("--cv-folds", type=int, default=5)
     return p.parse_args(argv)
 
 
@@ -714,6 +1044,13 @@ def main(argv=None) -> int:
                     shutil.copy2(idx_dir / f, out / "index" / f)
         # 2 search
         bundles = load_bundles(root, a.run, a.bundle_prefix, a.queries, work, kinds)
+        if a.known_packages:  # versions of the given packages only: no search, no package detection
+            (out / "config.json").write_text(json.dumps(vars(a) | {"root": str(root), "workdir": str(work)}, indent=1, default=str))
+            s = run_known(index, bundles, a, out)
+            log.info("known packages: %s scored instances, correct %s%%, correct & unique %s%%, top-1 exact %s%%, "
+                     "mean tied %s  (%.1f min) -> %s", s["scored_instances"], s["correct_pct"], s["correct_unique_pct"],
+                     s["exact_top1_pct"], s["mean_tied_versions"], (time.time() - t0) / 60, out)
+            return 0
         search_cfg = {k: getattr(a, k) for k in SEARCH_KEYS} | {"kinds": list(kinds), "index": str(idx_dir)}
         src = root / "match" / a.neighbors_from if a.neighbors_from else out
         cfg_file = src / "search.json"
@@ -728,21 +1065,13 @@ def main(argv=None) -> int:
             shutil.rmtree(nb_dir, ignore_errors=True)
             search(index, bundles, a.k, a.dims, a.cross_kind, a.device, a.query_block, a.row_block, nb_dir)
             cfg_file.write_text(json.dumps(search_cfg, indent=1))
+        if a.sweep:  # try every threshold combination, choose by cross-validation, then run with the choice
+            best = sweep(index, bundles, nb_dir, a, out / "sweep")
+            for k_, v_ in best.items():
+                setattr(a, k_, v_)
+            log.info("running the full matching with the selected settings: %s", best)
         (out / "config.json").write_text(json.dumps(vars(a) | {"root": str(root), "workdir": str(work)}, indent=1, default=str))
-        # 3-6 per bundle
-        torch, dev = torch_device(a.device)
-        (out / "packages").mkdir(exist_ok=True)
-        (out / "units").mkdir(exist_ok=True)
-        results = []
-        for i, b in enumerate(bundles, 1):
-            r = analyse_bundle(index, b, nb_dir, a, torch, dev)
-            (out / "packages" / f"{b.id}.json").write_text(json.dumps({k: v for k, v in r.items() if k != "units"}, indent=1))
-            _csv(out / "units" / f"{b.id}.csv", r["units"])
-            results.append(r)
-            if i % 20 == 0 or i == len(bundles):
-                log.info("scored %d/%d bundles", i, len(bundles))
-        # 7 evaluation
-        s = evaluate(results, a, out / "eval")
+        s = run_full(index, bundles, nb_dir, a, out)
         log.info("packages: P %s R %s AP %s | versions inclusion %s | units acc@1 %s  (%.1f min) -> %s",
                  s["packages"]["precision"], s["packages"]["recall"], s["packages"]["average_precision"],
                  s["versions_of_all_true_packages"]["inclusion"], s["units"].get("all", {}).get("acc@1"),

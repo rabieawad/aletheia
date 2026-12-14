@@ -24,7 +24,8 @@ class VectorCache:
         self._load()
 
     def _load(self) -> None:
-        parts = sorted(self.folder.glob("part-*.npz"))
+        # parts written here, plus those of parallel shard jobs (embed.py run --shard i/N) in shard-*/ subfolders
+        parts = sorted(self.folder.glob("part-*.npz")) + sorted(self.folder.glob("shard-*/part-*.npz"))
         for p in parts:
             with np.load(p, allow_pickle=False) as z:
                 if z["embedding"].shape[1] != self.dim:
@@ -51,7 +52,9 @@ class VectorCache:
     def flush(self) -> None:
         if not self._pending:
             return
-        n = len(list(self.folder.glob("part-*.npz")))
+        # next number after the highest existing part (a count could point at an existing file if one is missing)
+        nums = [int(p.stem[5:]) for p in self.folder.glob("part-*.npz") if p.stem[5:].isdigit()]
+        n = max(nums) + 1 if nums else 0
         path = self.folder / f"part-{n:05d}.npz"
         keys = self._pending
         tmp = path.with_suffix(".tmp")
@@ -61,6 +64,10 @@ class VectorCache:
                      embedding=np.stack([self.vec[k] for k in keys]),
                      n_tokens=np.array([self.n_tokens[k] for k in keys], dtype=np.int32),
                      n_chunks=np.array([self.n_chunks[k] for k in keys], dtype=np.int32))
-        os.replace(tmp, path)
+        try:
+            os.link(tmp, path)   # fails if path exists: an existing part is never replaced
+        except FileExistsError:
+            raise SystemExit(f"{path} already exists; not overwriting cached vectors")
+        os.unlink(tmp)
         log.info("checkpoint: %d new vectors -> %s (total %d)", len(keys), path.name, len(self.vec))
         self._pending = []

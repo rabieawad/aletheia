@@ -151,20 +151,24 @@ def bundling_env(cfg: Config) -> dict:
     return env
 
 
-def run(cmd: list, *, cwd=None, env=None, timeout=None, check=True, name=None) -> subprocess.CompletedProcess:
-    """Run a command, streaming its output into the log."""
+def run(cmd: list, *, cwd=None, env=None, timeout=None, check=True, name=None,
+        collect: str | None = None) -> subprocess.CompletedProcess:
+    """Run a command, streaming its output into the log. `collect`: lines containing this text are all kept
+    (cp.collected), even when the rest of the output is trimmed."""
     name = name or Path(str(cmd[1] if len(cmd) > 1 else cmd[0])).name
     log.info("RUN %s", " ".join(map(str, cmd)))
     proc = subprocess.Popen(
         [str(c) for c in cmd], cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
         errors="replace",
     )
-    out_lines = []
+    out_lines, collected = [], []
     start = time.time()
     try:
         for line in proc.stdout:
             line = line.rstrip()
             out_lines.append(line)
+            if collect and collect in line:
+                collected.append(line)
             if len(out_lines) > 2000:
                 out_lines = out_lines[-1000:]
             if line:
@@ -177,6 +181,7 @@ def run(cmd: list, *, cwd=None, env=None, timeout=None, check=True, name=None) -
         proc.kill()
         raise
     cp = subprocess.CompletedProcess(cmd, proc.returncode, "\n".join(out_lines), "")
+    cp.collected = collected
     if check and proc.returncode != 0:
         raise subprocess.CalledProcessError(proc.returncode, cmd, output=cp.stdout)
     return cp
