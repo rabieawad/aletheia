@@ -1,4 +1,6 @@
-"""Version detection with dolospy: the step the authors did not publish.
+"""Version detection with dolospy: reproduces what the identify.mjs server did for the published drivers
+(aletheia_speed_eval*.py, the scripts the authors ran). The published identify.mjs cannot serve those results
+(missing endpoint, Dolos-JS index reader); see CODE_MAP.md item 1.
 
 Output format follows what the original notebooks (lab-/real-aletheia.ipynb) consume:
     {"id", "groundTruth": [...], "similarities": {pkg: {version: {"covered", "leftTotal", "rightTotal"}}},

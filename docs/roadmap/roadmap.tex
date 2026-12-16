@@ -99,7 +99,7 @@ and \emph{whether it can change Aletheia's results}.
 Every step of Aletheia's method (file selection, pseudo-bundling, minifying, fingerprinting, bundler and
 compartment detection, ground truth, score and evaluation) runs from the authors' own files, unchanged.
 Only two pieces of ours change what Aletheia computes: \textbf{\f{detect.py}}, because the matching step was
-never published, and the \textbf{\f{wrapJson} fix}, because the published code crashes without it.
+not in the published server (the drivers that call it are), and the \textbf{\f{wrapJson} fix}, because the published code crashes without it.
 \end{note}
 
 % ================================================================ 2
@@ -148,7 +148,7 @@ shares most.
 
 Green boxes run the authors' code untouched. The teal box is the authors' ground-truth function, copied
 because it cannot be imported (Section~\ref{sec:why-copy}). The red-framed blue box is the step the authors
-never published, which we had to write.
+the published drivers call on a server version that is not in the publication, which we had to write.
 
 \subsection*{How much code comes from where}
 
@@ -305,7 +305,7 @@ Folder: \f{pipeline/}. Follow one run from the command line down. The diagram sh
     old name and redirect two imports. No effect on the output. \\
 9 & \f{js/alias-hook.mjs} & \OURS{} \CHANGES & Defines the \f{wrapJson} the original calls but never
     defines. Off: \f{define_wrapjson: false}. \\
-10 & \f{detect.py}: \f{detect()} (57), \f{best_versions()} (46) & \OURS{} \CHANGES & The unpublished step:
+10 & \f{detect.py}: \f{detect()} (57), \f{best_versions()} (46) & \OURS{} \CHANGES & The server step behind the published drivers:
     matches each query against the original dolospy index; score is the notebook's metric; output in the
     format the notebook reads. \\
 11 & \f{evaluate.py}: \f{_load_original_functions} (31), \f{_summarise} (72) & \ORIG{} + \OURS &
@@ -325,7 +325,7 @@ Folder: \f{pipeline/}. Follow one run from the command line down. The diagram sh
         tokenizer.
   \item \textbf{Running it as a server would not work either.} Its endpoints also do the matching, reading
         the index with \f{aletheia-serializer.mjs}, which expects the old Dolos-JS format. The published
-        indexer (dolospy) writes a different format. The code joining the two was never released.
+        indexer (dolospy) writes a different format. The authors' drivers (\f{aletheia_speed_eval*.py}) are published and were run as is; the server version they queried, which matched with dolospy, is not in the publication.
 \end{enumerate}
 So the two functions are copied word for word between \f{BEGIN COPY}/\f{END COPY} markers, and \f{verify}
 checks they still appear unchanged in the original. The same gap is why \f{detect.py} had to be written.

@@ -198,7 +198,10 @@ def main():
     def validate(n=20):
         model.eval()
         if val_pkgs:   # batches of the held-out packages only
-            vb = [b for b in batches(rows, a.batch, 7, set(pkgs) - val_pkgs) if all(rows[k]["pkg"] in val_pkgs for k in b)]
+            # exclude EVERY other package name (rows of the other datasets too, not only the other top-50 packages):
+            # otherwise every batch mixes in other-dataset rows, the filter drops them all and validation is empty (0/0)
+            other = {r["pkg"] for r in rows} - val_pkgs
+            vb = [b for b in batches(rows, a.batch, 7, other) if all(rows[k]["pkg"] in val_pkgs for k in b)]
         else:          # nothing held out: the same fixed batches every time, from all anchors
             vb = batches(rows, a.batch, 7, set())
         vb = vb[:n]

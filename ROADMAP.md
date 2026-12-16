@@ -57,7 +57,7 @@ Start at the command line and follow one run.
 | 7 | [js/compartments.mjs](pipeline/js/compartments.mjs) | OURS calling ORIGINAL | Imports the original bundler/compartment functions, same dispatch as `identify.mjs`. |
 | 8 | [js/run-preprocessor.mjs](pipeline/js/run-preprocessor.mjs), [js/alias-loader.mjs](pipeline/js/alias-loader.mjs) | OURS (no effect on output) | Start the ORIGINAL preprocessor under its old name; redirect two imports. |
 | 9 | [js/alias-hook.mjs](pipeline/js/alias-hook.mjs) | OURS (**changes results**) | Defines the `wrapJson` the original calls but never defines. Off: `define_wrapjson: false`. |
-| 10 | [aletheia_pipeline/detect.py](pipeline/aletheia_pipeline/detect.py) `detect()` (57), `best_versions()` (46) | **OURS (unpublished step)** | Matches each query against the ORIGINAL dolospy index; score = the notebook metric; output in the format the notebook reads. |
+| 10 | [aletheia_pipeline/detect.py](pipeline/aletheia_pipeline/detect.py) `detect()` (57), `best_versions()` (46) | **OURS (reproduces the server step the published drivers call; that server version is not published)** | Matches each query against the ORIGINAL dolospy index; score = the notebook metric; output in the format the notebook reads. |
 | 11 | [aletheia_pipeline/evaluate.py](pipeline/aletheia_pipeline/evaluate.py) `_load_original_functions` (31), `_summarise` (72) | ORIGINAL functions (read from the notebook at runtime) + OURS summary | The scores you see. |
 | 12 | [js/transpile.mjs](pipeline/js/transpile.mjs) | OURS calling ORIGINAL `minify()` | Optional (off): transpile the query as the paper says. |
 

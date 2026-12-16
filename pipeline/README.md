@@ -263,8 +263,9 @@ The project configs keep `download_source: original`, so earlier results are unc
 
 1. **Detection follows the paper's description (§3), using the authors' components.** dolospy builds the index
    and does the matching (`matchExternal`/`matchTokens`, score = shared fingerprints / query fingerprints). The
-   top-scoring versions are kept, as in the notebooks. Only the code connecting these steps (about 60 lines in
-   `detect.py`) was unpublished and written here. The open points are the ones the paper leaves unspecified:
+   top-scoring versions are kept, as in the notebooks. The authors' drivers (`aletheia_speed_eval*.py`) are
+   published and were the scripts actually run, but the `identify.mjs` version they queried is not (CODE_MAP.md
+   item 1), so the code connecting these steps (about 60 lines in `detect.py`) was written here. The open points are the ones the paper leaves unspecified:
    see 3 and 5.
 2. **`webpack_version` is pinned to 5.99.5.** The original installs whatever webpack is newest, so the version
    depends on when it ran. The notebook timestamps show the lab evaluation ran on 2025-04-11..14, after the
