@@ -4,7 +4,7 @@ fileSelector() (a selection file from select_cdn.py / select_github.py / select_
 Only the file selection is replaced; everything else is the standard pipeline, unchanged:
   1. each version folder is hard-linked into <work>/tmp/staging/<pkg>@<version>/ (as npm_mirror.py lays it out)
   2. its selection is written to <work>/selection-override/<pkg>/<version>.json
-  3. the ORIGINAL preprocessor server runs with ALETHEIA_SELECTION_OVERRIDE set: pipeline/js/file-selector-capture.mjs
+  3. the ORIGINAL preprocessor server runs with ALETHEIA_SELECTION_OVERRIDE set: aletheia/pipeline/js/file-selector-capture.mjs
      returns the override's files instead of calling fileSelector(); the original readDir() wraps them,
      rewriteImports(), swc minify -> pseudo-bundle (saved to <work>/pseudobundles/)
   4. the ORIGINAL dolospy preindexer fingerprints them (k, w of config.yaml) -> <work>/index/<pkg>.index.json
@@ -26,7 +26,7 @@ from pathlib import Path
 
 PROJ = Path(__file__).resolve().parents[2]
 REPO = PROJ.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
+sys.path.insert(0, str(REPO / "aletheia/pipeline"))
 os.environ["PATH"] = str(REPO / ".deps/node/bin") + os.pathsep + os.environ.get("PATH", "")
 from aletheia_pipeline import steps  # noqa: E402
 from aletheia_pipeline.config import load_config  # noqa: E402

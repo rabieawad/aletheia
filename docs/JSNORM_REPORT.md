@@ -57,7 +57,7 @@ packages" setting), find its **version**.
   ε = 0.001 of the best package).
 
 **Scoring.** Every method is scored with Aletheia's **own** `real_version_detection()`, loaded unchanged from the
-authors' notebook (`pipeline/aletheia_pipeline/evaluate.py`):
+authors' notebook (`aletheia/tools/aletheia_tools/evaluate.py`):
 
 - **correct** means the true version is among the top-scoring (tied) versions, at major / minor / patch level;
 - **unique** means only the true version is returned;
@@ -75,7 +75,7 @@ Aletheia's code (`aletheia-code/`) is never modified. Everything below is an ext
 
 ### 3.1 Indexing (Aletheia, unchanged)
 
-`pipeline/run.py batch` runs Aletheia's original steps:
+`aletheia/pipeline/run.py batch` runs Aletheia's original steps:
 
 1. bundle (Aletheia's `generate_bundles.py` setting);
 2. deps (ground truth from the source map: `/.pnpm/<name>@<ver>/node_modules`);
@@ -85,7 +85,7 @@ Aletheia's code (`aletheia-code/`) is never modified. Everything below is an ext
 4. detect;
 5. evaluate.
 
-### 3.2 Package units (`pipeline/js/extract_units_aletheia.mjs`, `extract_units.mjs`)
+### 3.2 Package units (`dataset-constructor/units/extract_units_aletheia.mjs`, `extract_units.mjs`)
 
 While a version is downloaded for indexing, its files are also cut into **units**:
 
@@ -102,19 +102,19 @@ While a version is downloaded for indexing, its files are also cut into **units*
 - **Storage:** one record per distinct text per package, with the list of versions that contain it:
   `<pkg>.units.jsonl` holds `{id, kind, name, text, versions, where}`.
 
-### 3.3 Minification of the package side (`pipeline/js/minify_units.mjs`)
+### 3.3 Minification of the package side (`dataset-constructor/units/minify_units.mjs`)
 
 Package units are minified with **the same function and settings the Aletheia index uses** (`minify()` of
 `aletheia-preprocessor.mjs`: swc, `compress.unsafe`, names kept). Each unit is wrapped by its shape (expression,
 object member, class member, …) so swc keeps it. Output: `work/dataset/after-min/packages/<pkg>.units.jsonl`.
 
-### 3.4 Bundle units (`pipeline/js/extract_bundle_units.mjs`)
+### 3.4 Bundle units (`dataset-constructor/units/extract_bundle_units.mjs`)
 
 Every unit of each bundle is extracted in the same way, one record per occurrence, with no deduplication. Each
 unit carries its ground truth from the source map: package, version, file and line. **The ground truth is used only
 for scoring** and in compartments mode to select a package's units, as Aletheia does with its compartments.
 
-### 3.5 JSNorm normalisation (`embeddings/jsnorm.mjs`)
+### 3.5 JSNorm normalisation (`jsnorm/jsnorm.mjs`)
 
 The aim is to bring **both sides** to **one canonical shape**, so the same function gives the same text:
 
@@ -145,7 +145,7 @@ of 585 (the matcher later found 362 with similarity 1).
 - statement reordering;
 - ES5 transpilation.
 
-### 3.6 Text similarity and candidates (`embeddings/textcache.py`)
+### 3.6 Text similarity and candidates (`jsnorm/textcache.py`)
 
 1. **3-grams.** Each normalised text becomes the sorted set of 32-bit hashes of its token 3-grams. The unit kind is
    part of every hash, so units of different kinds never match.
@@ -161,7 +161,7 @@ of 585 (the matcher later found 362 with similarity 1).
    - `row[q]`: the package unit that gave it.
 5. **Work package by package** (`ProcessPoolExecutor`), so packages with millions of units fit in memory.
 
-### 3.7 Detection: intersection (`embeddings/simcache_grid.py: detect`, `eval_aletheia.py: embed_versions`)
+### 3.7 Detection: intersection (`evaluation/simcache_grid.py: detect`, `eval_aletheia.py: embed_versions`)
 
 1. **Select units:**
    - functions only;
@@ -186,7 +186,7 @@ similar (Dice of 3-grams) to some package function.
 - **Higher τ:** fewer, safer functions, more correct answers, more ties.
 - **Lower τ (0.6):** more functions, more unique answers, slightly fewer correct.
 
-### 3.8 Deduplicated JSNorm dataset (`embeddings/jsnorm_dedup.py`, `textcache.py --dedup`)
+### 3.8 Deduplicated JSNorm dataset (`dataset-constructor/jsnorm/jsnorm_dedup.py`, `textcache.py --dedup`)
 
 Many package functions differ only in what JSNorm normalises away. The deduplicated dataset keeps **one entry per
 distinct (kind, normalised text)** per package; its versions are the union of the merged functions' versions.
@@ -202,7 +202,7 @@ distinct (kind, normalised text)** per package; its versions are the union of th
 
 **Embeddings.** Every unit (package and bundle side) is embedded with the code model `jina-code-0.5b`, using the
 index `jina-code-0.5b_units-complete_6k`. Similarity is exact cosine between units of the same kind. The cache is the
-same `M`, `best`, `row` (`embeddings/simcache.py`).
+same `M`, `best`, `row` (`embed-detect/simcache.py`).
 
 **weight-spec** scores each version by summing over the selected bundle functions:
 
@@ -332,7 +332,7 @@ JSNorm's wrong answers are also closer to the truth: patch error is 3–5× lowe
 | Fallbacks | Only 3 instances had no selected unit, so all versions were returned. |
 | Same database | Matched database: both methods see exactly the same versions. |
 | Ground truth independent of both methods | It comes from the pnpm paths in the source map. |
-| Bundles without vectors (embeddings) | 3 bundles whose names contain `.bundle.` lost their vectors (fixed in `embeddings/match.py`, `rsplit`). |
+| Bundles without vectors (embeddings) | 3 bundles whose names contain `.bundle.` lost their vectors (fixed in `embed-detect/match.py`, `rsplit`). |
 
 ---
 
@@ -371,7 +371,7 @@ variants, 1.9–2.5 for the unminified ones.
 drops `uuid`, `pdfjs-dist` and 6 others, and includes 8 that webpack's map did not list.
 
 **Running per variant** (`run_aletheia.py`, `chain_seq.sh`, `jsnorm_variant.sh`):
-1. **Aletheia, original code:** `pipeline/run.py batch --steps bundle,deps,detect,evaluate` with
+1. **Aletheia, original code:** `aletheia/pipeline/run.py batch --steps bundle,deps,detect,evaluate` with
    `input_type: bundles`. It reuses the top-50 index read-only; nothing is downloaded or added.
 2. **JSNorm:** `textcache.py --new-bundles <variant's bundle units>`, the same package-side normalised database. It
    is scored with the same settings (functions ≥ 20 tokens, intersection, τ 0.8 / 0.6, matched database). For the new
@@ -575,15 +575,15 @@ bundles, 11 on webpack-hoist). Three causes:
 
 | What | Where |
 |---|---|
-| Normaliser | `embeddings/jsnorm.mjs` |
-| Text similarity cache, per package; `--dedup`, `--new-bundles` | `embeddings/textcache.py` |
-| Deduplicated dataset | `embeddings/jsnorm_dedup.py` |
-| Detection methods (intersection, weight) | `embeddings/simcache_grid.py` (`detect`) |
-| Evaluation with Aletheia's own scoring (matched database, weight-spec) | `embeddings/eval_aletheia.py` |
-| Embedding similarity cache | `embeddings/simcache.py` |
-| Unit extraction (packages / bundles) | `pipeline/js/extract_units_aletheia.mjs`, `extract_units.mjs`, `extract_bundle_units.mjs` |
-| Minification of package units (Aletheia's swc settings) | `pipeline/js/minify_units.mjs` |
-| Bundler variants | `projects/top-50-bundlers/tools/build.mjs`, `build_all.py`, `run_aletheia.py`, `chain_seq.sh`, `jsnorm_variant.sh` |
+| Normaliser | `jsnorm/jsnorm.mjs` |
+| Text similarity cache, per package; `--dedup`, `--new-bundles` | `jsnorm/textcache.py` |
+| Deduplicated dataset | `dataset-constructor/jsnorm/jsnorm_dedup.py` |
+| Detection methods (intersection, weight) | `evaluation/simcache_grid.py` (`detect`) |
+| Evaluation with Aletheia's own scoring (matched database, weight-spec) | `evaluation/eval_aletheia.py` |
+| Embedding similarity cache | `embed-detect/simcache.py` |
+| Unit extraction (packages / bundles) | `dataset-constructor/units/extract_units_aletheia.mjs`, `extract_units.mjs`, `extract_bundle_units.mjs` |
+| Minification of package units (Aletheia's swc settings) | `dataset-constructor/units/minify_units.mjs` |
+| Bundler variants | `dataset-constructor/bundler-variants/tools/build.mjs`, `build_all.py`, `run_aletheia.py`, `chain_seq.sh`, `jsnorm_variant.sh` |
 | JSNorm results, top-50 | `projects/top-50/jsnorm/match/eval-*`, `projects/top-50/jsnorm-dedup/match/eval-*` |
 | JSNorm results, DEBUN | `projects/debun/jsnorm/match/eval-*`, `projects/debun/jsnorm-dedup/match/eval-*` |
 | Deduplicated datasets | `projects/top-50/jsnorm-dataset-dedup/`, `projects/debun/jsnorm-dataset-dedup/` |
@@ -594,7 +594,7 @@ bundles, 11 on webpack-hoist). Three causes:
 
 ---
 
-## Appendix A: `embeddings/jsnorm.mjs` (complete)
+## Appendix A: `jsnorm/jsnorm.mjs` (complete)
 
 ```javascript
 // JSNorm: bring a JavaScript function to one canonical shape, so that the same function minified by different tools
@@ -610,7 +610,7 @@ bundles, 11 on webpack-hoist). Three causes:
 //   - tokens joined by single spaces (whitespace and semicolon placement no longer matter)
 //
 // stdin: JSON lines {"id", "text"}; stdout: JSON lines {"id", "norm", "ntok"}.
-// Usage: node embeddings/jsnorm.mjs < units.jsonl > norm.jsonl
+// Usage: node jsnorm/jsnorm.mjs < units.jsonl > norm.jsonl
 import { createRequire } from "node:module";
 import readline from "node:readline";
 
@@ -682,7 +682,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 }
 ```
 
-## Appendix B: text similarity (from `embeddings/textcache.py`)
+## Appendix B: text similarity (from `jsnorm/textcache.py`)
 
 ```python
 def grams(kind: int, norm: str) -> np.ndarray:
@@ -845,7 +845,7 @@ def package_job(name: str) -> str:
     return f"{name}: {len(rows)} units ({len(ent_rows)} entries), {len(pairs[name])} bundles, {time.time() - t0:.0f} s"
 ```
 
-## Appendix C: detection (`embeddings/simcache_grid.py: detect`)
+## Appendix C: detection (`evaluation/simcache_grid.py: detect`)
 
 ```python
 def detect(M: np.ndarray, best: np.ndarray, w: np.ndarray, method: str, cand: np.ndarray, eps: float,
@@ -888,7 +888,7 @@ def detect(M: np.ndarray, best: np.ndarray, w: np.ndarray, method: str, cand: np
     return cand[keep]
 ```
 
-## Appendix D: unit selection, weight-spec and specificity (`embeddings/eval_aletheia.py`)
+## Appendix D: unit selection, weight-spec and specificity (`evaluation/eval_aletheia.py`)
 
 ```python
 
@@ -962,7 +962,7 @@ def relax_copy(ns, result: dict, d: float) -> None:
                 sims[v] = dict(sims[top_v])
 ```
 
-## Appendix E: bundler variants (`projects/top-50-bundlers/tools/build.mjs`)
+## Appendix E: bundler variants (`dataset-constructor/bundler-variants/tools/build.mjs`)
 
 ```javascript
 // Build one package directory (index.js + node_modules from pnpm) with one bundler variant -> <out>/bundle.js(.map)

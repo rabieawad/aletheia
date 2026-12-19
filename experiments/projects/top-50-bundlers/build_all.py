@@ -7,7 +7,7 @@ For every bundle of projects/top-50/work-complete/bundles (one npm package@versi
   status.jsonl         one line per (id, variant): ok / error, bytes, seconds
 
 Resumable: a bundle that exists is not built again. Nothing outside projects/top-50-bundlers/ is written.
-  python projects/top-50-bundlers/build_all.py [--jobs 4] [--variants a,b] [--only id,id]
+  python dataset-constructor/bundler-variants/build_all.py [--jobs 4] [--variants a,b] [--only id,id]
 """
 import argparse
 import json

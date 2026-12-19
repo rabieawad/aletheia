@@ -1,0 +1,1 @@
+{"name":"bundler-tools","private":true,"dependencies":{"@rollup/plugin-commonjs":"^29.1.1","@rollup/plugin-json":"^6.2.0","@rollup/plugin-node-resolve":"^16.1.0","@rollup/plugin-terser":"^1.1.0","esbuild":"0.25","rollup":"4","webpack":"5.99.5","webpack-cli":"6.0.1"}}

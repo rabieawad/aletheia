@@ -1,0 +1,34 @@
+input_type: packages  # index step only (scripts/index_npm.py); site bundles stay in input/bundles
+input_path: ../../dataset/debun/input/npm-packages.txt  # 25 npm packages of the clean ground truth (dataset-constructor/debun/plan_downloads.py)
+work_dir: ../../results/debun/work
+units_path: ../../dataset/debun/units/work
+k: 27
+w: 15
+modes:
+- compartments
+- no-compartments
+workers: 0
+preprocessor_port: 55555
+preprocessor_load: 1.0
+npm_registry: https://registry.npmjs.com
+webpack_version: 5.99.5
+webpack_cli_version: 6.0.1
+deps_prefix: /media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/.deps
+define_wrapjson: true
+query_transpile: false
+max_versions_per_package: 0
+mirror_dir: ../../dataset/debun/dependency-downloads/npm/mirror  # versions downloaded by dataset-constructor/top-packages/download.py
+download_dir: ../../dataset/debun/dependency-downloads/npm
+redownload: none  # DEBUN's CDN files moved to debun-cdn-libs/ (2026-12-12); work/download/ is npm only
+download_workers: 8
+keep_downloads: true
+keep_mirror: false
+keep_compartments: false
+save_pseudobundles: true
+extract_units: true
+units_files: preprocessor  # units from exactly the files each pseudo-bundle was made of
+unit_kinds:
+- function  # functions only; each unique text once per package, every occurrence in `where`
+minify_units: true
+units_overwrite: false
+evaluate_every: 10

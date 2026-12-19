@@ -18,7 +18,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    sys.path.insert(0, str(REPO / "embeddings"))
+    sys.path.insert(0, str(REPO / "embed-detect"))
     from delta_units import pack
     pack(sorted((PROJ / "work-units-hand/dataset/after-min/packages").glob("*.units.jsonl")), "units", OUT, 500)
     for f in sorted((PROJ / "marvin-upload").glob("bundle-units-part*.tgz")):

@@ -1,0 +1,116 @@
+%!TEX root = ../main_seminar.tex
+\section*{This is the place you'll make notes of each paper you read:} 
+
+Search engines: \url{https://www.connectedpapers.com/};
+\url{https://www.semanticscholar.org/}; \url{https://scholar.google.com/}
+
+\textbf{Review steps:} The survey taxonomy covers the solutions to reduce the SDN overhead. 
+Take the article titles that make sense. Read the abstract. If it fits our goals, put it in a queue; if not, discard it. Next, scanning each paper, looking to answer questions like "What are the problems?", "What did they propose to handle it?" "what are the results?" "What they're lacking, or what are the limitations?". Fit them in a category. 
+
+\textbf{Keywords used for search:} Control Plane Overhead in SDN (OpenFlow), lightweight SDN protocols, Reducing Overhead in OpenFlow, etc...
+
+\textbf{Papers categories:}
+Divide the identified papers into categories.
+
+List of provided Papers: 
+\begin{itemize} %rettore2022towards
+    \item Towards Software-Defined Tactical Networks:
+    Experiments and Challenges for Control Overhead
+        \begin{itemize}
+        \item Papers category: reactive / polling
+        \item Approach: Adaptive Packet Reduction
+        \item Solution: reducing the frequency of control messages |
+        reduction/removal of non-required packet types |
+        optimizing the number of controllers required for a given topology
+        \end{itemize}
+
+    %zissner2023improving    
+    \item Improving Robustness and Reducing Control
+    Overhead via Dynamic Clustering in Tactical SDN
+        \begin{itemize}
+        \item Papers category:
+        \item Approach: multi-controller network
+        topology to reduce control overhead by distributing nodes
+        across different clusters
+        \item Solution: additional overhead reduction measures, such as modified SDN protocols or OpenFlow optimizations | 
+        improving controller selection in the balancing algorithm to detect failures faster and adapting the OpenFlow protocol to support network balancing requirements
+        \end{itemize}
+\end{itemize}
+
+List of researched Papers: 
+
+
+\begin{itemize}
+    \item search term: tactical sdn overhead
+%chen2018scheme
+    \item A Scheme for Improving the Communications
+    Efficiency Between the Control Plane
+    and Data Plane of the SDN-Enabled
+    Airborne Tactical Network
+        \begin{itemize} 
+            \item Papers category:
+            \item Approach: a scheme for improving
+            the communications capability between the control plane and
+            data plane of the SD-ATN, including a new transmission framework
+            and a communication protocol that is designed based
+            on the transmission framework.
+            \item Solution: 
+        \end{itemize}
+
+
+    \item search term: sdn overhead reduction
+    %pranata2019overhead
+    \item Overhead reduction scheme for SDN-based Data Center Networks
+        \begin{itemize}
+            \item Papers category: control message reduction
+            \item Approach: ensures only first flow packet encapsulated in the PACKET\_IN message to be sent to the
+            controller |
+            minimizing the frequency of rule installation             
+            \item Solution: 
+        \end{itemize}
+
+        %wang2018efficient
+    \item An Efficient Route Management Framework for
+    Load Balance and Overhead Reduction in
+    SDN-based Data Center Networks
+        \begin{itemize}
+            \item Papers category: control message reduction
+            \item Approach: adjust the time period
+            for the controller to query switches about their information.            
+            \item Solution: 
+        \end{itemize}
+
+        %nougnanke2020low
+    \item Low-Overhead Near-Real-Time Flow Statistics
+    Collection in SDN
+        \begin{itemize}
+            \item Papers category: control message reduction
+            \item Approach: push and prediction based adaptive collection to query switches about their information.
+            \item Solution: 
+        \end{itemize}
+
+        %obadia2015greedy
+    \item A Greedy Approach for Minimizing SDN
+        \begin{itemize}
+            \item Papers category: topology
+            \item Approach: controller placement and control plane topology adjustment to minimize overhead
+            \item Solution: 
+        \end{itemize}
+    \item search term: openflow overhead reduction
+    %lau2024optimizing
+    \item Optimizing the performance of OpenFlow Protocol over QUIC
+        \begin{itemize}
+            \item Papers category: transport protocol optimization
+            \item Approach: usage of QUIC and and a new scheduling algorithm
+            \item Solution: 
+        \end{itemize}
+        
+    \item search term: Software Defined Network lightweight
+    %ahmed2019lightweight
+    \item A Lightweight Software Defined Network for Resilient Real-time
+        \begin{itemize}
+            \item Papers category: 
+            \item Approach: 
+            \item Solution: 
+        \end{itemize}
+\end{itemize}

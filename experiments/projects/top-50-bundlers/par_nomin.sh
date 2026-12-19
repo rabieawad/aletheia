@@ -7,8 +7,8 @@ exec 9> out/webpack-nomin/.lock
 flock -n 9 || { echo "busy"; exit 1; }
 export PATH=$R/.deps/node/bin:$PATH
 echo "$(date +%T) aletheia webpack-nomin"
-(cd $R && .venv/bin/python pipeline/run.py batch --config projects/top-50-bundlers/out/webpack-nomin/config.yaml \
-   --steps bundle,deps,detect,evaluate >> projects/top-50-bundlers/out/webpack-nomin/aletheia.log 2>&1) || exit 1
+(cd $R && for t in dataset-constructor/top-packages/bundle.py aletheia/tools/detect.py "dataset-constructor/units/units.py bundles" aletheia/tools/evaluate.py; do
+   .venv/bin/python $t --config projects/top-50-bundlers/out/webpack-nomin/config.yaml >> projects/top-50-bundlers/out/webpack-nomin/aletheia.log 2>&1 || exit 1; done) || exit 1
 echo "$(date +%T) jsnorm webpack-nomin"
 ./jsnorm_variant.sh webpack-nomin && echo 0 > out/webpack-nomin/DONE
 echo "$(date +%T) par done"

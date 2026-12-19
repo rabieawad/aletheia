@@ -16,7 +16,7 @@ from pathlib import Path
 
 PROJ = Path(__file__).resolve().parents[2]
 REPO = PROJ.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
+sys.path.insert(0, str(REPO / "aletheia/pipeline"))
 from aletheia_pipeline.config import load_config  # noqa: E402
 from aletheia_pipeline.detect import best_versions  # noqa: E402
 from aletheia_pipeline.evaluate import evaluate, format_table  # noqa: E402

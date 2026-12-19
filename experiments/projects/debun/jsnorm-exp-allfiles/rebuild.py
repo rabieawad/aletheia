@@ -11,7 +11,8 @@ import json, os, subprocess, sys, time
 from pathlib import Path
 import numpy as np
 H = Path(__file__).resolve().parent; R = H.parents[2]
-sys.path.insert(0, str(R / "embeddings"))
+sys.path.insert(0, str(R / "embed-detect"))
+sys.path.insert(0, str(R / "jsnorm"))
 import textcache as T
 from match import KIND_ID
 BASE = H.parent / "jsnorm-exp"
@@ -38,7 +39,7 @@ for pkg in sorted(pairs, key=lambda p: -len(pairs[p])):
         print(f"{pkg}: skipped ({'not asked' if only is not None and pkg not in only else 'no units-min yet: keeps its current similarities'})", flush=True); continue
     if not nf.exists():
         with open(src, "rb") as fi, open(nf.with_suffix(".tmp"), "wb") as fo:
-            subprocess.run([str(T.NODE), str(R / "embeddings/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
+            subprocess.run([str(T.NODE), str(R / "jsnorm/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
         os.replace(nf.with_suffix(".tmp"), nf)
     norm = T.read_norm(nf); ent = {}
     for line in open(src, "rb"):

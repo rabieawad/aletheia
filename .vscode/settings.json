@@ -1,0 +1,32 @@
+{
+  "latex-workshop.latex.outDir": "%DIR%/build",
+
+  // big data folders: do not watch or search them (keeps VS Code quiet)
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true,
+    "**/.deps/**": true,
+    "**/dataset/**": true,
+    "**/results-old/**": true,
+    "**/work/**": true,
+    "**/hpc_results/**": true,
+    "**/detection-methods/*/indexes/**": true,
+    "**/detection-methods/*/runs/**": true,
+    "**/detection-methods/debun/upstream/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.venv": true,
+    "**/.deps": true,
+    "**/dataset": true,
+    "**/results-old": true,
+    "**/work": true,
+    "**/hpc_results": true,
+    "**/detection-methods/*/indexes": true,
+    "**/detection-methods/*/runs": true
+  },
+  "search.followSymlinks": false,
+  "git.autoRepositoryDetection": "openEditors",
+  "python.analysis.exclude": ["**/dataset", "**/results-old", "**/work", "**/hpc_results", "**/.deps", "**/detection-methods/*/indexes", "**/detection-methods/*/runs"]
+}

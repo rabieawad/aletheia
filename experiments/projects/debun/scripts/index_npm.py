@@ -17,12 +17,13 @@ import traceback
 from pathlib import Path
 
 PROJ = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(PROJ.parents[1] / "pipeline"))
+sys.path.insert(0, str(PROJ.parents[1] / "aletheia/tools"))
+sys.path.insert(0, str(PROJ.parents[1] / "dataset-constructor/units"))
 # the preprocessor and the unit extractor run node: use the repository's own copy
 os.environ["PATH"] = str(PROJ.parents[1] / ".deps/node/bin") + os.pathsep + os.environ.get("PATH", "")
-from aletheia_pipeline import steps  # noqa: E402
-from aletheia_pipeline.config import load_config  # noqa: E402
-from aletheia_pipeline.util import log, setup_logging  # noqa: E402
+from aletheia_tools import index as steps  # noqa: E402
+from aletheia_tools.config import load_config  # noqa: E402
+from aletheia_tools.util import log, setup_logging  # noqa: E402
 
 cfg = load_config(str(PROJ / "config.yaml"))
 cfg.ensure_dirs()

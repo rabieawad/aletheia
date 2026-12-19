@@ -1,0 +1,70 @@
+%!TEX root = ../main_thesis.tex
+\section{Introduction}
+\label{sec:introduction}
+% TODO: motivate the problem, its relevance, and give a one-paragraph
+% overview of how the report is structured (guideline section 5.1).
+
+The reuse of third-party libraries has become a cornerstone of modern software
+development. By relying on externally maintained, well-tested code instead of
+reimplementing common functionality, developers can reduce implementation
+effort, shorten time-to-market, and benefit from the accumulated expertise of
+large open-source communities. This is especially true for the JavaScript
+ecosystem, where the vast majority of web applications include at least one
+third-party library, and package registries such as npm host millions of
+reusable modules~\cite{swierzy2025insecure}. However, this convenience comes
+at a cost. Because libraries are shared across countless applications, a
+single vulnerability discovered in a popular library can simultaneously
+expose a large fraction of the web to exploitation. Prior measurements have
+repeatedly shown that a substantial share of production websites load at
+least one library version with a publicly known vulnerability, underlining
+that outdated or unmanaged dependencies constitute a persistent and
+wide-reaching security risk~\cite{swierzy2025insecure}.
+
+In order to assess this risk at scale, it is first necessary to reliably
+determine which libraries and which versions a given website actually loads.
+For a long time, this task was considered relatively tractable. Libraries
+were typically included as standalone files, either referenced directly from
+a content delivery network (CDN) or hosted locally, and could be identified
+through static file names, hashes, or by inspecting properties that the
+library registers on the global \texttt{window} object. In recent years,
+however, the way JavaScript code is delivered on the web has changed
+considerably. Driven by the goal of minimizing the number of HTTP requests
+and reducing the overall payload size, developers increasingly rely on
+module bundlers such as Webpack, Rollup, esbuild, and Parcel to merge an
+application's first-party code together with all of its third-party
+dependencies into one or a few self-contained bundles. These bundlers apply
+transformations such as minification, dead-code elimination (tree shaking),
+and code splitting, which reorganize the original file structure, mangle
+identifiers, and often confine libraries to a local scope rather than
+exposing them globally. As a consequence, bundling breaks the assumptions
+underlying traditional detection techniques and makes it substantially
+harder to determine which libraries, and which versions thereof, are present
+in a deployed web application.
+
+This challenge has motivated several recent approaches that attempt to
+recover library and version information directly from bundled JavaScript
+code. \textsc{PTDetector}~\cite{liu2023ptdetector} follows a dynamic
+detection strategy. It automatically builds a property tree (pTree) that
+captures the properties a library registers at runtime and matches this tree
+against the runtime state of a target page, allowing it to detect libraries
+even when they are wrapped by a bundler, as long as they remain reachable
+from the global object. \textsc{Aletheia}~\cite{swierzy2025insecure} instead
+targets fine-grained version detection inside bundles by adapting
+plagiarism-detection algorithms to compare the structure of a bundle's code
+against a precomputed index of npm package releases, enabling a large-scale
+longitudinal study of how quickly production websites update their
+dependencies. Finally, \textsc{Debun}~\cite{kim2025debun} addresses the
+limitations of purely property-based approaches by introducing the
+property-order graph (POG), a function-level fingerprint that encodes the
+order in which property operations occur within a function body, allowing it
+to detect libraries that are not exposed globally at all and to achieve more
+precise version identification than prior tools.
+
+\subsection{Problem Statement}
+\mbox{} % empty placeholder, replace with your text
+
+\subsection{Contributions}
+\mbox{} % empty placeholder, replace with your text
+
+\subsection{Structure of the Thesis}
+\mbox{} % empty placeholder, replace with your text

@@ -4,7 +4,7 @@ a NEW, standalone embedding root (its own folder on Marvin; nothing of the earli
   1. site bundles   work-detect/sites/<bid>/bundle.js (hard link to the crawled file, as is) + meta.json
                     {"groundTruth": [pkg@version]}; <bid> = the bundle id of scripts/detect_sites.py, so the embedding
                     results line up with Aletheia's (work-detect/complete/bundles/<bid>/result.no-compartments.json)
-  2. bundle units   pipeline/js/extract_bundle_units.mjs --kinds function -> work-detect/site-units/
+  2. bundle units   dataset-constructor/units/extract_bundle_units.mjs --kinds function -> work-detect/site-units/
                     (every function occurrence of each crawled file, NOT minified: the real-world code as shipped)
   3. archives       units-partNNN.tgz         package units, unified across npm/cdnjs/GitHub/repairs, minified copy
                                               (work-units/dataset/after-min/packages), functions only
@@ -56,7 +56,7 @@ def main():
     UNITS.mkdir(parents=True)
     env = dict(os.environ, PATH=str(REPO / ".deps/node/bin") + os.pathsep + os.environ["PATH"])
     r = subprocess.run(["node", "--max-old-space-size=8192", "--stack-size=20000",
-                        str(REPO / "pipeline/js/extract_bundle_units.mjs"), "--bundles", str(SITES), "--out", str(UNITS), "--kinds", "function"],
+                        str(REPO / "dataset-constructor/units/extract_bundle_units.mjs"), "--bundles", str(SITES), "--out", str(UNITS), "--kinds", "function"],
                        env=env, capture_output=True, text=True)
     (PROJ / "work-detect/site-units.log").write_text(r.stdout + r.stderr)
     print(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-2000:])
@@ -66,7 +66,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
-    sys.path.insert(0, str(REPO / "embeddings"))
+    sys.path.insert(0, str(REPO / "embed-detect"))
     from delta_units import pack
     pack(sorted((PROJ / "work-units/dataset/after-min/packages").glob("*.units.jsonl")), "units", OUT, 500)
     pack(sorted(UNITS.glob("*.bundle.jsonl")), "bundle-units", OUT, 500)

@@ -4,7 +4,7 @@
 node_modules/
 /package.json
 /package-lock.json
-pipeline/config.yaml
+detection-methods/aletheia/tools/config.yaml
 /work/
 /projects/
 
@@ -16,7 +16,7 @@ __pycache__/
 *.tar.gz
 *.zip
 
-# partial downloads / temp files written by the pipeline tools
+# partial downloads / temp files written by the tools
 *.part
 *.pyc
 
@@ -49,7 +49,7 @@ id_dsa*
 known_hosts
 authorized_keys
 
-# embedding input archives (large, rebuilt with embeddings/pack_units.py)
+# embedding input archives (large, rebuilt with detection-methods/embed-detect/pack_units.py)
 embed_input/
 embed_input_*/
 
@@ -59,3 +59,21 @@ embed_input_*/
 # papers by other authors (not ours to redistribute) and local app settings
 papers/
 .claude/
+
+# DEBUN authors' repositories (have their own .git; kept locally, as before under /projects/)
+/detection-methods/debun/upstream/
+
+# datasets (data, not code; the code that builds them is dataset-constructor/)
+/dataset/*
+!/dataset/README.md
+
+# each method's indexes (data; built by the method's own code)
+/detection-methods/*/indexes/*
+!/detection-methods/*/indexes/README.md
+
+# run outputs (results of every method; only the README and the 13 December snapshot are in git)
+/results-old/*
+/results/
+/detection-methods/*/runs/
+!/results-old/README.md
+!/results-old/snapshot-2026-12-13/

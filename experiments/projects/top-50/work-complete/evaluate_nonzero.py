@@ -4,7 +4,7 @@ Aletheia's original real_version_detection() counts an instance as correct when 
 top-scoring versions. If every version scores 0 (no fingerprint of the package matched, e.g. the versions have no
 fingerprints at all), every version is "top", so the instance counts as correct although nothing was detected.
 
-Here the ORIGINAL function is run again (same code as pipeline/aletheia_pipeline/evaluate.py) on the same results,
+Here the ORIGINAL function is run again (same code as aletheia/pipeline/aletheia_pipeline/evaluate.py) on the same results,
 after removing the similarities of every package whose top score is 0 in that bundle. The original function then
 skips those instances as "not indexed" (its own rule), so nothing else changes.
 

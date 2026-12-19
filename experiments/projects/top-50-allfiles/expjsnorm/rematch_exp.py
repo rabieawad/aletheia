@@ -6,7 +6,9 @@ import json, sys, subprocess, collections
 from pathlib import Path
 import numpy as np
 R = Path(__file__).resolve().parents[3]; H = Path(__file__).resolve().parents[1]; X = H/"expjsnorm"
-sys.path.insert(0, str(R / "embeddings"))
+sys.path.insert(0, str(R / "embed-detect"))
+sys.path.insert(0, str(R / "evaluation"))
+sys.path.insert(0, str(R / "jsnorm"))
 import eval_aletheia as E, simcache, textcache as T
 from match import KIND_ID
 SET = {"original": (R/"projects/top-50/jsnorm", R/"projects/top-50/work-complete/bundles"),
@@ -19,7 +21,7 @@ def bnorm(sname, bid):
     dst = X/f"norm-bundles-{sname}"/f"{bid}.norm.jsonl"; dst.parent.mkdir(exist_ok=True)
     if not dst.exists():
         with open(X/f"bundles-{sname}"/f"{bid}.bundle.jsonl", "rb") as fi, open(dst.with_suffix(".tmp"), "wb") as fo:
-            subprocess.run([str(T.NODE), str(R/"embeddings/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
+            subprocess.run([str(T.NODE), str(R/"jsnorm/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
         dst.with_suffix(".tmp").rename(dst)
     return T.read_norm(dst)
 
@@ -27,7 +29,7 @@ def entries(pkg):   # one entry per distinct (kind, normalised text), versions m
     stem = pkg.replace("/", "+"); src = X/"units-min"/f"{stem}.units.jsonl"; dst = X/"norm"/f"{stem}.norm.jsonl"
     if not dst.exists():
         with open(src, "rb") as fi, open(dst.with_suffix(".tmp"), "wb") as fo:
-            subprocess.run([str(T.NODE), str(R/"embeddings/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
+            subprocess.run([str(T.NODE), str(R/"jsnorm/jsnorm.mjs")], stdin=fi, stdout=fo, check=True)
         dst.with_suffix(".tmp").rename(dst)
     norm = T.read_norm(dst); ent = {}
     for line in open(src, "rb"):

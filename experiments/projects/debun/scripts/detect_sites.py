@@ -2,7 +2,7 @@
 
 What is matched (as is: no transpilation, query_transpile false): for every row of ground-truth/ground-truth-clean.csv
 the crawled file it names (input/bundles/<site>/<file>). One "bundle" = one (site, file); its ground truth = the
-clean rows of that file. Matching is Aletheia's no-compartment mode (pipeline/aletheia_pipeline/detect.py): the file
+clean rows of that file. Matching is Aletheia's no-compartment mode (aletheia/tools/aletheia_tools/detect.py): the file
 is tokenized once by dolospy and matched (matchTokens) against the index of every ground-truth library of that file;
 score = covered / leftTotal (shared fingerprints / fingerprints of the file); ties are kept.
 (Compartment mode needs module -> package names from a source map; the crawled files have none.)
@@ -11,7 +11,7 @@ Databases (indexes merged per package with reindex.merge_index; nothing in the s
   complete  work/ (npm) + work-cdn/ + work-github/ + work-repair/  -> work-detect/index-complete/
   npm       work/ only                                              -> work/index/ as is
 
-Scoring: real_version_detection() of the original real-aletheia.ipynb via pipeline/aletheia_pipeline/evaluate.py
+Scoring: real_version_detection() of the original real-aletheia.ipynb via aletheia/tools/aletheia_tools/evaluate.py
 (major / minor / patch correct %, ties count as correct, instances whose true version is not indexed are skipped).
 -> work-detect/<db>/bundles/<id>/result.no-compartments.json, work-detect/<db>/results/{metrics.json, detections.csv}
    work-detect/rows.csv (one row per ground-truth row, both databases)
@@ -26,12 +26,13 @@ from pathlib import Path
 
 PROJ = Path(__file__).resolve().parents[1]
 REPO = PROJ.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
-from aletheia_pipeline.config import load_config  # noqa: E402
-from aletheia_pipeline.detect import best_versions  # noqa: E402
-from aletheia_pipeline.evaluate import evaluate  # noqa: E402
-from aletheia_pipeline.reindex import merge_index  # noqa: E402
-from aletheia_pipeline.util import fs_name, load_dolospy, write_json  # noqa: E402
+sys.path.insert(0, str(REPO / "aletheia/tools"))
+sys.path.insert(0, str(REPO / "dataset-constructor/units"))
+from aletheia_tools.config import load_config  # noqa: E402
+from aletheia_tools.detect import best_versions  # noqa: E402
+from aletheia_tools.evaluate import evaluate  # noqa: E402
+from aletheia_tools.reindex import merge_index  # noqa: E402
+from aletheia_tools.util import fs_name, load_dolospy, write_json  # noqa: E402
 
 OUT = PROJ / "work-detect"
 SOURCES = ["work", "work-cdn", "work-github", "work-repair"]

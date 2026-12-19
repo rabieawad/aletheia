@@ -1,5 +1,5 @@
 """The "max" file selector, run on every npm version of the standard run (work/): for each version, every plausible
-entry point is built into a pseudo-bundle (pipeline/js/select_max_candidates.mjs: the original wrapper,
+entry point is built into a pseudo-bundle (aletheia/pipeline/js/select_max_candidates.mjs: the original wrapper,
 rewriteImports() and swc minify) and its fingerprints are counted with dolospy (k, w of config.yaml). The selection is
 then made per version: the candidate with the MOST fingerprints wins (ties: the original's files are kept).
 Candidates with Node-only code (fs, child_process, vm, ...) are used only when nothing else exists. Excluded folders
@@ -28,7 +28,7 @@ from pathlib import Path
 
 PROJ = Path(__file__).resolve().parents[2]
 REPO = PROJ.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
+sys.path.insert(0, str(REPO / "aletheia/pipeline"))
 from aletheia_pipeline.config import load_config  # noqa: E402
 from aletheia_pipeline.util import fs_name, load_dolospy  # noqa: E402
 
@@ -56,14 +56,14 @@ def jobs():
 def run_candidates(js, n):
     CAND.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PATH=str(REPO / ".deps/node/bin") + os.pathsep + os.environ["PATH"],
-               NODE_OPTIONS=f"--import {REPO / 'pipeline/js/alias-hook.mjs'}")
+               NODE_OPTIONS=f"--import {REPO / 'aletheia/pipeline/js/alias-hook.mjs'}")
     procs = []
     for i in range(n):
         part = OUT / f"jobs-{i}.json"
         part.write_text(json.dumps(js[i::n]))
         log = open(OUT / f"candidates-{i}.log", "w")
         procs.append(subprocess.Popen(["node", "--max-old-space-size=4000", "--stack-size=20000",
-                                       str(REPO / "pipeline/js/select_max_candidates.mjs"), str(part), str(CAND)],
+                                       str(REPO / "aletheia/pipeline/js/select_max_candidates.mjs"), str(part), str(CAND)],
                                       env=env, stdout=log, stderr=subprocess.STDOUT))
     bad = [i for i, p in enumerate(procs) if p.wait() != 0]
     if bad:

@@ -1,0 +1,383 @@
+% Roadmap to finalise the project: review, re-run and collect each detection method, one after the other.
+% Compile with: latexmk -pdf final-roadmap.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,linkcolor=NavyBlue,urlcolor=NavyBlue]{hyperref}
+
+\titleformat{\section}{\Large\bfseries\sffamily\color{NavyBlue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{NavyBlue!80!black}}{\thesubsection}{0.6em}{}
+
+\newcommand{\f}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\todo}{$\square$\ }
+\newlist{checks}{itemize}{1}
+\setlist[checks]{label=$\square$, leftmargin=1.6em, itemsep=1pt}
+
+% a shell command, copy-paste ready (run from the repository root)
+\tcbuselibrary{listings}
+\newtcblisting{cmd}{listing only, colback=gray!8, colframe=gray!45, boxrule=0.4pt, arc=2pt, left=4pt, right=4pt,
+  top=2pt, bottom=2pt, listing options={basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible,
+  keepspaces=true, postbreak=\mbox{\textcolor{gray}{$\hookrightarrow$}\space}}}
+% where the results end up
+\newtcolorbox{out}{colback=ForestGreen!6, colframe=ForestGreen!60, boxrule=0.4pt, arc=2pt,
+  left=4pt, right=4pt, top=2pt, bottom=2pt, fontupper=\small}
+\newtcolorbox{warn}{colback=BrickRed!5, colframe=BrickRed!60, boxrule=0.4pt, arc=2pt,
+  left=4pt, right=4pt, top=2pt, bottom=2pt, fontupper=\small}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\sffamily Roadmap: finalising the evaluation}\\[4pt]
+{\large Review, re-run and collect every detection method, one after the other}\\[2pt]
+\small Rabie Alawad --- Master thesis, University of Bonn --- \today
+\end{center}
+
+\tableofcontents
+
+% =====================================================================
+\section{The plan at a glance}
+
+Each method goes through the same four stages before moving on to the next one:
+
+\begin{center}
+\begin{tikzpicture}[node distance=6mm, every node/.style={font=\sffamily\small},
+  st/.style={draw, rounded corners=3pt, fill=NavyBlue!10, minimum width=24mm, minimum height=9mm, align=center},
+  ar/.style={-{Stealth[length=2.5mm]}, thick}]
+\node[st] (r) {1. Review\\\scriptsize read the code};
+\node[st, right=of r] (x) {2. Re-run\\\scriptsize from its folder};
+\node[st, right=of x] (c) {3. Check\\\scriptsize vs.\ \f{results-old}};
+\node[st, right=of c] (k) {4. Collect\\\scriptsize final numbers};
+\draw[ar] (r) -- (x); \draw[ar] (x) -- (c); \draw[ar] (c) -- (k);
+\end{tikzpicture}
+\end{center}
+
+The methods are done in the order in which they depend on each other: Aletheia first (every other method is
+compared with it and uses its results for the matched database), then JSNorm (its caches define the instances the
+graphs are scored on), then the embeddings, then the DEBUN graphs, and the side study last.
+
+\begin{center}
+\begin{tikzpicture}[node distance=5mm and 7mm, every node/.style={font=\sffamily\small},
+  m/.style={draw, rounded corners=3pt, minimum width=25mm, minimum height=9mm, align=center},
+  ar/.style={-{Stealth[length=2.5mm]}, thick}]
+\node[m, fill=gray!15]          (p) {Step 0\\Preparation};
+\node[m, fill=ForestGreen!15, right=of p] (a) {Step 1\\Aletheia};
+\node[m, fill=Orange!15, right=of a]      (j) {Step 2\\JSNorm};
+\node[m, fill=Purple!15, right=of j]      (e) {Step 3\\Embeddings};
+\node[m, fill=NavyBlue!15, below=of e]    (g) {Step 4\\DEBUN graphs};
+\node[m, fill=gray!15, left=of g]         (s) {Step 5\\pkg-detect};
+\node[m, fill=BrickRed!15, left=of s]     (f) {Step 6\\Final evaluation};
+\node[m, fill=BrickRed!8, left=of f]      (t) {Step 7\\Thesis};
+\draw[ar] (p) -- (a); \draw[ar] (a) -- (j); \draw[ar] (j) -- (e); \draw[ar] (e) -- (g);
+\draw[ar] (g) -- (s); \draw[ar] (s) -- (f); \draw[ar] (f) -- (t);
+\end{tikzpicture}
+\end{center}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+\textbf{Step} & \textbf{Method folder} & \textbf{Datasets} \\
+\midrule
+1 & \f{detection-methods/aletheia/} & top-50, 7 bundler variants, DEBUN \\
+2 & \f{detection-methods/jsnorm/} & top-50, 7 bundler variants, DEBUN \\
+3 & \f{detection-methods/embed-detect/} & top-50, bundler variants, DEBUN \\
+4 & \f{detection-methods/debun/} & top-50, bundler variants, DEBUN \\
+5 & \f{detection-methods/jsnorm/pkg-detect/} & top-50, DEBUN \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Rules for every step.}
+\begin{itemize}[itemsep=1pt]
+  \item Run everything from the repository root, with \f{.venv/bin/python} and \f{export PATH=$PWD/.deps/node/bin:$PATH}.
+  \item New results go into \f{detection-methods/<method>/runs/<run>/}; \f{results-old/} is the archive of
+        the numbers reported so far and is only read for the comparison.
+  \item Report only on the matched database, with Aletheia's metric (major / minor / patch).
+  \item Never modify \f{detection-methods/aletheia/aletheia-code/} (the authors' code).
+\end{itemize}
+
+% =====================================================================
+\section{Step 0: Preparation}
+
+\begin{checks}
+  \item Check that the authors' code is unchanged and the tools are installed:
+\end{checks}
+\begin{cmd}
+.venv/bin/python detection-methods/aletheia/tools/verify.py --config configs/top-50/aletheia.yaml
+\end{cmd}
+\begin{checks}
+  \item Check that every method's shared code and copied data are identical:
+\end{checks}
+\begin{cmd}
+.venv/bin/python detection-methods/sync_shared.py --check
+\end{cmd}
+\begin{checks}
+  \item Run the test suites (Aletheia tools, unit extraction):
+\end{checks}
+\begin{cmd}
+(cd detection-methods/aletheia/tools && ../../../.venv/bin/python -m unittest discover -s tests)
+node --test dataset-constructor/units/test/*.test.mjs
+\end{cmd}
+\begin{checks}
+  \item Read \f{detection-methods/README.md} (layout of every method) and \f{dataset/README.md} (the data).
+  \item Decide the final settings once, for all methods: token threshold (functions $\ge 20$ tokens),
+        unit kinds, $\tau$ per method. Write them down in Section~\ref{sec:settings}.
+\end{checks}
+
+% =====================================================================
+\section{Step 1: Aletheia}
+
+\subsection{Review}
+Read in the order the data flows (details: \f{docs/roadmap/roadmap.tex}).
+\begin{checks}
+  \item Index: \f{aletheia-code/scripts/npm_mirror.py}, \f{file-selector.mjs},
+        \f{identification/aletheia-preprocessor.mjs}, \f{aletheia-serializer.mjs}, \f{dolospy/}.
+  \item Detection: \f{identification/identify_bundler.mjs}, \f{identify_compartments.mjs}, \f{identify.mjs}.
+  \item Scoring: \f{aletheia-code/evaluation/lab-aletheia.ipynb}, \f{real-aletheia.ipynb}, \f{common.py}.
+  \item Our runner: \f{tools/index.py}, \f{tools/detect.py}, \f{tools/evaluate.py}, \f{tools/aletheia_tools/}.
+  \item Settings: \f{configs/top-50/aletheia.yaml} ($k=27$, $w=15$, both modes).
+\end{checks}
+
+\subsection{Re-run}
+\begin{checks}
+  \item One bundle first, then all bundles (top-50):
+\end{checks}
+\begin{cmd}
+.venv/bin/python detection-methods/aletheia/tools/detect.py --config configs/top-50/aletheia.yaml --bundles ace-builds@1.45.2
+.venv/bin/python detection-methods/aletheia/tools/detect.py --config configs/top-50/aletheia.yaml
+.venv/bin/python detection-methods/aletheia/tools/evaluate.py --config configs/top-50/aletheia.yaml
+\end{cmd}
+\begin{checks}
+  \item The 7 bundler variants (\f{esbuild-min}, \f{esbuild-nomin}, \f{rollup-min}, \f{rollup-nomin},
+        \f{webpack-hoist}, \f{webpack-nomin}, \f{webpack-orig}):
+\end{checks}
+\begin{cmd}
+for v in esbuild-min esbuild-nomin rollup-min rollup-nomin webpack-hoist webpack-nomin webpack-orig; do
+  .venv/bin/python detection-methods/aletheia/tools/detect.py   --config configs/top-50/aletheia-$v.yaml
+  .venv/bin/python detection-methods/aletheia/tools/evaluate.py --config configs/top-50/aletheia-$v.yaml
+done
+\end{cmd}
+\begin{warn}
+DEBUN: \f{configs/debun/aletheia.yaml} still writes into \f{results/}. Point it to
+\f{detection-methods/aletheia/runs/debun/} before re-running Aletheia on DEBUN.
+\end{warn}
+
+\subsection{Check}
+\begin{checks}
+  \item \f{runs/top-50/results/metrics.json} = \f{results-old/top-50/aletheia/results/metrics.json}.
+  \item \f{runs/top-50-<v>/results/metrics.json} = \f{results-old/top-50-bundlers/out/<v>/work/results/metrics.json}.
+\end{checks}
+
+\subsection{Collect}
+\begin{out}
+\f{detection-methods/aletheia/runs/<run>/results/metrics.json} (major / minor / patch per mode).
+Then copy Aletheia's results to the other methods (needed for the matched database):
+\f{.venv/bin/python detection-methods/sync_shared.py}
+\end{out}
+
+% =====================================================================
+\section{Step 2: JSNorm}
+
+\subsection{Review}
+\begin{checks}
+  \item \f{jsnorm/jsnorm.mjs}: the normalisation of a function (what is kept, what is replaced).
+  \item \f{jsnorm/textcache.py}: 3-gram Dice similarity, the similarity cache, the lineages.
+  \item \f{jsnorm/shared/eval_aletheia.py}, \f{simcache_grid.py}, \f{aletheia_score.py}: the version decision
+        and Aletheia's scoring (verbatim copy).
+  \item The run folders: \f{jsnorm/runs/top-50/}, \f{top-50-<v>/}, \f{debun-exp/}.
+\end{checks}
+
+\subsection{Re-run}
+\begin{checks}
+  \item Evaluation on top-50, every variant, DEBUN (from the saved similarity caches):
+\end{checks}
+\begin{cmd}
+J=detection-methods/jsnorm; E="--matched --sweep-tokens 20 --sweep-births off --tau 0.8"
+.venv/bin/python $J/shared/eval_aletheia.py --root $J/runs/top-50 --aletheia $J/indexes/top-50/aletheia-detections/original $E
+.venv/bin/python $J/shared/eval_aletheia.py --root $J/runs/top-50-esbuild-min \
+    --aletheia $J/indexes/top-50/aletheia-detections/esbuild-min $E   \# and the other 6 variants
+.venv/bin/python $J/shared/eval_aletheia.py --root $J/runs/debun-exp --pkg-prefix units \
+    --aletheia $J/indexes/debun/aletheia-detections/original $E
+\end{cmd}
+\begin{checks}
+  \item Optional, full re-run (rebuilds normalised texts and similarity caches; hours):
+        \f{jsnorm/textcache.py} (usage in its docstring).
+\end{checks}
+
+\subsection{Check}
+\begin{checks}
+  \item \f{runs/top-50/match/eval-*/summary.json} = \f{results-old/top-50/jsnorm/match/eval-*/summary.json}.
+  \item The same for the variants (\f{results-old/top-50-bundlers/jsnorm/<v>/}) and DEBUN (\f{results-old/debun/jsnorm-exp/}).
+\end{checks}
+
+\subsection{Collect}
+\begin{out}
+\f{detection-methods/jsnorm/runs/<run>/match/eval-*/summary.json} and \f{report.md}.
+Then copy JSNorm's caches to the graphs (they define the instances): \f{.venv/bin/python detection-methods/sync_shared.py}
+\end{out}
+
+% =====================================================================
+\section{Step 3: Code embeddings}
+
+\subsection{Review}
+\begin{checks}
+  \item \f{embed-detect/embed.py}: how units are embedded (jina-code-0.5b).
+  \item \f{embed-detect/contrastive/}: the contrastive fine-tuning; training data from
+        \f{dataset-constructor/contrastive/build_dataset.py}.
+  \item \f{embed-detect/shared/simcache.py}: from embeddings to the similarity cache.
+  \item \f{embed-detect/shared/eval_aletheia.py}: the same scoring as JSNorm.
+\end{checks}
+
+\subsection{Re-run}
+\begin{warn}
+The embeddings were computed on Marvin (GPU). Locally only the evaluation can be re-run, from the saved
+similarity caches. A full re-run (embedding, fine-tuning) has to be done on Marvin.
+\end{warn}
+\begin{cmd}
+M=detection-methods/embed-detect
+.venv/bin/python $M/shared/eval_aletheia.py --root $M/runs/debun --pkg-prefix units \
+    --aletheia $M/indexes/debun/aletheia-detections/original --matched --sweep-tokens 20 --sweep-births off --tau 0.99
+\# and runs/top-50, runs/top-50-eval-<v>
+\end{cmd}
+
+\subsection{Check}
+\begin{checks}
+  \item \f{runs/debun/match/eval-*/summary.json} = \f{results-old/embeddings/debun/match/eval-*/summary.json}.
+  \item The same for top-50 and the variants (\f{results-old/embeddings/top50/}).
+\end{checks}
+
+\subsection{Collect}
+\begin{out}
+\f{detection-methods/embed-detect/runs/<run>/match/eval-*/summary.json}; base model vs.\ fine-tuned model.
+\end{out}
+
+% =====================================================================
+\section{Step 4: DEBUN graphs}
+
+\subsection{Review}
+\begin{checks}
+  \item \f{debun/upstream/}: the authors' tool (property-order graphs), read only.
+  \item \f{debun/version-detection/pogcache.py}: exact graphs; \f{graphcache.py}: Weisfeiler--Lehman similarity.
+  \item \f{debun/version-detection/eval_debun.py}: DEBUN's own three rules.
+  \item \f{debun/version-detection/pog_eval.py}, \f{pog_lib.py}: scoring on the same instances as JSNorm.
+\end{checks}
+
+\subsection{Re-run}
+\begin{cmd}
+G=detection-methods/debun
+.venv/bin/python $G/version-detection/pog_eval.py --root $G/runs/debun-exp \
+    --aletheia $G/indexes/debun/aletheia-detections/original
+.venv/bin/python $G/version-detection/pog_eval.py --root $G/runs/debun-wl --detectors intersection \
+    --aletheia $G/indexes/debun/aletheia-detections/original --tau 0.9 --out-suffix=-tau0.9
+.venv/bin/python $G/version-detection/eval_debun.py debun
+\# and top-50 (runs/top50-exp, top50-wl), variants (runs/bundlers-[wl-]<v>)
+\end{cmd}
+\begin{checks}
+  \item Optional, full re-run (rebuilds the graphs): \f{pogcache.py} / \f{graphcache.py} (usage in their docstrings).
+\end{checks}
+
+\subsection{Check}
+\begin{checks}
+  \item \f{runs/<run>/match/eval*/summary.json} = \f{results-old/debun-graph/<run>/match/eval*/summary.json}.
+\end{checks}
+
+\subsection{Collect}
+\begin{out}
+\f{detection-methods/debun/runs/<run>/match/eval*/summary.json}; exact graphs, WL, DEBUN's own rules.
+\end{out}
+
+% =====================================================================
+\section{Step 5: pkg-detect (side study)}
+
+\subsection{Review}
+\begin{checks}
+  \item \f{jsnorm/pkg-detect/pkgdetect.py} (DEBUN) and \f{pkgdetect_lab.py} (top-50): which packages are in a
+        bundle at all, from JSNorm's units.
+\end{checks}
+
+\subsection{Re-run and check}
+\begin{cmd}
+.venv/bin/python detection-methods/jsnorm/pkg-detect/pkgdetect.py
+.venv/bin/python detection-methods/jsnorm/pkg-detect/pkgdetect_lab.py
+\end{cmd}
+\begin{checks}
+  \item \f{jsnorm/runs/pkg-detect-debun/} = \f{results-old/pkg-detect/out/};
+        \f{jsnorm/runs/pkg-detect-top-50/} = \f{results-old/pkg-detect/out-lab/}.
+\end{checks}
+
+\subsection{Collect}
+\begin{out}
+\f{results.json}, \f{report.md}: package-level precision and recall (not part of the version comparison).
+\end{out}
+
+% =====================================================================
+\section{Step 6: Final evaluation}
+
+\begin{checks}
+  \item Write one collection script (e.g.\ \f{docs/final/collect.py}) that reads every
+        \f{detection-methods/*/runs/*/.../summary.json} and \f{metrics.json} and writes one table: method $\times$
+        dataset $\times$ major / minor / patch, matched database only. (The old \f{results-old/debun-graph/make_report.py}
+        did this for the old paths; it can serve as a template.)
+  \item Generate the tables as LaTeX (\f{.tex}) so the thesis includes them with \f{\input}: numbers never typed by hand.
+  \item Compare with \f{results-old/debun-graph/ALL_METHODS.md}: every number should be the same.
+  \item Plots: bundler robustness (per variant), token threshold and unit kinds, runtime and storage.
+\end{checks}
+
+\subsection{Final settings}\label{sec:settings}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+\toprule
+\textbf{Method} & \textbf{Units / kinds} & \textbf{Threshold} & \textbf{Decision} \\
+\midrule
+Aletheia     & pseudo-bundles & $k=27$, $w=15$ & compartments / no-compartments \\
+JSNorm       & functions, $\ge 20$ tokens & $\tau = 0.8$ & \\
+Embeddings   & functions, $\ge 20$ tokens & $\tau = 0.99$ & \\
+DEBUN graphs & functions & exact / WL $\tau = 0.9$ & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+% =====================================================================
+\section{Step 7: Thesis}
+
+\begin{checks}
+  \item Chapter 4 (Datasets): counts from \f{dataset/README.md} and the dataset READMEs.
+  \item Chapter 5 (Methodology): one section per method, in the order of this roadmap.
+  \item Chapter 6 (Evaluation): the generated tables and plots from Step 6.
+  \item Chapter 7 (Discussion): compare the methods; limitations.
+  \item Commit the code, the final results summary and the thesis.
+\end{checks}
+
+% =====================================================================
+\section*{Progress}
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Method} & \textbf{Review} & \textbf{Re-run} & \textbf{Check} & \textbf{Collect} \\
+\midrule
+Aletheia     & $\square$ & $\square$ & $\square$ & $\square$ \\
+JSNorm       & $\square$ & $\square$ & $\square$ & $\square$ \\
+Embeddings   & $\square$ & $\square$ & $\square$ & $\square$ \\
+DEBUN graphs & $\square$ & $\square$ & $\square$ & $\square$ \\
+pkg-detect   & $\square$ & $\square$ & $\square$ & $\square$ \\
+\midrule
+Final evaluation & \multicolumn{4}{c}{$\square$} \\
+Thesis           & \multicolumn{4}{c}{$\square$} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

@@ -6,9 +6,9 @@ cd $R
 C=projects/top-50-bundlers/out/$V/config.yaml
 export PATH=$R/.deps/node/bin:$PATH
 echo "$(date +%T) deps"
-.venv/bin/python pipeline/run.py batch --config $C --steps bundle,deps >> projects/top-50-bundlers/out/$V/side.log 2>&1
+.venv/bin/python dataset-constructor/top-packages/bundle.py --config $C >> projects/top-50-bundlers/out/$V/side.log 2>&1
 echo "$(date +%T) bundle-units"
-.venv/bin/python pipeline/run.py bundle-units --config $C --units-files aletheia >> projects/top-50-bundlers/out/$V/side.log 2>&1
+.venv/bin/python dataset-constructor/units/units.py bundles --config $C --units-files aletheia >> projects/top-50-bundlers/out/$V/side.log 2>&1
 echo "$(date +%T) jsnorm matching"
 MATCH_ONLY=1 projects/top-50-bundlers/jsnorm_variant.sh $V
 echo "$(date +%T) side done"

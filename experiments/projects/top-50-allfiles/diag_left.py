@@ -4,7 +4,9 @@ import json, sys, collections
 from pathlib import Path
 import numpy as np
 R = Path(__file__).resolve().parents[2]; H = Path(__file__).resolve().parent
-sys.path.insert(0, str(R / "embeddings"))
+sys.path.insert(0, str(R / "embed-detect"))
+sys.path.insert(0, str(R / "evaluation"))
+sys.path.insert(0, str(R / "jsnorm"))
 import eval_aletheia as E, simcache, textcache as T
 from match import KIND_ID
 from simcache_grid import KIND_SETS

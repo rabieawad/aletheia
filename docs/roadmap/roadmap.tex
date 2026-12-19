@@ -65,7 +65,7 @@
 \begin{tcolorbox}[colback=NavyBlue!8,colframe=NavyBlue!70!black,arc=3mm,boxrule=0.8pt,left=8pt,right=8pt,top=8pt,bottom=8pt]
 {\sffamily\bfseries\LARGE Aletheia replication: a roadmap of the code}\\[4pt]
 {\sffamily\large Where every piece comes from, and the order to read it in}\\[6pt]
-\small Companion to \f{CODE_MAP.md} (paper section $\rightarrow$ original file) and \f{pipeline/README.md}
+\small Companion to \f{CODE_MAP.md} (paper section $\rightarrow$ original file) and \f{detection-methods/aletheia/tools/README.md}
 (how to run). Paths are relative to the repository root.
 \end{tcolorbox}
 
@@ -81,15 +81,15 @@ and \emph{whether it can change Aletheia's results}.
 \begin{center}
 \begin{tabularx}{\linewidth}{@{}p{3.3cm}X@{}}
 \toprule
-\ORIG & The authors' file, run unchanged from \f{aletheia-code/}. Byte-identical to the bonndata download
+\ORIG & The authors' file, run unchanged from \f{detection-methods/aletheia/aletheia-code/}. Byte-identical to the bonndata download
         (DOI 10.60507/FK2/F4VQRH, in \f{repication code/doi-10.60507-fk2-f4vqrh/}); \f{dolospy/} comes from
-        the authors' GitHub, commit 9c70e05. \f{pipeline/run.py verify} checks the checksums. \\
+        the authors' GitHub, commit 9c70e05. \f{detection-methods/aletheia/tools/verify.py} checks the checksums. \\
 \COPIED & Lines copied word for word from an original file into one of ours. \f{verify} checks that they
           still appear unchanged in the original. \\
 \ADAPTED & Our code re-implementing an original routine's logic. Same rule, but it could drift in principle. \\
 \OURS & Written for this replication: glue that runs the originals, or an extension outside Aletheia
         (marked ``EXTENSION'' in the file). \\
-\EMB & The embedding method in \f{embeddings/}: not Aletheia at all. \\
+\EMB & The embedding method in \f{detection-methods/embed-detect/}: not Aletheia at all. \\
 \CHANGES & A red frame: one of only two pieces of ours that change what Aletheia computes. \\
 \bottomrule
 \end{tabularx}
@@ -160,26 +160,26 @@ Non-blank lines of code, counted over the source files of each group.
   xbar, width=0.86\linewidth, height=7.2cm, bar width=11pt,
   xmin=0, xmax=3600, enlarge y limits=0.09,
   xlabel={non-blank lines}, xlabel style={font=\small\sffamily},
-  symbolic y coords={Embedding method,UI,Pipeline extensions,Changes results,Pipeline glue,dolospy,Original Python,Original JavaScript},
+  symbolic y coords={Embedding method,Dataset construction,Changes results,Tools glue,dolospy,Original Python,Original JavaScript},
   ytick=data, y tick label style={font=\small\sffamily},
   x tick label style={font=\scriptsize\sffamily, /pgf/number format/1000 sep={,}},
   nodes near coords, nodes near coords style={font=\scriptsize\sffamily},
   axis lines*=left, xmajorgrids, bar shift=0pt, grid style={black!12},
 ]
 \addplot[fill=orig!70,draw=orig!90!black] coordinates {(2205,Original JavaScript) (1962,Original Python) (518,dolospy)};
-\addplot[fill=ours!70,draw=ours!90!black] coordinates {(1320,Pipeline glue) (2414,Pipeline extensions) (673,UI)};
+\addplot[fill=ours!70,draw=ours!90!black] coordinates {(1320,Tools glue) (2414,Dataset construction)};
 \addplot[fill=alert!70,draw=alert!90!black] coordinates {(295,Changes results)};
 \addplot[fill=embed!70,draw=embed!90!black] coordinates {(3021,Embedding method)};
 \end{axis}
 \end{tikzpicture}
 \end{center}
 
-{\small \textcolor{orig}{\rule{8pt}{8pt}} original (\f{aletheia-code/scripts}, \f{evaluation/common.py},
+{\small \textcolor{orig}{\rule{8pt}{8pt}} original (\f{detection-methods/aletheia/aletheia-code/scripts}, \f{evaluation/common.py},
 \f{dolospy} C++ and Python) \quad \textcolor{ours}{\rule{8pt}{8pt}} ours
 \quad \textcolor{alert}{\rule{8pt}{8pt}} ours, changes results (\f{detect.py}, \f{evaluate.py},
 \f{alias-hook.mjs}, \f{transpile.mjs}) \quad \textcolor{embed}{\rule{8pt}{8pt}} embeddings.
 The red group includes \f{evaluate.py}, whose scoring functions are the authors' (read from their notebook);
-only its summary tables are ours.}
+only its summary tables are ours. Counted before the reorganisation of 2026-12-16, which removed the UI and the batch/stream runner.}
 
 % ================================================================ 3
 \section{Step 0: the method, before any code}
@@ -195,7 +195,7 @@ only its summary tables are ours.}
 \section{Step 1: the original Aletheia code}
 
 Start here to understand Aletheia itself. Everything in this section is \ORIG, read in the order the data
-flows. Folder: \f{aletheia-code/}.
+flows. Folder: \f{detection-methods/aletheia/aletheia-code/}.
 
 \begin{center}
 \rowcolors{2}{orig!5}{white}
@@ -232,7 +232,7 @@ flows. Folder: \f{aletheia-code/}.
 \end{tabularx}
 \end{center}
 
-\textbf{Not used by the pipeline:} \f{aletheia_speed_eval*.py} (they call an endpoint that was removed),
+\textbf{Not used by the tools:} \f{aletheia_speed_eval*.py} (they call an endpoint that was removed),
 \f{pack_bundles.py}, \f{analyze_bundle_dataset.py}, \f{vulnerability-database.py} (no database available),
 and the notebooks for the other research questions.
 
@@ -248,37 +248,35 @@ dependencies included, not the dependencies declared in \f{package.json}. A depe
 away entirely does not appear.
 
 % ================================================================ 5
-\section{Step 2: the pipeline that runs the original code}
-Folder: \f{pipeline/}. Follow one run from the command line down. The diagram shows how our files
-(blue) wrap the originals (green) without editing them.
+\section{Step 2: the tools that run the original code}
+Folder: \f{detection-methods/aletheia/tools/}. Three commands, run by hand: \f{index.py}, \f{detect.py}, \f{evaluate.py}.
+The diagram shows how our files (blue) wrap the originals (green) without editing them.
 
 \begin{center}
 \resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[node distance=0.5cm and 0.7cm]
-  \node[box=ours] (run) {\f{run.py}\\commands, \f{verify}};
-  \node[box=ours,right=of run] (runner) {\f{runner.py}\\batch / stream};
-  \node[box=ours,right=of runner] (steps) {\f{steps.py}\\one function\\per step};
+  \node[box=ours] (idxc) {\f{index.py}};
+  \node[box=ours,below=1.6cm of idxc] (detc) {\f{detect.py}};
+  \node[box=ours,below=1.2cm of detc] (evc) {\f{evaluate.py}};
 
-  \node[box=orig,above right=0.35cm and 1.0cm of steps] (gen) {\f{generate_bundles.py}\\\f{npm_mirror.py}};
-  \node[box=copied,below=0.35cm of gen] (deps) {\f{extract_deps.mjs}\\ground truth};
-  \node[box=ours,below=0.35cm of deps] (compw) {\f{compartments.mjs}};
-  \node[box=ours,below=0.35cm of compw] (launch) {\f{run-preprocessor}\\+ \f{alias-loader}};
-  \node[box=ours,hot,below=0.35cm of launch] (det) {\f{detect.py}\\matching};
-  \node[box=orig,below=0.35cm of det] (ev) {\f{evaluate.py} runs\\notebook functions};
+  \node[box=orig,right=1.0cm of idxc] (mir) {\f{local_version_fetcher.py}\\\f{npm_mirror.py}};
+  \node[box=ours,below=0.35cm of mir] (launch) {\f{run-preprocessor}\\+ \f{alias-loader}};
+  \node[box=ours,below=0.35cm of launch] (compw) {\f{compartments.mjs}};
+  \node[box=ours,hot,below=0.35cm of compw] (det) {\f{aletheia_tools/detect.py}\\matching};
+  \node[box=orig,below=0.35cm of det] (ev) {notebook functions\\\f{real_version_detection}};
 
-  \node[box=orig,right=1.0cm of compw] (compo) {\f{identify_bundler}\\\f{identify_compartments}};
   \node[box=orig,right=1.0cm of launch] (pre) {preprocessor\\+ \f{file-selector}};
   \node[box=ours,hot,above=0.35cm of pre] (hook) {\f{alias-hook.mjs}\\\f{wrapJson}};
+  \node[box=orig,right=1.0cm of compw] (compo) {\f{identify_bundler}\\\f{identify_compartments}};
   \node[box=orig,right=1.0cm of det] (dolos) {dolospy\\\f{Index}};
-  \node[box=orig,right=1.0cm of deps] (ident) {\f{identify.mjs}\\(source of copy)};
 
-  \draw[arr] (run)--(runner); \draw[arr] (runner)--(steps);
-  \foreach \x in {gen,deps,compw,launch,det,ev} \draw[arr] (steps.east)--(\x.west);
+  \draw[arr] (idxc.east)--(mir.west); \draw[arr] (idxc.east)--(launch.west);
+  \draw[arr] (detc.east)--(compw.west); \draw[arr] (detc.east)--(det.west);
+  \draw[arr] (evc.east)--(ev.west);
   \draw[arr] (compw)--node[above,font=\scriptsize\sffamily]{imports}(compo);
   \draw[arr] (launch)--node[above,font=\scriptsize\sffamily]{starts}(pre);
   \draw[arr] (hook)--node[right,font=\scriptsize\sffamily]{defines}(pre);
   \draw[arr] (det)--node[above,font=\scriptsize\sffamily]{uses}(dolos);
-  \draw[arr,dashed] (ident)--node[above,font=\scriptsize\sffamily]{copied}(deps);
 \end{tikzpicture}}
 \end{center}
 
@@ -288,30 +286,28 @@ Folder: \f{pipeline/}. Follow one run from the command line down. The diagram sh
 \toprule
 \# & File (start at) & Origin & Role \\
 \midrule
-1 & \f{pipeline/README.md} & \OURS & How to run; table of original vs glue vs extension. \\
-2 & \f{run.py}: \f{main()} (102), \f{cmd_verify} (62) & \OURS & All commands; \f{verify} checks the
-    originals are unchanged. \\
-3 & \f{aletheia_pipeline/config.py} & \OURS & Every setting and folder. \\
-4 & \f{runner.py}: \f{run_batch} (76), \f{run_stream} (166), \f{_detect_bundle} (59) & \OURS &
-    Order of the steps: all bundles step by step, or one bundle at a time. \\
-5 & \f{steps.py}: \f{bundle_packages} (99), \f{extract_deps} (172), \f{ensure_index} (299),
-    \f{compartments} (444), \f{queries} (454) & \OURS{} calling \ORIG & Each step calls the original script
-    (\f{generate_bundles.py}, \f{npm_mirror.py}, preprocessor, dolospy preindexer). \\
-6 & \f{js/extract_deps.mjs} & \COPIED{} + \OURS & The two ground-truth functions copied from
-    \f{identify.mjs}; three lines of ours read the map and print the result. \\
-7 & \f{js/compartments.mjs} & \OURS{} calling \ORIG & Imports the original bundler and compartment functions;
-    same order as in \f{identify.mjs}. \\
-8 & \f{js/run-preprocessor.mjs}, \f{js/alias-loader.mjs} & \OURS & Start the original preprocessor under its
+1 & \f{detection-methods/aletheia/tools/README.md} & \OURS & How to run; table of original vs glue. \\
+2 & \f{verify.py} & \OURS & Checks the originals are unchanged and the copied functions still match. \\
+3 & \f{aletheia_tools/config.py} & \OURS & Every setting and folder. \\
+4 & \f{index.py}, \f{aletheia_tools/index.py}: \f{ensure_index} & \OURS{} calling \ORIG & The original
+    version fetcher and \f{npm_mirror.py} (or a downloaded mirror), preprocessor, dolospy preindexer. \\
+5 & \f{js/run-preprocessor.mjs}, \f{js/alias-loader.mjs} & \OURS & Start the original preprocessor under its
     old name and redirect two imports. No effect on the output. \\
-9 & \f{js/alias-hook.mjs} & \OURS{} \CHANGES & Defines the \f{wrapJson} the original calls but never
+6 & \f{js/alias-hook.mjs} & \OURS{} \CHANGES & Defines the \f{wrapJson} the original calls but never
     defines. Off: \f{define_wrapjson: false}. \\
-10 & \f{detect.py}: \f{detect()} (57), \f{best_versions()} (46) & \OURS{} \CHANGES & The server step behind the published drivers:
-    matches each query against the original dolospy index; score is the notebook's metric; output in the
-    format the notebook reads. \\
-11 & \f{evaluate.py}: \f{_load_original_functions} (31), \f{_summarise} (72) & \ORIG{} + \OURS &
-    Runs the authors' scoring functions, read from their notebook at run time; the summary is ours. \\
-12 & \f{js/transpile.mjs} & \OURS{} calling \ORIG & Optional, off by default: transpiles the query with
+7 & \f{detect.py}, \f{js/compartments.mjs} & \OURS{} calling \ORIG & Imports the original bundler and
+    compartment functions; same order as in \f{identify.mjs}. \\
+8 & \f{aletheia_tools/detect.py}: \f{detect()}, \f{best_versions()} & \OURS{} \CHANGES & The server step behind
+    the published drivers: matches each query against the original dolospy index; score is the notebook's
+    metric; output in the format the notebook reads. \\
+9 & \f{evaluate.py}, \f{aletheia_tools/evaluate.py} & \ORIG{} + \OURS & Runs the authors' scoring functions,
+    read from their notebook at run time; the summary is ours. \\
+10 & \f{js/transpile.mjs} & \OURS{} calling \ORIG & Optional, off by default: transpiles the query with
     swc, as the paper describes. \\
+11 & \f{aletheia_tools/reindex.py} (\f{index.py --complete}) & \ORIG{} preprocessor and dolospy \f{Index} &
+    Completes the index with the versions it lacked: 33,855 versions. \\
+12 & \f{js/bun-serve-capture.mjs}, \f{rebuild_pseudobundles.py} & wraps \ORIG{} \f{bun-serve.mjs} &
+    Saves or rebuilds every pseudo-bundle; responses pass through unchanged. \\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -332,10 +328,9 @@ checks they still appear unchanged in the original. The same gap is why \f{detec
 \end{note}
 
 % ================================================================ 6
-\section{Step 3: extensions to the pipeline}
+\section{Step 3: building the datasets}
 
-All \OURS, and not part of Aletheia. They make the replication complete and repeatable, and prepare the
-input of the embedding method.
+Folder: \f{dataset-constructor/}; the data it builds is in \f{dataset/}. All \OURS, and not part of Aletheia.
 
 \begin{center}
 \rowcolors{2}{ours!5}{white}
@@ -343,24 +338,22 @@ input of the embedding method.
 \toprule
 File & Calls original? & Role \\
 \midrule
-\f{aletheia_pipeline/download.py} & \ADAPTED{} unpacking from \f{npm_mirror.py} &
+\f{top-packages/bundle.py}, \f{extract_deps.mjs} & \ORIG{} \f{generate_bundles.py}; \COPIED{} ground-truth
+  functions & Lab bundles and their ground truth. \\
+\f{top-packages/download.py} & \ADAPTED{} unpacking from \f{npm_mirror.py} &
   Resumable, repairable mirror (the original skips versions silently). \\
-\f{aletheia_pipeline/reindex.py} & \ORIG{} preprocessor and dolospy \f{Index} &
-  Completes the index with the versions it lacked: 33,855 versions. \\
-\f{js/bun-serve-capture.mjs}, \f{pseudobundles/rebuild.py} & wraps \ORIG{} \f{bun-serve.mjs};
-  \ADAPTED{} unpacking & Saves or rebuilds every pseudo-bundle; responses pass through unchanged. \\
-\f{units.py}, \f{js/extract_units_aletheia.mjs}, \f{js/extract_bundle_units.mjs},
-  \f{js/minify_units.mjs} & \ORIG{} \f{fileSelector()}, \f{parseLoose}, \f{minify()} &
-  Units (functions, objects, \ldots) for the embeddings, from the same files Aletheia selects. \\
-\f{ui/app.py}, \f{projects.py} & no & The Streamlit app and the projects. \\
+\f{units/units.py}, \f{extract_units_aletheia.mjs}, \f{extract_bundle_units.mjs}, \f{minify_units.mjs}
+  & \ORIG{} \f{fileSelector()}, \f{parseLoose}, \f{minify()} &
+  Units (functions, objects, \ldots) for the similarity methods, from the same files Aletheia selects. \\
+\f{bundler-variants/}, \f{jsnorm/}, \f{contrastive/}, \f{debun/} & no &
+  Bundler variants, JSNorm datasets, contrastive pairs, the DEBUN dataset. \\
 \bottomrule
 \end{tabularx}
 \end{center}
 
-% ================================================================ 7
 \section{Step 4: the embedding method}
 
-Folder: \f{embeddings/}, all \EMB. Instead of token fingerprints, each \emph{unit} (a function, an object,
+Folder: \f{detection-methods/embed-detect/}, all \EMB. Instead of token fingerprints, each \emph{unit} (a function, an object,
 \ldots) is turned into a vector, and a bundle's units are compared with the units of every version.
 
 \begin{center}
@@ -384,16 +377,16 @@ Folder: \f{embeddings/}, all \EMB. Instead of token fingerprints, each \emph{uni
 \toprule
 \# & File (start at) & Role \\
 \midrule
-1 & \f{embeddings/README.md} & Overview and how to run it on the HPC. \\
+1 & \f{detection-methods/embed-detect/README.md} & Overview and how to run it on the HPC. \\
 2 & \f{embed.py}: \f{cmd_run} (116), \f{process_archive} (171) & Embeds the unit texts (jina-code-0.5b),
     with a shared vector cache. \\
 3 & \f{match.py}: \f{build_index} (145) & The exact vector index (\f{emb.npy}, \f{rows.npz},
     \f{meta.json}). \\
 4 & \f{simcache.py}: \f{package_sims} (60) & For each bundle: the best similarity of each unit to each
     version. All matching methods read this cache. \\
-5 & \f{simcache_grid.py}: \f{detect} (71) & The matching methods: weight, intersection, anchor, relaxed ties. \\
-6 & \f{lineage.py} & Groups a function's edits into one lineage, so an edit is not a new birth. \\
-7 & \f{eval_aletheia.py} & Scores the embeddings with the authors' \f{real_version_detection()};
+5 & \f{detection-methods/shared/simcache_grid.py}: \f{detect} (71) & The matching methods: weight, intersection, anchor, relaxed ties. \\
+6 & \f{detection-methods/shared/lineage.py} & Groups a function's edits into one lineage, so an edit is not a new birth. \\
+7 & \f{detection-methods/shared/eval_aletheia.py} & Scores the embeddings with the authors' \f{real_version_detection()};
     \f{--matched} keeps only versions that have both fingerprints and units. \\
 \bottomrule
 \end{tabularx}
@@ -403,9 +396,9 @@ Folder: \f{embeddings/}, all \EMB. Instead of token fingerprints, each \emph{uni
 \section{Following one bundle by hand}
 
 \begin{tcolorbox}[colback=black!4,colframe=black!35,arc=2mm,boxrule=0.5pt,fontupper=\small\ttfamily]
-python pipeline/run.py verify --config projects/top-50/config.yaml\\
-ls projects/top-50/work-complete/bundles/<bundle-id>/\\
-zcat projects/top-50/work/pseudobundles-complete/react/18.3.1.js.gz | head
+python detection-methods/aletheia/tools/verify.py --config configs/top-50/aletheia.yaml\\
+ls detection-methods/aletheia/runs/top-50/detections/<bundle-id>/\\
+zcat detection-methods/aletheia/indexes/top-50/pseudobundles/react/18.3.1.js.gz | head
 \end{tcolorbox}
 
 The first command checks the originals are unchanged. The second lists one bundle's folder: the bundle, its

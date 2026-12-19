@@ -14,7 +14,7 @@ import dataclasses, json, os, shutil, sys
 from pathlib import Path
 PROJ = Path(__file__).resolve().parents[2]
 REPO = PROJ.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
+sys.path.insert(0, str(REPO / "aletheia/pipeline"))
 os.environ["PATH"] = str(REPO / ".deps/node/bin") + os.pathsep + os.environ.get("PATH", "")
 from aletheia_pipeline import steps  # noqa: E402
 from aletheia_pipeline.config import load_config  # noqa: E402

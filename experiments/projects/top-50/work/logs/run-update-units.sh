@@ -15,7 +15,7 @@ echo "STEP1 SELECT EXIT $?"
 
 # 2. extract them again, with Aletheia's file selection, for exactly the completed index's versions
 mkdir -p $W/units-aletheia-update
-[[ $(cat $W/tmp/update/packages.json) == "[]" ]] || node --max-old-space-size=6000 --stack-size=20000 pipeline/js/extract_units_aletheia.mjs --mirror $W/download/mirror \
+[[ $(cat $W/tmp/update/packages.json) == "[]" ]] || node --max-old-space-size=6000 --stack-size=20000 aletheia/pipeline/js/extract_units_aletheia.mjs --mirror $W/download/mirror \
     --out $W/units-aletheia-update --packages $W/tmp/update/packages.json --versions $W/tmp/update/versions.json
 echo "STEP2 EXTRACT EXIT $?"
 .venv/bin/python $L/update_units.py select $W >/dev/null   # check ALL changed packages, not only this pass's
@@ -23,7 +23,7 @@ echo "STEP2 EXTRACT EXIT $?"
 echo "STEP2 CHECK EXIT $?"
 
 # 3. minify them
-UV_THREADPOOL_SIZE=12 node pipeline/js/minify_units.mjs --dir $W/units-aletheia-update $W/units-aletheia-update-min
+UV_THREADPOOL_SIZE=12 node aletheia/pipeline/js/minify_units.mjs --dir $W/units-aletheia-update $W/units-aletheia-update-min
 echo "STEP3 MINIFY EXIT $?"
 
 # 4. the complete set: unchanged packages from units-aletheia-min, changed ones from the update (hard links)
@@ -34,7 +34,7 @@ echo "STEP4 ASSEMBLE: $(ls $W/units-aletheia-complete-min/*.units.jsonl | wc -l)
 
 # 5. delta against what the run already embedded (embed_input_af): delta-complete-* = only new texts
 rm -rf embed_input_complete
-.venv/bin/python embeddings/delta_units.py --tag complete --out embed_input_complete \
+.venv/bin/python embed-detect/delta_units.py --tag complete --out embed_input_complete \
     --new $W/units-aletheia-complete-min $W/bundle-units-nospline --embedded embed_input_af/*.tgz
 echo "STEP5 DELTA EXIT $?"
 echo ALL DONE

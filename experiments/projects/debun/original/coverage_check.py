@@ -12,9 +12,10 @@ import csv, json, os, re, sys
 from pathlib import Path
 P = Path(__file__).resolve().parents[1]
 REPO = P.parents[1]
-sys.path.insert(0, str(REPO / "pipeline"))
-from aletheia_pipeline.config import load_config  # noqa
-from aletheia_pipeline.util import load_dolospy  # noqa
+sys.path.insert(0, str(REPO / "aletheia/tools"))
+sys.path.insert(0, str(REPO / "dataset-constructor/units"))
+from aletheia_tools.config import load_config  # noqa
+from aletheia_tools.util import load_dolospy  # noqa
 cfg = load_config(str(P / "config.yaml")); dp = load_dolospy(cfg); K, W = int(cfg.k), int(cfg.w)
 SKIP = re.compile(r"(^|/)(node_modules|test|tests|__tests__|spec|docs?|examples?|demos?|benchmarks?)(/|$)")
 

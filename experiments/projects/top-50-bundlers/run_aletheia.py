@@ -1,4 +1,4 @@
-"""Run Aletheia (pipeline/run.py batch, original code) on every bundler variant of build_all.py.
+"""Run Aletheia (aletheia/tools, original code) on every bundler variant of build_all.py.
 
 Per variant: out/<variant>/config.yaml (top-50's config-complete.yaml with input_type "bundles"), work dir
 out/<variant>/work whose index/ is a link to projects/top-50/work-complete/index (read only: the index step is NOT
@@ -40,8 +40,6 @@ query_transpile: false
 max_versions_per_package: 0
 keep_mirror: false
 keep_compartments: false
-evaluate_every: 10
-extract_units: true
 units_files: aletheia
 minify_units: false
 """
@@ -62,8 +60,13 @@ def one(job) -> str:
         link.symlink_to(INDEX)
     env = dict(os.environ, PATH=f"{REPO / '.deps/node/bin'}:{os.environ['PATH']}")
     with open(d / "aletheia.log", "a") as fh:
-        r = subprocess.run([str(REPO / ".venv/bin/python"), str(REPO / "pipeline/run.py"), "batch", "--config", str(d / "config.yaml"),
-                            "--steps", "bundle,deps,detect,evaluate"], cwd=REPO, env=env, stdout=fh, stderr=subprocess.STDOUT)
+        # bundles + ground truth, detection, bundle units, scores (the old "batch --steps bundle,deps,detect,evaluate")
+        for tool in (["dataset-constructor/top-packages/bundle.py"], ["aletheia/tools/detect.py"],
+                     ["dataset-constructor/units/units.py", "bundles"], ["aletheia/tools/evaluate.py"]):
+            r = subprocess.run([str(REPO / ".venv/bin/python"), str(REPO / tool[0]), *tool[1:], "--config", str(d / "config.yaml")],
+                               cwd=REPO, env=env, stdout=fh, stderr=subprocess.STDOUT)
+            if r.returncode != 0:
+                break
     (d / "DONE").write_text(str(r.returncode)) if r.returncode == 0 else None
     return f"{v}: exit {r.returncode}"
 
