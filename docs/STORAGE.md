@@ -13,7 +13,7 @@ The whole `aletheia/` folder: **174 GB**. Nothing has been deleted; this is a re
 | `.deps` | 740 MB | tools (dolospy build etc.) |
 | `.venv` | 595 MB | Python packages |
 | `node_modules` | 498 MB | Node packages |
-| `repication code`, `pipeline`, `aletheia-code`, `embeddings`, `review-logic`, docs | < 5 MB | code and documents |
+| `repication code`, `pipeline`, `aletheia-original-code`, `embeddings`, `review-logic`, docs | < 5 MB | code and documents |
 
 ## `projects/` (158 GB)
 
@@ -21,7 +21,7 @@ The whole `aletheia/` folder: **174 GB**. Nothing has been deleted; this is a re
 |---|---|---|
 | `top-50/work/download/mirror` | 105 GB | every version of every package, unpacked (needed to rebuild or extend the index) |
 | `top-50/work/download/manifests` | 646 MB | download manifests |
-| `top-50/work/dataset/before-min` | 7.5 GB | unit files, raw (`where` entries used by `lineage.py`) |
+| `top-50/work/dataset/before-min` | 7.5 GB | unit files, raw (`where` entries, used by the archived `lineage.py`) |
 | `top-50/work/dataset/after-min` | 4.4 GB | unit files, minified |
 | `top-50/work/pseudobundles-complete` | 1.4 GB | every pseudo-bundle of the completed index |
 | `top-50/work/index-complete` | 613 MB | completed fingerprint index (33,855 versions) |
@@ -32,7 +32,7 @@ The whole `aletheia/` folder: **174 GB**. Nothing has been deleted; this is a re
 | `top-50/work/pseudobundles`, `logs` | 65 MB, 45 MB | first-run pseudo-bundles, logs |
 | `top-50/work-complete` | 337 MB | evaluation results on the completed index |
 | `debun/work/download/mirror` | 30 GB | DEBUN CDN library versions (79 libraries, 9,287 versions) |
-| `debun/input/bundles` | 1.1 GB | DEBUN website scripts (205 sites) |
+| `debun/bundles/bundles` | 1.1 GB | DEBUN website scripts (205 sites) |
 | `debun-dataset/download` | 6.5 GB | the original Zenodo archives `debun` was unpacked from |
 
 ## `hpc_results/embed_runs_af` (33 GB)

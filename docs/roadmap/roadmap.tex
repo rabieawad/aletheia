@@ -81,7 +81,7 @@ and \emph{whether it can change Aletheia's results}.
 \begin{center}
 \begin{tabularx}{\linewidth}{@{}p{3.3cm}X@{}}
 \toprule
-\ORIG & The authors' file, run unchanged from \f{detection-methods/aletheia/aletheia-code/}. Byte-identical to the bonndata download
+\ORIG & The authors' file, run unchanged from \f{detection-methods/aletheia/aletheia-original-code/}. Byte-identical to the bonndata download
         (DOI 10.60507/FK2/F4VQRH, in \f{repication code/doi-10.60507-fk2-f4vqrh/}); \f{dolospy/} comes from
         the authors' GitHub, commit 9c70e05. \f{detection-methods/aletheia/tools/verify.py} checks the checksums. \\
 \COPIED & Lines copied word for word from an original file into one of ours. \f{verify} checks that they
@@ -174,7 +174,7 @@ Non-blank lines of code, counted over the source files of each group.
 \end{tikzpicture}
 \end{center}
 
-{\small \textcolor{orig}{\rule{8pt}{8pt}} original (\f{detection-methods/aletheia/aletheia-code/scripts}, \f{evaluation/common.py},
+{\small \textcolor{orig}{\rule{8pt}{8pt}} original (\f{detection-methods/aletheia/aletheia-original-code/scripts}, \f{evaluation/common.py},
 \f{dolospy} C++ and Python) \quad \textcolor{ours}{\rule{8pt}{8pt}} ours
 \quad \textcolor{alert}{\rule{8pt}{8pt}} ours, changes results (\f{detect.py}, \f{evaluate.py},
 \f{alias-hook.mjs}, \f{transpile.mjs}) \quad \textcolor{embed}{\rule{8pt}{8pt}} embeddings.
@@ -195,7 +195,7 @@ only its summary tables are ours. Counted before the reorganisation of 2026-12-1
 \section{Step 1: the original Aletheia code}
 
 Start here to understand Aletheia itself. Everything in this section is \ORIG, read in the order the data
-flows. Folder: \f{detection-methods/aletheia/aletheia-code/}.
+flows. Folder: \f{detection-methods/aletheia/aletheia-original-code/}.
 
 \begin{center}
 \rowcolors{2}{orig!5}{white}

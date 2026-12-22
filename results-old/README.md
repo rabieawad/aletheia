@@ -24,7 +24,7 @@ not something to run.
 | `pkg-detect/` | package detection: `out/` (DEBUN), `out-lab/` (top-50), `REPORT.md` | `projects/pkg-detect` |
 | `kinds-sweep/` | which unit kinds help: `JUSTIFICATION.md` | `projects/kinds-sweep` |
 | `timing/`, `bpe-pack/` | speed measurements, BPE packing test | `projects/timing-pack`, `projects/bpe-pack` |
-| `jsnorm-dedup-check/` | how many units become identical after JSNorm (`dataset-constructor/jsnorm/dedup_check.py`) | `projects/jsnorm-exp-dataset/dedup_check.json` |
+| `jsnorm-dedup-check/` | how many units become identical after JSNorm (`dataset-constructor/jsnorm/archive/dedup_check__archive.py`) | `projects/jsnorm-exp-dataset/dedup_check.json` |
 | `snapshot-2026-12-13/` | **in git**: copies of the report files as of 13 December 2026, under their old `projects/` paths (see its README) | `results/projects`, `results/hpc_results` |
 
 Reporting rule: only the matched database (versions with both fingerprints and the method's units), with Aletheia's

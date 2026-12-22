@@ -1,9 +1,9 @@
 """Rebuild the top-50 lab bundles with other bundlers and settings (tools/build.mjs variants).
 
-For every lab bundle in dataset/top-50/bundler-variants/original-aletheia-lab-settings (one npm package@version each, Aletheia's lab setting):
+For every lab bundle in dataset/top-50/bundles-bundler-variants/original-aletheia-lab-settings (one npm package@version each, Aletheia's lab setting):
   work/top-50-bundlers-tmp/<id>/  index.js (`import * as pkg0 from "<pkg>"; globalThis.__pkg0 = pkg0;`) + the package installed
                        with pnpm (exact version, no scripts), as generate_bundles.py does
-  dataset/top-50/bundler-variants/<variant>/<id>.js + .js.map   one bundle per variant (Aletheia input_type "bundles")
+  dataset/top-50/bundles-bundler-variants/<variant>/<id>.js + .js.map   one bundle per variant (Aletheia input_type "bundles")
   results/top-50-bundlers/status.jsonl   one line per (id, variant): ok / error, bytes, seconds
 
 Resumable: a bundle that exists is not built again.
@@ -21,7 +21,7 @@ from pathlib import Path
 CODE = Path(__file__).resolve().parent   # this code (dataset-constructor/bundler-variants)
 REPO = CODE.parents[1]
 HERE = REPO / "results/top-50-bundlers"   # runs: out/<variant>/, status.jsonl (scratch in work/top-50-bundlers-tmp)
-SRC = REPO / "dataset/top-50/bundler-variants/original-aletheia-lab-settings"   # the lab bundles: <id>/meta.json names the package@version
+SRC = REPO / "dataset/top-50/bundles-bundler-variants/original-aletheia-lab-settings"   # the lab bundles: <id>/meta.json names the package@version
 NODE_BIN = REPO / ".deps/node/bin"
 VARIANTS = ["webpack-orig", "webpack-hoist", "webpack-nomin", "rollup-min", "rollup-nomin", "esbuild-min", "esbuild-nomin", "webpack-aggressive"]
 ENV = dict(os.environ, PATH=f"{NODE_BIN}:{os.environ['PATH']}", NODE_OPTIONS="--max-old-space-size=6000")
@@ -35,7 +35,7 @@ def log(rec):
 def one(bid: str, variants: list[str]) -> str:
     meta = json.loads((SRC / bid / "meta.json").read_text())
     pkg, ver = meta["package"], meta["version"]
-    todo = [v for v in variants if not (REPO / "dataset/top-50/bundler-variants" / v / f"{bid}.js").exists()]
+    todo = [v for v in variants if not (REPO / "dataset/top-50/bundles-bundler-variants" / v / f"{bid}.js").exists()]
     if not todo:
         return f"{bid}: done before"
     d = REPO / "work/top-50-bundlers-tmp" / bid   # scratch: the package installed per bundle
@@ -63,7 +63,7 @@ def one(bid: str, variants: list[str]) -> str:
         except json.JSONDecodeError:
             rec = {"ok": False, "error": (r.stderr or r.stdout)[-400:]}
         if rec.get("ok"):
-            inp = REPO / "dataset/top-50/bundler-variants" / v
+            inp = REPO / "dataset/top-50/bundles-bundler-variants" / v
             inp.mkdir(parents=True, exist_ok=True)
             shutil.move(out / "bundle.js.map", inp / f"{bid}.js.map")
             shutil.move(out / "bundle.js", inp / f"{bid}.js")   # last: its existence marks the bundle as done

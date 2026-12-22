@@ -5,7 +5,7 @@ cd $R
 C=projects/top-50-bundlers/out/rollup-min/config.yaml
 export PATH=$R/.deps/node/bin:$PATH
 echo "$(date +%T) deps"
-.venv/bin/python dataset-constructor/top-packages/bundle.py --config $C >> projects/top-50-bundlers/out/rollup-min/side.log 2>&1
+.venv/bin/python dataset-constructor/top-packages/archive/make_bundle__archive.py --config $C >> projects/top-50-bundlers/out/rollup-min/side.log 2>&1
 echo "$(date +%T) bundle-units"
 .venv/bin/python dataset-constructor/units/units.py bundles --config $C --units-files aletheia >> projects/top-50-bundlers/out/rollup-min/side.log 2>&1
 echo "$(date +%T) jsnorm matching"

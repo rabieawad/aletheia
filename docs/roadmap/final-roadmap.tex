@@ -106,7 +106,7 @@ graphs are scored on), then the embeddings, then the DEBUN graphs, and the side 
   \item New results go into \f{detection-methods/<method>/runs/<run>/}; \f{results-old/} is the archive of
         the numbers reported so far and is only read for the comparison.
   \item Report only on the matched database, with Aletheia's metric (major / minor / patch).
-  \item Never modify \f{detection-methods/aletheia/aletheia-code/} (the authors' code).
+  \item Never modify \f{detection-methods/aletheia/aletheia-original-code/} (the authors' code).
 \end{itemize}
 
 % =====================================================================
@@ -143,10 +143,10 @@ node --test dataset-constructor/units/test/*.test.mjs
 \subsection{Review}
 Read in the order the data flows (details: \f{docs/roadmap/roadmap.tex}).
 \begin{checks}
-  \item Index: \f{aletheia-code/scripts/npm_mirror.py}, \f{file-selector.mjs},
+  \item Index: \f{aletheia-original-code/scripts/npm_mirror.py}, \f{file-selector.mjs},
         \f{identification/aletheia-preprocessor.mjs}, \f{aletheia-serializer.mjs}, \f{dolospy/}.
   \item Detection: \f{identification/identify_bundler.mjs}, \f{identify_compartments.mjs}, \f{identify.mjs}.
-  \item Scoring: \f{aletheia-code/evaluation/lab-aletheia.ipynb}, \f{real-aletheia.ipynb}, \f{common.py}.
+  \item Scoring: \f{aletheia-original-code/evaluation/lab-aletheia.ipynb}, \f{real-aletheia.ipynb}, \f{common.py}.
   \item Our runner: \f{tools/index.py}, \f{tools/detect.py}, \f{tools/evaluate.py}, \f{tools/aletheia_tools/}.
   \item Settings: \f{configs/top-50/aletheia.yaml} ($k=27$, $w=15$, both modes).
 \end{checks}

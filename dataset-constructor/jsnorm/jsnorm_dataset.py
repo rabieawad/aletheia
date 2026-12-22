@@ -1,7 +1,7 @@
 """Experimental-JSNorm dataset: the functions detection uses, both sides, as standalone files.
 
 Experimental JSNorm = Aletheia's swc settings (compress, no mangling, ES5) on BOTH sides, then JSNorm
-(detection-methods/jsnorm/jsnorm.mjs). Only functions with at least MIN_TOK JSNorm tokens are kept (the units that vote in
+(dataset-constructor/jsnorm/jsnorm.mjs, a copy of detection-methods/jsnorm/run-jsnorm/jsnorm.mjs). Only functions with at least MIN_TOK JSNorm tokens are kept (the units that vote in
 detection: "functions >= 20, intersection").
 
 Output (<out>/):
@@ -111,7 +111,7 @@ def build(a):
 Built {time.strftime('%Y-%m-%d')} by `dataset-constructor/jsnorm/jsnorm_dataset.py`.
 
 Both sides went through Aletheia's swc settings (compress, no mangling, ES5 target; `dataset-constructor/units/minify_units.mjs`)
-and then JSNorm (`detection-methods/jsnorm/jsnorm.mjs`). Kept: functions with at least {MIN_TOK} JSNorm tokens.
+and then JSNorm (`dataset-constructor/jsnorm/jsnorm.mjs`). Kept: functions with at least {MIN_TOK} JSNorm tokens.
 
 | | Count | Size |
 |---|---|---|

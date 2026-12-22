@@ -1,0 +1,439 @@
+{
+ "aletheia-detect": {
+  "@accessible360+accessible-slick@1.0.1|compartments": {
+   "@accessible360/accessible-slick": "1.0.1",
+   "jquery": "4.1.0"
+  },
+  "@accessible360+accessible-slick@1.0.1|no-compartments": {
+   "@accessible360/accessible-slick": "1.0.1",
+   "jquery": "4.1.0"
+  },
+  "@blotoutio+providers-consentiq-sdk@1.78.0|compartments": {
+   "@blotoutio/providers-consentiq-sdk": "1.78.1"
+  },
+  "@blotoutio+providers-consentiq-sdk@1.78.0|no-compartments": {
+   "@blotoutio/providers-consentiq-sdk": "1.78.1"
+  }
+ },
+ "debun-eval": {
+  "eval|compartments|debun-score-only|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|compartments|debun-score-only|debun_pog": [
+   87.5,
+   87.5,
+   87.5,
+   50.0
+  ],
+  "eval|compartments|debun|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|compartments|debun|debun_pog": [
+   87.5,
+   87.5,
+   87.5,
+   37.5
+  ],
+  "eval|compartments|intersection|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|compartments|intersection|debun_pog": [
+   100.0,
+   87.5,
+   87.5,
+   37.5
+  ],
+  "eval|no-compartments|debun-score-only|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|no-compartments|debun-score-only|debun_pog": [
+   87.5,
+   87.5,
+   87.5,
+   50.0
+  ],
+  "eval|no-compartments|debun|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|no-compartments|debun|debun_pog": [
+   87.5,
+   87.5,
+   87.5,
+   37.5
+  ],
+  "eval|no-compartments|intersection|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval|no-compartments|intersection|debun_pog": [
+   87.5,
+   87.5,
+   87.5,
+   50.0
+  ]
+ },
+ "debun-graphs": {
+  "graphs": 40,
+  "wl": 24
+ },
+ "embed-eval": {
+  "eval-aletheia-matched|compartments|functions >=20, intersection|aletheia_all": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|aletheia_common": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|10-23|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|10-23|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|1|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|1|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|2-3|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|2-3|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|24+|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|24+|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|4-9|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   40.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|4-9|embeddings": [
+   100.0,
+   80.0,
+   80.0,
+   40.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|embeddings_all": [
+   100.0,
+   87.5,
+   87.5,
+   37.5
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|embeddings_common": [
+   100.0,
+   87.5,
+   87.5,
+   37.5
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|aletheia_all": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|aletheia_common": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|10-23|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|10-23|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|1|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|1|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|2-3|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|2-3|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|24+|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|24+|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|4-9|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   40.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|4-9|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   60.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|embeddings_all": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|embeddings_common": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ]
+ },
+ "jsnorm-eval": {
+  "eval-aletheia-matched|compartments|functions >=20, intersection|aletheia_all": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|aletheia_common": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|10-23|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|10-23|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|1|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|1|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|2-3|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|2-3|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|24+|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|24+|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|4-9|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   40.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|brackets|4-9|embeddings": [
+   100.0,
+   80.0,
+   80.0,
+   20.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|embeddings_all": [
+   100.0,
+   87.5,
+   87.5,
+   25.0
+  ],
+  "eval-aletheia-matched|compartments|functions >=20, intersection|embeddings_common": [
+   100.0,
+   87.5,
+   87.5,
+   25.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|aletheia_all": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|aletheia_common": [
+   100.0,
+   100.0,
+   100.0,
+   37.5
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|10-23|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|10-23|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|1|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|1|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   0.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|2-3|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|2-3|embeddings": [
+   100.0,
+   100.0,
+   100.0,
+   50.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|24+|aletheia": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|24+|embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|4-9|aletheia": [
+   100.0,
+   100.0,
+   100.0,
+   40.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|brackets|4-9|embeddings": [
+   100.0,
+   80.0,
+   80.0,
+   20.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|embeddings_all": [
+   100.0,
+   87.5,
+   87.5,
+   25.0
+  ],
+  "eval-aletheia-matched|no-compartments|functions >=20, intersection|embeddings_common": [
+   100.0,
+   87.5,
+   87.5,
+   25.0
+  ]
+ },
+ "jsnorm-normalise": {
+  "ntok_sum": 2168
+ }
+}

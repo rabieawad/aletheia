@@ -13,10 +13,10 @@ for v in ${VARIANTS:-webpack-orig webpack-hoist webpack-nomin rollup-min rollup-
   mkdir -p $W/src-bundles $W/norm-bundles
   for f in results/top-50-bundlers/out/$v/work/dataset/before-min/bundles/*.bundle.jsonl results/top-50-bundlers/out/$v/work/dataset/before-min/bundles/*.summary.json; do ln -sf "$R/$f" "$W/src-bundles/"; done
   nice node --max-old-space-size=6000 dataset-constructor/units/minify_units.mjs --dir $W/src-bundles $W/bundles-min > $W/minify.log 2>&1
-  for f in $W/bundles-min/*.bundle.jsonl; do b=$(basename "$f" .bundle.jsonl); nice node detection-methods/jsnorm/jsnorm.mjs < "$f" > "$W/norm-bundles/$b.norm.jsonl"; done
+  for f in $W/bundles-min/*.bundle.jsonl; do b=$(basename "$f" .bundle.jsonl); nice node dataset-constructor/jsnorm/jsnorm.mjs < "$f" > "$W/norm-bundles/$b.norm.jsonl"; done
   nice .venv/bin/python dataset-constructor/jsnorm/jsnorm_dataset.py --no-packages --name "top-50, $v" --out $H/bundlers/$v/dataset \
      --bundle-norm $W/norm-bundles --bundle-units $W/bundles-min --truth results/top-50-bundlers/jsnorm/$v/match/simcache-units-complete
-  nice .venv/bin/python dataset-constructor/jsnorm/pack_jsnorm_dataset.py $H/bundlers/$v/dataset $H/marvin bundle-units-$v
+  nice .venv/bin/python dataset-constructor/contrastive/pack_jsnorm_dataset.py $H/bundlers/$v/dataset $H/marvin bundle-units-$v
   echo "$v: $(tail -1 $W/minify.log | cut -c1-120)"
 done
 echo ALL VARIANTS DONE

@@ -61,7 +61,7 @@ def one(job) -> str:
     env = dict(os.environ, PATH=f"{REPO / '.deps/node/bin'}:{os.environ['PATH']}")
     with open(d / "aletheia.log", "a") as fh:
         # bundles + ground truth, detection, bundle units, scores (the old "batch --steps bundle,deps,detect,evaluate")
-        for tool in (["dataset-constructor/top-packages/bundle.py"], ["aletheia/tools/detect.py"],
+        for tool in (["dataset-constructor/top-packages/archive/make_bundle__archive.py"], ["aletheia/tools/detect.py"],
                      ["dataset-constructor/units/units.py", "bundles"], ["aletheia/tools/evaluate.py"]):
             r = subprocess.run([str(REPO / ".venv/bin/python"), str(REPO / tool[0]), *tool[1:], "--config", str(d / "config.yaml")],
                                cwd=REPO, env=env, stdout=fh, stderr=subprocess.STDOUT)

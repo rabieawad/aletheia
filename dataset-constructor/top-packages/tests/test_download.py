@@ -1,4 +1,4 @@
-"""Tests of dataset-constructor/top-packages/download.py (the resumable mirror).
+"""Tests of dataset-constructor/top-packages/archive/download__archive.py (the resumable mirror).
 
   .venv/bin/python -m unittest discover -s dataset-constructor/top-packages/tests -v
   ALETHEIA_NET_TESTS=1 ...   also downloads a small real package from npm
@@ -16,10 +16,10 @@ import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
-sys.path.insert(0, str(HERE.parents[2] / "detection-methods/aletheia/aletheia-code/scripts"))
+sys.path.insert(0, str(HERE.parent / "archive"))
+sys.path.insert(0, str(HERE.parents[2] / "detection-methods/aletheia/aletheia-original-code/scripts"))
 
-from download import Downloader, check_integrity, write_tarball  # noqa: E402
+from download__archive import Downloader, check_integrity, write_tarball  # noqa: E402
 import npm_mirror  # noqa: E402  the ORIGINAL
 
 

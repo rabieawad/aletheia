@@ -1,0 +1,3846 @@
+[
+ {
+  "package": "flexslider",
+  "version": "2.1.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.1",
+  "source_version": "2.1",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.2.0",
+  "source_version": "2.2.0",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.2.1",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.2.1",
+  "source_version": "2.2.1",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.2.2",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.2.2",
+  "source_version": "2.2.2",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.3.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.3.0",
+  "source_version": "2.3.0",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.4.0",
+  "source_version": "2.4.0",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flexslider",
+  "version": "2.6.1",
+  "source": "cdnjs",
+  "library_cdnjs": "flexslider",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flexslider@2.6.1",
+  "source_version": "2.6.1",
+  "files": [
+   "jquery.flexslider.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.1.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.1.0",
+  "source_version": "0.1.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.2.0",
+  "source_version": "0.2.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.3.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.3.0",
+  "source_version": "0.3.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.4.0",
+  "source_version": "0.4.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.5.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.5.0",
+  "source_version": "0.5.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.6.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.6.0",
+  "source_version": "0.6.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.7",
+  "source_version": "0.7",
+  "files": [],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "same release as cdnjs 0.7.0 (this folder holds only its minified files); selected file byte-identical: False; not indexed",
+  "duplicate_of": "flot@0.7.0",
+  "files_selected_but_not_indexed": [
+   "jquery.flot.min.js"
+  ]
+ },
+ {
+  "package": "flot",
+  "version": "0.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.7.0",
+  "source_version": "0.7.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.8",
+  "source_version": "0.8",
+  "files": [],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "same release as cdnjs 0.8.0; selected file byte-identical: False; not indexed",
+  "duplicate_of": "flot@0.8.0",
+  "files_selected_but_not_indexed": [
+   "jquery.flot.min.js"
+  ]
+ },
+ {
+  "package": "flot",
+  "version": "0.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.8.0",
+  "source_version": "0.8.0",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "0.8.1",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.8.1",
+  "source_version": "0.8.1",
+  "files": [
+   "jquery.flot.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "flot",
+  "version": "0.8.2",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@0.8.2",
+  "source_version": "0.8.2",
+  "files": [
+   "jquery.flot.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "flot",
+  "version": "2.1.1",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@2.1.1",
+  "source_version": "2.1.1",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "4.2.4",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@4.2.4",
+  "source_version": "4.2.4",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "flot",
+  "version": "4.2.5",
+  "source": "cdnjs",
+  "library_cdnjs": "flot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/flot@4.2.5",
+  "source_version": "4.2.5",
+  "files": [
+   "jquery.flot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "gsap",
+  "version": "1.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.10.0",
+  "source_version": "1.10.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.10.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.10.1",
+  "source_version": "1.10.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.10.2",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.10.2",
+  "source_version": "1.10.2",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.10.3",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.10.3",
+  "source_version": "1.10.3",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.0",
+  "source_version": "1.11.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.1",
+  "source_version": "1.11.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.2",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.2",
+  "source_version": "1.11.2",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.3",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.3",
+  "source_version": "1.11.3",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.4",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.4",
+  "source_version": "1.11.4",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.5",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.5",
+  "source_version": "1.11.5",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.6",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.6",
+  "source_version": "1.11.6",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.7",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.7",
+  "source_version": "1.11.7",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.11.8",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.11.8",
+  "source_version": "1.11.8",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.12.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.12.0",
+  "source_version": "1.12.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.12.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.12.1",
+  "source_version": "1.12.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.13.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.13.0",
+  "source_version": "1.13.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.13.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.13.1",
+  "source_version": "1.13.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.14.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.14.0",
+  "source_version": "1.14.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.18.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.18.1",
+  "source_version": "1.18.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.8.0",
+  "source_version": "1.8.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.8.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.8.1",
+  "source_version": "1.8.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.8.2",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.8.2",
+  "source_version": "1.8.2",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.8.3",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.8.3",
+  "source_version": "1.8.3",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.8.4",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.8.4",
+  "source_version": "1.8.4",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.0",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.0",
+  "source_version": "1.9.0",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.1",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.1",
+  "source_version": "1.9.1",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.2",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.2",
+  "source_version": "1.9.2",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.3",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.3",
+  "source_version": "1.9.3",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.4",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.4",
+  "source_version": "1.9.4",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.5",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.5",
+  "source_version": "1.9.5",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.6",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.6",
+  "source_version": "1.9.6",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.7",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.7",
+  "source_version": "1.9.7",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "gsap",
+  "version": "1.9.8",
+  "source": "cdnjs",
+  "library_cdnjs": "gsap",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/gsap@1.9.8",
+  "source_version": "1.9.8",
+  "files": [
+   "TweenMax.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "hammerjs",
+  "version": "0.6.4",
+  "source": "cdnjs",
+  "library_cdnjs": "hammer.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/hammer.js@0.6.4",
+  "source_version": "0.6.4",
+  "files": [
+   "hammer.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "hammerjs",
+  "version": "1.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "hammer.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/hammer.js@1.0.0",
+  "source_version": "1.0.0",
+  "files": [
+   "hammer.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "hammerjs",
+  "version": "1.0.1",
+  "source": "cdnjs",
+  "library_cdnjs": "hammer.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/hammer.js@1.0.1",
+  "source_version": "1.0.1",
+  "files": [
+   "hammer.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "hammerjs",
+  "version": "1.0.7",
+  "source": "cdnjs",
+  "library_cdnjs": "hammer.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/hammer.js@1.0.7",
+  "source_version": "1.0.7",
+  "files": [
+   "hammer.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "handlebars",
+  "version": "1.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "handlebars.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/handlebars.js@1.0.0",
+  "source_version": "1.0.0",
+  "files": [
+   "handlebars.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.10.0",
+  "source_version": "1.10.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.10.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.10.1",
+  "source_version": "1.10.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.10.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.10.2",
+  "source_version": "1.10.2",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.2.3",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.2.3",
+  "source_version": "1.2.3",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.2.6",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.2.6",
+  "source_version": "1.2.6",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.3.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.3.0",
+  "source_version": "1.3.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.3.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.3.1",
+  "source_version": "1.3.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.3.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.3.2",
+  "source_version": "1.3.2",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.4.0",
+  "source_version": "1.4.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.4.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.4.1",
+  "source_version": "1.4.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.4.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.4.2",
+  "source_version": "1.4.2",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.4.3",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.4.3",
+  "source_version": "1.4.3",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.4.4",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.4.4",
+  "source_version": "1.4.4",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.6.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.6.1",
+  "source_version": "1.6.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.6.4",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.6.4",
+  "source_version": "1.6.4",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.7",
+  "source_version": "1.7",
+  "files": [
+   "jquery.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery",
+  "version": "1.7.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.7.1",
+  "source_version": "1.7.1",
+  "files": [
+   "jquery.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery",
+  "version": "1.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.8.0",
+  "source_version": "1.8.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.8.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.8.1",
+  "source_version": "1.8.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "1.9.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@1.9.0",
+  "source_version": "1.9.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "2.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@2.0.0",
+  "source_version": "2.0.0",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "2.0.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@2.0.1",
+  "source_version": "2.0.1",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "2.0.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@2.0.2",
+  "source_version": "2.0.2",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery",
+  "version": "2.0.3",
+  "source": "cdnjs",
+  "library_cdnjs": "jquery",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jquery@2.0.3",
+  "source_version": "2.0.3",
+  "files": [
+   "jquery.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.10.0",
+  "source_version": "1.10.0",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.10.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.10.1",
+  "source_version": "1.10.1",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.10.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.10.2",
+  "source_version": "1.10.2",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.10.3",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.10.3",
+  "source_version": "1.10.3",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.11.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.11.0",
+  "source_version": "1.11.0",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.11.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.11.1",
+  "source_version": "1.11.1",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.11.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.11.2",
+  "source_version": "1.11.2",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.11.3",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.11.3",
+  "source_version": "1.11.3",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.11.4",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.11.4",
+  "source_version": "1.11.4",
+  "files": [
+   "jquery-ui.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.13",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.13",
+  "source_version": "1.8.13",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.16",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.16",
+  "source_version": "1.8.16",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.17",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.17",
+  "source_version": "1.8.17",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.18",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.18",
+  "source_version": "1.8.18",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.19",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.19",
+  "source_version": "1.8.19",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.21",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.21",
+  "source_version": "1.8.21",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.23",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.23",
+  "source_version": "1.8.23",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.8.24",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.8.24",
+  "source_version": "1.8.24",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.9.0",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.9.0",
+  "source_version": "1.9.0",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.9.1",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.9.1",
+  "source_version": "1.9.1",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "jquery-ui",
+  "version": "1.9.2",
+  "source": "cdnjs",
+  "library_cdnjs": "jqueryui",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/jqueryui@1.9.2",
+  "source_version": "1.9.2",
+  "files": [
+   "jquery-ui.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "knockout",
+  "version": "1.2.1",
+  "source": "cdnjs",
+  "library_cdnjs": "knockout",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/knockout@1.2.1",
+  "source_version": "1.2.1",
+  "files": [
+   "knockout-debug.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "knockout",
+  "version": "2.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "knockout",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/knockout@2.0.0",
+  "source_version": "2.0.0",
+  "files": [
+   "knockout-debug.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "knockout",
+  "version": "2.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "knockout",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/knockout@2.2.0",
+  "source_version": "2.2.0",
+  "files": [
+   "knockout-debug.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "leaflet",
+  "version": "0.3.1",
+  "source": "cdnjs",
+  "library_cdnjs": "leaflet",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/leaflet@0.3.1",
+  "source_version": "0.3.1",
+  "files": [
+   "leaflet.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "leaflet",
+  "version": "0.4.5",
+  "source": "cdnjs",
+  "library_cdnjs": "leaflet",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/leaflet@0.4.5",
+  "source_version": "0.4.5",
+  "files": [
+   "leaflet.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "leaflet",
+  "version": "0.5.0",
+  "source": "cdnjs",
+  "library_cdnjs": "leaflet",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/leaflet@0.5",
+  "source_version": "0.5",
+  "files": [
+   "leaflet-src.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "1.1.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@1.1",
+  "source_version": "1.1",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "1.5.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@1.5",
+  "source_version": "1.5",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "1.6.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@1.6",
+  "source_version": "1.6",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "1.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@1.7",
+  "source_version": "1.7",
+  "files": [
+   "modernizr-1.7.min.js"
+  ],
+  "method": "agent-hand",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": null,
+  "note": "the only file of this version; minified"
+ },
+ {
+  "package": "modernizr",
+  "version": "2.0.4",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.0.4",
+  "source_version": "2.0.4",
+  "files": [
+   "modernizr.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "modernizr",
+  "version": "2.0.6",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.0.6",
+  "source_version": "2.0.6",
+  "files": [
+   "modernizr.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "modernizr",
+  "version": "2.5.1",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.5.1",
+  "source_version": "2.5.1",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.5.2",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.5.2",
+  "source_version": "2.5.2",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.5.3",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.5.3",
+  "source_version": "2.5.3",
+  "files": [
+   "modernizr.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "modernizr",
+  "version": "2.6.1",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.6.1",
+  "source_version": "2.6.1",
+  "files": [
+   "modernizr.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "modernizr",
+  "version": "2.6.2",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.6.2",
+  "source_version": "2.6.2",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.6.3",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.6.3",
+  "source_version": "2.6.3",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.7.0",
+  "source_version": "2.7.0",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.7.1",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.7.1",
+  "source_version": "2.7.1",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.7.2",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.7.2",
+  "source_version": "2.7.2",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.8.0",
+  "source_version": "2.8.0",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.8.1",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.8.1",
+  "source_version": "2.8.1",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.8.2",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.8.2",
+  "source_version": "2.8.2",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "modernizr",
+  "version": "2.8.3",
+  "source": "cdnjs",
+  "library_cdnjs": "modernizr",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/modernizr@2.8.3",
+  "source_version": "2.8.3",
+  "files": [
+   "modernizr.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "moment",
+  "version": "2.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "moment.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/moment.js@2.10.0",
+  "source_version": "2.10.0",
+  "files": [
+   "moment.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "moment",
+  "version": "2.10.1",
+  "source": "cdnjs",
+  "library_cdnjs": "moment.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/moment.js@2.10.1",
+  "source_version": "2.10.1",
+  "files": [
+   "moment.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "moment",
+  "version": "2.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "moment.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/moment.js@2.8.0",
+  "source_version": "2.8.0",
+  "files": [
+   "moment.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.3.1",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.3.1",
+  "source_version": "0.3.1",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.3.2",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.3.2",
+  "source_version": "0.3.2",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.3.3",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.3.3",
+  "source_version": "0.3.3",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.4.0",
+  "source_version": "0.4.0",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.4.1",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.4.1",
+  "source_version": "0.4.1",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "react",
+  "version": "0.4.2",
+  "source": "cdnjs",
+  "library_cdnjs": "react",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/react@0.4.2",
+  "source_version": "0.4.2",
+  "files": [
+   "react.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.10.0",
+  "source_version": "0.10.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.11.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.11.0",
+  "source_version": "0.11.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.12.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.12.0",
+  "source_version": "0.12.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.13.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.13.0",
+  "source_version": "0.13.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.0",
+  "source_version": "0.14.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.1",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.1",
+  "source_version": "0.14.1",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.2",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.2",
+  "source_version": "0.14.2",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.3",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.3",
+  "source_version": "0.14.3",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.4",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.4",
+  "source_version": "0.14.4",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.14.5",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.14.5",
+  "source_version": "0.14.5",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.15.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.15.0",
+  "source_version": "0.15.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.2.0",
+  "source_version": "0.2.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.2.1",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.2.1",
+  "source_version": "0.2.1",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.22.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.22.0",
+  "source_version": "0.22.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.23.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.23.0",
+  "source_version": "0.23.0",
+  "files": [
+   "require.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "requirejs",
+  "version": "0.24.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.24.0",
+  "source_version": "0.24.0",
+  "files": [
+   "require.min.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": "only a minified build on cdnjs"
+ },
+ {
+  "package": "requirejs",
+  "version": "0.25.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.25.0",
+  "source_version": "0.25.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.8.0",
+  "source_version": "0.8.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "requirejs",
+  "version": "0.9.0",
+  "source": "cdnjs",
+  "library_cdnjs": "require.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/require.js@0.9.0",
+  "source_version": "0.9.0",
+  "files": [
+   "require.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.10",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.10",
+  "source_version": "0.9.10",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.4",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.4",
+  "source_version": "0.9.4",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.5",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.5",
+  "source_version": "0.9.5",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.6",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.6",
+  "source_version": "0.9.6",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.7",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.7",
+  "source_version": "0.9.7",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.8",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.8",
+  "source_version": "0.9.8",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "0.9.9",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@0.9.9",
+  "source_version": "0.9.9",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "1.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@1.0.0",
+  "source_version": "1.0.0",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "1.0.1",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@1.0.1",
+  "source_version": "1.0.1",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "1.0.2",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@1.0.2",
+  "source_version": "1.0.2",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "1.0.3",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@1.0.3",
+  "source_version": "1.0.3",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "1.0.4",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@1.0.4",
+  "source_version": "1.0.4",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "10.0.7",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@10.0.7",
+  "source_version": "10.0.7",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "2.6.6",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@2.6.6",
+  "source_version": "2.6.6",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "riot",
+  "version": "3.8.2",
+  "source": "cdnjs",
+  "library_cdnjs": "riot",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/riot@3.8.2",
+  "source_version": "3.8.2",
+  "files": [
+   "riot.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.10.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@10",
+  "source_version": "10",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.11.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@11",
+  "source_version": "11",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.12.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@12",
+  "source_version": "12",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.13.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@13",
+  "source_version": "13",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.14.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@14",
+  "source_version": "14",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.15.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@15",
+  "source_version": "15",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.16.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@16",
+  "source_version": "16",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.17.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@17",
+  "source_version": "17",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.18.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@18",
+  "source_version": "18",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@2",
+  "source_version": "2",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.25.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@25",
+  "source_version": "25",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.28.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@28",
+  "source_version": "28",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.29.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@29",
+  "source_version": "29",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.3.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@3",
+  "source_version": "3",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.30.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@30",
+  "source_version": "30",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.31.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@31",
+  "source_version": "31",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.32.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@32",
+  "source_version": "32",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.33.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@33",
+  "source_version": "33",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.34.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@34",
+  "source_version": "34",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.35.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@35",
+  "source_version": "35",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.36.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@36",
+  "source_version": "36",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.37.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@37",
+  "source_version": "37",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.38.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@38",
+  "source_version": "38",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.39.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@39",
+  "source_version": "39",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@4",
+  "source_version": "4",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.40.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@40",
+  "source_version": "40",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.41.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@41",
+  "source_version": "41",
+  "files": [
+   "ROME/Three.js"
+  ],
+  "method": "agent-hand",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": null,
+  "note": "r41 on cdnjs has its build only under ROME/ (Three.js and Three.min.js)"
+ },
+ {
+  "package": "three",
+  "version": "0.42.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@42",
+  "source_version": "42",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.43.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@43",
+  "source_version": "43",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.44.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@44",
+  "source_version": "44",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.45.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@45",
+  "source_version": "45",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.46.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@46",
+  "source_version": "46",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.47.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@47",
+  "source_version": "47",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.48.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@48",
+  "source_version": "48",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.49.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@49",
+  "source_version": "49",
+  "files": [
+   "Three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.5.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@5",
+  "source_version": "5",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.50.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@50",
+  "source_version": "50",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.51.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@51",
+  "source_version": "51",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.52.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@52",
+  "source_version": "52",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.53.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@53",
+  "source_version": "53",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.57.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@57",
+  "source_version": "57",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.58.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@58",
+  "source_version": "58",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.59.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@59",
+  "source_version": "59",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.6.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@6",
+  "source_version": "6",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.60.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@60",
+  "source_version": "60",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.61.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@61",
+  "source_version": "61",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.62.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@62",
+  "source_version": "62",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.63.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@63",
+  "source_version": "63",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.64.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@64",
+  "source_version": "64",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.65.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@65",
+  "source_version": "65",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.7.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@7",
+  "source_version": "7",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.76.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@76",
+  "source_version": "76",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.8.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@8",
+  "source_version": "8",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "three",
+  "version": "0.9.0",
+  "source": "cdnjs",
+  "library_cdnjs": "three.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/three.js@9",
+  "source_version": "9",
+  "files": [
+   "three.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.1.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.1.0",
+  "source_version": "0.1.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.1.1",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.1.1",
+  "source_version": "0.1.1",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.2.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.2.0",
+  "source_version": "0.2.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.3.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.3.0",
+  "source_version": "0.3.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.3.1",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.3.1",
+  "source_version": "0.3.1",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.3.2",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.3.2",
+  "source_version": "0.3.2",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.3.3",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.3.3",
+  "source_version": "0.3.3",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.0",
+  "source_version": "0.4.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.1",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.1",
+  "source_version": "0.4.1",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.2",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.2",
+  "source_version": "0.4.2",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.3",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.3",
+  "source_version": "0.4.3",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.4",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.4",
+  "source_version": "0.4.4",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.5",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.5",
+  "source_version": "0.4.5",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.6",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.6",
+  "source_version": "0.4.6",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.4.7",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.4.7",
+  "source_version": "0.4.7",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.0",
+  "source_version": "0.5.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.1",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.1",
+  "source_version": "0.5.1",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.2",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.2",
+  "source_version": "0.5.2",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.3",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.3",
+  "source_version": "0.5.3",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.4",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.4",
+  "source_version": "0.5.4",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.5",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.5",
+  "source_version": "0.5.5",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.6",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.6",
+  "source_version": "0.5.6",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.7",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.7",
+  "source_version": "0.5.7",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.5.8",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.5.8",
+  "source_version": "0.5.8",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "0.6.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@0.6.0",
+  "source_version": "0.6.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "1.0.0",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@1.0.0",
+  "source_version": "1.0.0",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "1.0.1",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@1.0.1",
+  "source_version": "1.0.1",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "underscore",
+  "version": "1.0.2",
+  "source": "cdnjs",
+  "library_cdnjs": "underscore.js",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/underscore.js@1.0.2",
+  "source_version": "1.0.2",
+  "files": [
+   "underscore.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "vue",
+  "version": "0.7.2",
+  "source": "cdnjs",
+  "library_cdnjs": "vue",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/vue@0.7.2",
+  "source_version": "0.7.2",
+  "files": [
+   "vue.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ },
+ {
+  "package": "vue",
+  "version": "0.8.5",
+  "source": "cdnjs",
+  "library_cdnjs": "vue",
+  "source_dir": "/media/rabie/f8a06fed-91e0-47fb-93be-eac5d3ab36fc/aletheia/projects/debun/cdn-download/files/vue@0.8.5",
+  "source_version": "0.8.5",
+  "files": [
+   "vue.js"
+  ],
+  "method": "agent-rule",
+  "by": "Claude (agent), applied by scripts/bridge/select_cdn.py",
+  "rule": "cdn-main-v1",
+  "note": ""
+ }
+]

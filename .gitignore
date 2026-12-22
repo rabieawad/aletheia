@@ -4,7 +4,7 @@
 node_modules/
 /package.json
 /package-lock.json
-detection-methods/aletheia/tools/config.yaml
+detection-methods/aletheia/run-aletheia/config.yaml
 /work/
 /projects/
 
@@ -49,7 +49,7 @@ id_dsa*
 known_hosts
 authorized_keys
 
-# embedding input archives (large, rebuilt with detection-methods/embed-detect/pack_units.py)
+# embedding input archives (large, rebuilt with detection-methods/embeddings/run-embeddings/step1_pack_units.py)
 embed_input/
 embed_input_*/
 
@@ -61,7 +61,7 @@ papers/
 .claude/
 
 # DEBUN authors' repositories (have their own .git; kept locally, as before under /projects/)
-/detection-methods/debun/upstream/
+/detection-methods/debun-graphs/debun-original-code/
 
 # datasets (data, not code; the code that builds them is dataset-constructor/)
 /dataset/*

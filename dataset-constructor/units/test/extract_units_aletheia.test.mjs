@@ -1,7 +1,7 @@
 // Tests for extract_units_aletheia.mjs: it must read exactly the files Aletheia reads.
 //
-//   node --test detection-methods/aletheia/tools/js/test/                             offline tests (fixtures)
-//   ALETHEIA_NET_TESTS=1 node --test detection-methods/aletheia/tools/js/test/        also the real-package tests: downloads one version of
+//   node --test detection-methods/aletheia/run-aletheia/helpers/test/                             offline tests (fixtures)
+//   ALETHEIA_NET_TESTS=1 node --test detection-methods/aletheia/run-aletheia/helpers/test/        also the real-package tests: downloads one version of
 //                                                             every package with a saved pseudo-bundle (npm registry)
 //
 // 1. Fixtures, one per branch of Aletheia's fileSelector(): the expected files are written out by hand, and must
@@ -24,10 +24,10 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
-await import(path.join(ROOT, "detection-methods/aletheia/tools/js/alias-hook.mjs")); // wrapJson, as the pipeline's preprocessor has it
+await import(path.join(ROOT, "detection-methods/aletheia/run-aletheia/helpers/alias-hook.mjs")); // wrapJson, as the pipeline's preprocessor has it
 const { aletheiaFiles, extractPackageAletheia } = await import(path.join(ROOT, "dataset-constructor/units/extract_units_aletheia.mjs"));
 const { readableFiles } = await import(path.join(ROOT, "dataset-constructor/units/extract_units.mjs"));
-const { fileSelector } = await import(path.join(ROOT, "detection-methods/aletheia/aletheia-code/scripts/file-selector.mjs"));
+const { fileSelector } = await import(path.join(ROOT, "detection-methods/aletheia/aletheia-original-code/scripts/file-selector.mjs"));
 
 function tmpdir() {
     return fs.mkdtempSync(path.join(os.tmpdir(), "units-af-"));
@@ -221,7 +221,7 @@ describe("real packages: same files as the saved pseudo-bundles", { skip: NET ? 
         test(`${pkg}@${ver}`, async () => {
             const acorn = await import(path.join(ROOT, "node_modules/acorn/dist/acorn.mjs"));
             const walk = await import(path.join(ROOT, "node_modules/acorn-walk/dist/walk.mjs"));
-            const { readDirOrFile } = await import(path.join(ROOT, "detection-methods/aletheia/aletheia-code/scripts/identification/aletheia-preprocessor.mjs"));
+            const { readDirOrFile } = await import(path.join(ROOT, "detection-methods/aletheia/aletheia-original-code/scripts/identification/aletheia-preprocessor.mjs"));
             const into = tmpdir();
             try {
                 const dir = await mirrorVersion(pkg, ver, into);

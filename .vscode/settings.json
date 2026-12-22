@@ -13,7 +13,7 @@
     "**/hpc_results/**": true,
     "**/detection-methods/*/indexes/**": true,
     "**/detection-methods/*/runs/**": true,
-    "**/detection-methods/debun/upstream/**": true
+    "**/detection-methods/debun-graphs/debun-original-code/**": true
   },
   "search.exclude": {
     "**/node_modules": true,

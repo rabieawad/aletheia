@@ -1,8 +1,8 @@
 // Reads a source map and prints the packages it references (ground truth).
 //
 // fetchPnpmVersions / fetchNpmLibraries are VERBATIM copies of the functions in the original
-// detection-methods/aletheia/aletheia-code/scripts/identification/identify.mjs. They are not exported there, and importing
-// identify.mjs would start its server, so they are duplicated here. `detection-methods/aletheia/tools/verify.py`
+// detection-methods/aletheia/aletheia-original-code/scripts/identification/identify.mjs. They are not exported there, and importing
+// identify.mjs would start its server, so they are duplicated here. `detection-methods/aletheia/run-aletheia/check_original_unchanged.py`
 // checks that both bodies still appear unchanged in the original file.
 //
 // Usage: node extract_deps.mjs <bundle.js.map>

@@ -57,7 +57,7 @@ packages" setting), find its **version**.
   ε = 0.001 of the best package).
 
 **Scoring.** Every method is scored with Aletheia's **own** `real_version_detection()`, loaded unchanged from the
-authors' notebook (`aletheia/tools/aletheia_tools/evaluate.py`):
+authors' notebook (`aletheia/run-aletheia/aletheia_runner/evaluate.py`):
 
 - **correct** means the true version is among the top-scoring (tied) versions, at major / minor / patch level;
 - **unique** means only the true version is returned;
@@ -71,7 +71,7 @@ restricted to those versions as well. Neither method gets a version the other on
 
 ## 3 From the npm package to the normalised function: the pipeline
 
-Aletheia's code (`aletheia-code/`) is never modified. Everything below is an extension that reads the same files.
+Aletheia's code (`aletheia-original-code/`) is never modified. Everything below is an extension that reads the same files.
 
 ### 3.1 Indexing (Aletheia, unchanged)
 
@@ -186,7 +186,7 @@ similar (Dice of 3-grams) to some package function.
 - **Higher τ:** fewer, safer functions, more correct answers, more ties.
 - **Lower τ (0.6):** more functions, more unique answers, slightly fewer correct.
 
-### 3.8 Deduplicated JSNorm dataset (`dataset-constructor/jsnorm/jsnorm_dedup.py`, `textcache.py --dedup`)
+### 3.8 Deduplicated JSNorm dataset (`dataset-constructor/jsnorm/archive/jsnorm_dedup__archive.py`, `textcache.py --dedup`)
 
 Many package functions differ only in what JSNorm normalises away. The deduplicated dataset keeps **one entry per
 distinct (kind, normalised text)** per package; its versions are the union of the merged functions' versions.
@@ -202,7 +202,7 @@ distinct (kind, normalised text)** per package; its versions are the union of th
 
 **Embeddings.** Every unit (package and bundle side) is embedded with the code model `jina-code-0.5b`, using the
 index `jina-code-0.5b_units-complete_6k`. Similarity is exact cosine between units of the same kind. The cache is the
-same `M`, `best`, `row` (`embed-detect/simcache.py`).
+same `M`, `best`, `row` (`embeddings/simcache.py`).
 
 **weight-spec** scores each version by summing over the selected bundle functions:
 
@@ -332,7 +332,7 @@ JSNorm's wrong answers are also closer to the truth: patch error is 3–5× lowe
 | Fallbacks | Only 3 instances had no selected unit, so all versions were returned. |
 | Same database | Matched database: both methods see exactly the same versions. |
 | Ground truth independent of both methods | It comes from the pnpm paths in the source map. |
-| Bundles without vectors (embeddings) | 3 bundles whose names contain `.bundle.` lost their vectors (fixed in `embed-detect/match.py`, `rsplit`). |
+| Bundles without vectors (embeddings) | 3 bundles whose names contain `.bundle.` lost their vectors (fixed in `embeddings/match.py`, `rsplit`). |
 
 ---
 
@@ -577,10 +577,10 @@ bundles, 11 on webpack-hoist). Three causes:
 |---|---|
 | Normaliser | `jsnorm/jsnorm.mjs` |
 | Text similarity cache, per package; `--dedup`, `--new-bundles` | `jsnorm/textcache.py` |
-| Deduplicated dataset | `dataset-constructor/jsnorm/jsnorm_dedup.py` |
+| Deduplicated dataset | `dataset-constructor/jsnorm/archive/jsnorm_dedup__archive.py` |
 | Detection methods (intersection, weight) | `evaluation/simcache_grid.py` (`detect`) |
 | Evaluation with Aletheia's own scoring (matched database, weight-spec) | `evaluation/eval_aletheia.py` |
-| Embedding similarity cache | `embed-detect/simcache.py` |
+| Embedding similarity cache | `embeddings/simcache.py` |
 | Unit extraction (packages / bundles) | `dataset-constructor/units/extract_units_aletheia.mjs`, `extract_units.mjs`, `extract_bundle_units.mjs` |
 | Minification of package units (Aletheia's swc settings) | `dataset-constructor/units/minify_units.mjs` |
 | Bundler variants | `dataset-constructor/bundler-variants/tools/build.mjs`, `build_all.py`, `run_aletheia.py`, `chain_seq.sh`, `jsnorm_variant.sh` |

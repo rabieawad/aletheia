@@ -32,9 +32,9 @@ from pathlib import Path
 import numpy as np
 
 R = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(R / "detection-methods/shared"))   # simcache.py, match.py (master copy of the shared code)
-sys.path.insert(0, str(R / "detection-methods/jsnorm"))
-import textcache as T  # noqa: E402
+sys.path.insert(0, str(R / "detection-methods/match-and-score"))   # simcache.py, match.py (master copy of the shared code)
+sys.path.insert(0, str(R / "detection-methods/jsnorm/run-jsnorm"))
+import detect as T  # noqa: E402   (JSNorm's text comparison, was textcache.py)
 
 NODE = str(R / ".deps/node/bin/node")
 DS = {
@@ -88,7 +88,7 @@ def views_and_negs(anchors, work, a):
         r = json.loads(line)
         anchors[int(r["id"][1:])]["views"]["mangled"] = r["text"] if r.get("minified") is not False else None
     with open(mang / "c.units.jsonl", "rb") as fi:
-        out = subprocess.run([NODE, str(R / "detection-methods/jsnorm/jsnorm.mjs")], stdin=fi, capture_output=True, check=True).stdout
+        out = subprocess.run([NODE, str(R / "dataset-constructor/jsnorm/jsnorm.mjs")], stdin=fi, capture_output=True, check=True).stdout
     for line in out.decode("utf-8", "surrogatepass").split("\n"):
         if not line:
             continue

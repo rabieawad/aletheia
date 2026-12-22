@@ -1,0 +1,1867 @@
+{
+ "backbone.js@0.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "backbone.js@1.3.0": {
+  "files": [
+   "backbone.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@1.0.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@1.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@1.1.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@1.2.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@1.3.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@1.4.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "bootstrap@2.0.0": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.0.1": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.0.2": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.0.3": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.0.4": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.1.0": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.1.1": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.2.0": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.2.1": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.2.2": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.3.0": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.3.1": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@2.3.2": {
+  "files": [
+   "docs/build/index.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "bootstrap@3.0.0": {
+  "files": [
+   "dist/js/bootstrap.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "bootstrap@3.0.1": {
+  "files": [
+   "dist/js/bootstrap.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "bootstrap@3.0.2": {
+  "files": [
+   "dist/js/bootstrap.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "bootstrap@3.0.3": {
+  "files": [
+   "dist/js/bootstrap.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "bootstrap@3.1.0": {
+  "files": [
+   "docs/dist/js/bootstrap.min.js",
+   "dist/js/bootstrap.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "bootstrap@4.2.0": {
+  "files": [
+   "dist/js/bootstrap.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "d3@1.0.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.0.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.0.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.0.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.10.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.10.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.11.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.11.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.12.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.13.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.13.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.13.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.13.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.13.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.14.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.14.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.14.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.15.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.15.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.16.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.17.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.17.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.18.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.19.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.19.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.2.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.2.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.20.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.20.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.20.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.20.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.21.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.22.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.22.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.23.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.24.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.24.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.25.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.26.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.27.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.27.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.27.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.28.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.28.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.29.6": {
+  "files": [
+   "d3.behavior.min.js",
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@1.29.7": {
+  "files": [
+   "d3.behavior.min.js",
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@1.3.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.4.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.5.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.5.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.5.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.5.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.6.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.6.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.7.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.8.5": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.9.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@1.9.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "d3@2.0.0": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.0.1": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.0.2": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.0.3": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.0.4": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.1.0": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.1.1": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.1.2": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.10.2": {
+  "files": [
+   "index.js",
+   "d3.v2.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "d3@2.2.0": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.3.1": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.4.3": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.4.4": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.4.5": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.4.6": {
+  "files": [
+   "d3.chart.min.js",
+   "d3.csv.min.js",
+   "d3.geo.min.js",
+   "d3.geom.min.js",
+   "d3.layout.min.js",
+   "d3.min.js",
+   "d3.time.min.js",
+   "lib/sizzle/sizzle.min.js",
+   "lib/science/science.lin.min.js",
+   "lib/science/science.min.js",
+   "lib/science/science.stats.min.js",
+   "lib/jquery-ui/jquery-ui.min.js",
+   "lib/jquery/jquery.min.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "d3@2.5.0": {
+  "files": [
+   "d3.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "d3@2.6.1": {
+  "files": [
+   "d3.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "d3@2.7.1": {
+  "files": [
+   "d3.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "d3@2.9.5": {
+  "files": [
+   "index.js",
+   "d3.v2.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "jquery@1.0.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.0.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.0.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.0.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.0.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.3.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.1.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.2.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.2.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.2.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.2.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.2.5": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.5.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.5.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jquery@1.6.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.5.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.5.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.6.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.7.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.10": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.11": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.12": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.14": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.15": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.20": {
+  "files": [
+   "grunt.js",
+   "jquery-1.7.2.js",
+   "ui/jquery.effects.blind.js",
+   "ui/jquery.effects.bounce.js",
+   "ui/jquery.effects.clip.js",
+   "ui/jquery.effects.core.js",
+   "ui/jquery.effects.drop.js",
+   "ui/jquery.effects.explode.js",
+   "ui/jquery.effects.fade.js",
+   "ui/jquery.effects.fold.js",
+   "ui/jquery.effects.highlight.js",
+   "ui/jquery.effects.pulsate.js",
+   "ui/jquery.effects.scale.js",
+   "ui/jquery.effects.shake.js",
+   "ui/jquery.effects.slide.js",
+   "ui/jquery.effects.transfer.js",
+   "ui/jquery.ui.accordion.js",
+   "ui/jquery.ui.autocomplete.js",
+   "ui/jquery.ui.button.js",
+   "ui/jquery.ui.core.js",
+   "ui/jquery.ui.datepicker.js",
+   "ui/jquery.ui.dialog.js",
+   "ui/jquery.ui.draggable.js",
+   "ui/jquery.ui.droppable.js",
+   "ui/jquery.ui.mouse.js",
+   "ui/jquery.ui.position.js",
+   "ui/jquery.ui.progressbar.js",
+   "ui/jquery.ui.resizable.js",
+   "ui/jquery.ui.selectable.js",
+   "ui/jquery.ui.slider.js",
+   "ui/jquery.ui.sortable.js",
+   "ui/jquery.ui.tabs.js",
+   "ui/jquery.ui.widget.js",
+   "ui/i18n/jquery.ui.datepicker-af.js",
+   "ui/i18n/jquery.ui.datepicker-ar-DZ.js",
+   "ui/i18n/jquery.ui.datepicker-ar.js",
+   "ui/i18n/jquery.ui.datepicker-az.js",
+   "ui/i18n/jquery.ui.datepicker-bg.js",
+   "ui/i18n/jquery.ui.datepicker-bs.js",
+   "ui/i18n/jquery.ui.datepicker-ca.js",
+   "ui/i18n/jquery.ui.datepicker-cs.js",
+   "ui/i18n/jquery.ui.datepicker-cy-GB.js",
+   "ui/i18n/jquery.ui.datepicker-da.js",
+   "ui/i18n/jquery.ui.datepicker-de.js",
+   "ui/i18n/jquery.ui.datepicker-el.js",
+   "ui/i18n/jquery.ui.datepicker-en-AU.js",
+   "ui/i18n/jquery.ui.datepicker-en-GB.js",
+   "ui/i18n/jquery.ui.datepicker-en-NZ.js",
+   "ui/i18n/jquery.ui.datepicker-eo.js",
+   "ui/i18n/jquery.ui.datepicker-es.js",
+   "ui/i18n/jquery.ui.datepicker-et.js",
+   "ui/i18n/jquery.ui.datepicker-eu.js",
+   "ui/i18n/jquery.ui.datepicker-fa.js",
+   "ui/i18n/jquery.ui.datepicker-fi.js",
+   "ui/i18n/jquery.ui.datepicker-fo.js",
+   "ui/i18n/jquery.ui.datepicker-fr-CH.js",
+   "ui/i18n/jquery.ui.datepicker-fr.js",
+   "ui/i18n/jquery.ui.datepicker-ge.js",
+   "ui/i18n/jquery.ui.datepicker-gl.js",
+   "ui/i18n/jquery.ui.datepicker-he.js",
+   "ui/i18n/jquery.ui.datepicker-hi.js",
+   "ui/i18n/jquery.ui.datepicker-hr.js",
+   "ui/i18n/jquery.ui.datepicker-hu.js",
+   "ui/i18n/jquery.ui.datepicker-hy.js",
+   "ui/i18n/jquery.ui.datepicker-id.js",
+   "ui/i18n/jquery.ui.datepicker-is.js",
+   "ui/i18n/jquery.ui.datepicker-it.js",
+   "ui/i18n/jquery.ui.datepicker-ja.js",
+   "ui/i18n/jquery.ui.datepicker-kk.js",
+   "ui/i18n/jquery.ui.datepicker-km.js",
+   "ui/i18n/jquery.ui.datepicker-ko.js",
+   "ui/i18n/jquery.ui.datepicker-lb.js",
+   "ui/i18n/jquery.ui.datepicker-lt.js",
+   "ui/i18n/jquery.ui.datepicker-lv.js",
+   "ui/i18n/jquery.ui.datepicker-mk.js",
+   "ui/i18n/jquery.ui.datepicker-ml.js",
+   "ui/i18n/jquery.ui.datepicker-ms.js",
+   "ui/i18n/jquery.ui.datepicker-nl-BE.js",
+   "ui/i18n/jquery.ui.datepicker-nl.js",
+   "ui/i18n/jquery.ui.datepicker-no.js",
+   "ui/i18n/jquery.ui.datepicker-pl.js",
+   "ui/i18n/jquery.ui.datepicker-pt-BR.js",
+   "ui/i18n/jquery.ui.datepicker-pt.js",
+   "ui/i18n/jquery.ui.datepicker-rm.js",
+   "ui/i18n/jquery.ui.datepicker-ro.js",
+   "ui/i18n/jquery.ui.datepicker-ru.js",
+   "ui/i18n/jquery.ui.datepicker-sk.js",
+   "ui/i18n/jquery.ui.datepicker-sl.js",
+   "ui/i18n/jquery.ui.datepicker-sq.js",
+   "ui/i18n/jquery.ui.datepicker-sr-SR.js",
+   "ui/i18n/jquery.ui.datepicker-sr.js",
+   "ui/i18n/jquery.ui.datepicker-sv.js",
+   "ui/i18n/jquery.ui.datepicker-ta.js",
+   "ui/i18n/jquery.ui.datepicker-th.js",
+   "ui/i18n/jquery.ui.datepicker-tj.js",
+   "ui/i18n/jquery.ui.datepicker-tr.js",
+   "ui/i18n/jquery.ui.datepicker-uk.js",
+   "ui/i18n/jquery.ui.datepicker-vi.js",
+   "ui/i18n/jquery.ui.datepicker-zh-CN.js",
+   "ui/i18n/jquery.ui.datepicker-zh-HK.js",
+   "ui/i18n/jquery.ui.datepicker-zh-TW.js",
+   "external/jquery.bgiframe-2.1.2.js",
+   "external/jquery.cookie.js",
+   "external/jquery.metadata.js",
+   "external/qunit.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "jqueryui@1.8.22": {
+  "files": [
+   "grunt.js",
+   "jquery-1.7.2.js",
+   "ui/jquery.effects.blind.js",
+   "ui/jquery.effects.bounce.js",
+   "ui/jquery.effects.clip.js",
+   "ui/jquery.effects.core.js",
+   "ui/jquery.effects.drop.js",
+   "ui/jquery.effects.explode.js",
+   "ui/jquery.effects.fade.js",
+   "ui/jquery.effects.fold.js",
+   "ui/jquery.effects.highlight.js",
+   "ui/jquery.effects.pulsate.js",
+   "ui/jquery.effects.scale.js",
+   "ui/jquery.effects.shake.js",
+   "ui/jquery.effects.slide.js",
+   "ui/jquery.effects.transfer.js",
+   "ui/jquery.ui.accordion.js",
+   "ui/jquery.ui.autocomplete.js",
+   "ui/jquery.ui.button.js",
+   "ui/jquery.ui.core.js",
+   "ui/jquery.ui.datepicker.js",
+   "ui/jquery.ui.dialog.js",
+   "ui/jquery.ui.draggable.js",
+   "ui/jquery.ui.droppable.js",
+   "ui/jquery.ui.mouse.js",
+   "ui/jquery.ui.position.js",
+   "ui/jquery.ui.progressbar.js",
+   "ui/jquery.ui.resizable.js",
+   "ui/jquery.ui.selectable.js",
+   "ui/jquery.ui.slider.js",
+   "ui/jquery.ui.sortable.js",
+   "ui/jquery.ui.tabs.js",
+   "ui/jquery.ui.widget.js",
+   "ui/i18n/jquery.ui.datepicker-af.js",
+   "ui/i18n/jquery.ui.datepicker-ar-DZ.js",
+   "ui/i18n/jquery.ui.datepicker-ar.js",
+   "ui/i18n/jquery.ui.datepicker-az.js",
+   "ui/i18n/jquery.ui.datepicker-bg.js",
+   "ui/i18n/jquery.ui.datepicker-bs.js",
+   "ui/i18n/jquery.ui.datepicker-ca.js",
+   "ui/i18n/jquery.ui.datepicker-cs.js",
+   "ui/i18n/jquery.ui.datepicker-cy-GB.js",
+   "ui/i18n/jquery.ui.datepicker-da.js",
+   "ui/i18n/jquery.ui.datepicker-de.js",
+   "ui/i18n/jquery.ui.datepicker-el.js",
+   "ui/i18n/jquery.ui.datepicker-en-AU.js",
+   "ui/i18n/jquery.ui.datepicker-en-GB.js",
+   "ui/i18n/jquery.ui.datepicker-en-NZ.js",
+   "ui/i18n/jquery.ui.datepicker-eo.js",
+   "ui/i18n/jquery.ui.datepicker-es.js",
+   "ui/i18n/jquery.ui.datepicker-et.js",
+   "ui/i18n/jquery.ui.datepicker-eu.js",
+   "ui/i18n/jquery.ui.datepicker-fa.js",
+   "ui/i18n/jquery.ui.datepicker-fi.js",
+   "ui/i18n/jquery.ui.datepicker-fo.js",
+   "ui/i18n/jquery.ui.datepicker-fr-CH.js",
+   "ui/i18n/jquery.ui.datepicker-fr.js",
+   "ui/i18n/jquery.ui.datepicker-gl.js",
+   "ui/i18n/jquery.ui.datepicker-he.js",
+   "ui/i18n/jquery.ui.datepicker-hi.js",
+   "ui/i18n/jquery.ui.datepicker-hr.js",
+   "ui/i18n/jquery.ui.datepicker-hu.js",
+   "ui/i18n/jquery.ui.datepicker-hy.js",
+   "ui/i18n/jquery.ui.datepicker-id.js",
+   "ui/i18n/jquery.ui.datepicker-is.js",
+   "ui/i18n/jquery.ui.datepicker-it.js",
+   "ui/i18n/jquery.ui.datepicker-ja.js",
+   "ui/i18n/jquery.ui.datepicker-ka.js",
+   "ui/i18n/jquery.ui.datepicker-kk.js",
+   "ui/i18n/jquery.ui.datepicker-km.js",
+   "ui/i18n/jquery.ui.datepicker-ko.js",
+   "ui/i18n/jquery.ui.datepicker-lb.js",
+   "ui/i18n/jquery.ui.datepicker-lt.js",
+   "ui/i18n/jquery.ui.datepicker-lv.js",
+   "ui/i18n/jquery.ui.datepicker-mk.js",
+   "ui/i18n/jquery.ui.datepicker-ml.js",
+   "ui/i18n/jquery.ui.datepicker-ms.js",
+   "ui/i18n/jquery.ui.datepicker-nl-BE.js",
+   "ui/i18n/jquery.ui.datepicker-nl.js",
+   "ui/i18n/jquery.ui.datepicker-no.js",
+   "ui/i18n/jquery.ui.datepicker-pl.js",
+   "ui/i18n/jquery.ui.datepicker-pt-BR.js",
+   "ui/i18n/jquery.ui.datepicker-pt.js",
+   "ui/i18n/jquery.ui.datepicker-rm.js",
+   "ui/i18n/jquery.ui.datepicker-ro.js",
+   "ui/i18n/jquery.ui.datepicker-ru.js",
+   "ui/i18n/jquery.ui.datepicker-sk.js",
+   "ui/i18n/jquery.ui.datepicker-sl.js",
+   "ui/i18n/jquery.ui.datepicker-sq.js",
+   "ui/i18n/jquery.ui.datepicker-sr-SR.js",
+   "ui/i18n/jquery.ui.datepicker-sr.js",
+   "ui/i18n/jquery.ui.datepicker-sv.js",
+   "ui/i18n/jquery.ui.datepicker-ta.js",
+   "ui/i18n/jquery.ui.datepicker-th.js",
+   "ui/i18n/jquery.ui.datepicker-tj.js",
+   "ui/i18n/jquery.ui.datepicker-tr.js",
+   "ui/i18n/jquery.ui.datepicker-uk.js",
+   "ui/i18n/jquery.ui.datepicker-vi.js",
+   "ui/i18n/jquery.ui.datepicker-zh-CN.js",
+   "ui/i18n/jquery.ui.datepicker-zh-HK.js",
+   "ui/i18n/jquery.ui.datepicker-zh-TW.js",
+   "external/jquery.bgiframe-2.1.2.js",
+   "external/jquery.cookie.js",
+   "external/jquery.metadata.js",
+   "external/qunit.js"
+  ],
+  "missing": [],
+  "fallback": true,
+  "error": null
+ },
+ "jqueryui@1.8.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.5": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.6": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.7": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.8": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "jqueryui@1.8.9": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.0.5": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.1.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.1.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "knockout@1.2.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.2.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.2.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.3.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.4.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.4.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.4.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.4.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "leaflet@0.4.4": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "modernizr@2.5.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "modernizr@3.0.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.1.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.2.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.3.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.3.1": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.4.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.5.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.6.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.7.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.7.1": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.8.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.9.0": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "modernizr@3.9.1": {
+  "files": [
+   "lib/cli.js",
+   "lib/build.js",
+   "lib/metadata.js",
+   "lib/options.js",
+   "package.json",
+   "lib/polyfills.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment-timezone@0.0.4": {
+  "files": [
+   "index.js",
+   "moment-timezone.js",
+   "moment-timezone.json"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.3.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "moment.js@0.3.1": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "moment.js@0.3.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "moment.js@0.4.0": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.4.1": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.5.0": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.5.1": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.5.2": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.6.0": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@0.6.1": {
+  "files": [
+   "underscore.date.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@1.1.2": {
+  "files": [
+   "moment.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@2.14.2": {
+  "files": [
+   "moment.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "moment.js@2.2.0": {
+  "files": [
+   "moment.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "react@1.2.5": {
+  "files": [
+   "src/devtools/index.js",
+   "src/backend/index.js",
+   "shells/dev/app/index.js",
+   "shells/dev/app/ToDoList/index.js",
+   "shells/dev/app/InteractionTracing/index.js",
+   "shells/dev/app/InspectableElements/index.js",
+   "shells/dev/app/ElementTypes/index.js",
+   "shells/dev/app/EditableProps/index.js",
+   "shells/dev/app/DeeplyNestedComponents/index.js",
+   "src/types.js",
+   "src/backend/types.js",
+   "src/backend/agent.js",
+   "src/backend/renderer.js",
+   "shells/dev/app/ToDoList/List.js",
+   "shells/dev/app/InspectableElements/InspectableElements.js",
+   "src/constants.js",
+   "src/backend/views/Highlighter.js",
+   "src/utils.js",
+   "src/backend/utils.js",
+   "src/backend/ReactDebugHooks.js",
+   "shells/dev/app/ToDoList/ListItem.js",
+   "shells/dev/app/InspectableElements/Contexts.js",
+   "shells/dev/app/InspectableElements/CustomHooks.js",
+   "shells/dev/app/InspectableElements/NestedProps.js",
+   "src/backend/views/Overlay.js",
+   "src/hydration.js"
+  ],
+  "missing": [],
+  "fallback": false,
+  "error": null
+ },
+ "riot@0.9.2": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "riot@0.9.3": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "swfobject@2.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ },
+ "three.js@0.1.0": {
+  "files": [],
+  "missing": [],
+  "fallback": false,
+  "error": "Cannot read properties of undefined (reading '1')"
+ }
+}

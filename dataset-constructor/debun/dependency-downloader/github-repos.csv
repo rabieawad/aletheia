@@ -1,0 +1,28 @@
+library,repo,note
+backbone.js,jashkenas/backbone,
+bootstrap,twbs/bootstrap,
+core-js,zloirock/core-js,
+d3,d3/d3,
+flexslider,woocommerce/FlexSlider,
+flot,flot/flot,
+gsap,greensock/GSAP,
+hammer.js,hammerjs/hammer.js,
+handlebars.js,handlebars-lang/handlebars.js,
+jquery,jquery/jquery,
+jqueryui,jquery/jquery-ui,
+knockout,knockout/knockout,
+leaflet,Leaflet/Leaflet,
+lodash.js,lodash/lodash,
+modernizr,Modernizr/Modernizr,
+moment-timezone,moment/moment-timezone,
+moment.js,moment/moment,
+preact,preactjs/preact,
+react,facebook/react,npm says react/react
+require.js,requirejs/requirejs,"npm says jrburke/r.js, the optimizer"
+riot,riot/riot,
+spf,youtube/spfjs,
+swfobject,swfobject/swfobject,"npm says unshiftio/swfobject, a wrapper"
+three.js,mrdoob/three.js,
+underscore.js,jashkenas/underscore,
+vue,vuejs/vue,Vue 2
+vue,vuejs/core,Vue 3
